@@ -1,205 +1,177 @@
 {
-  "generated_at": "2026-11-27T23:42:37.958Z",
+  "generated_at": "2026-11-28T22:14:49.760Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
-  "carried_forward": 28,
+  "carried_forward": 24,
   "applied": [],
   "review": [
     {
-      "slug": "nexu-io/opengame",
-      "stars": 2197,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Yaemikoreal/BilibiliPlayer",
-      "stars": 4,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile desktop add link:<项目路径>/dsh-plugin",
-      "candidates": []
-    },
-    {
-      "slug": "AntheaLaffy/tomato-todo",
-      "stars": 3,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "ShawnRen57/omni-learning-anything",
-      "stars": 3,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "soyoungzsy/soya-workflows",
-      "stars": 3,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "whiteguo233/dsh-cc-connect",
-      "stars": 3,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add git+ssh://git@github.com:dsh-external/dsh-cc-connect.git",
-      "candidates": []
-    },
-    {
-      "slug": "YeStarOne/feiyuos-memory-graph",
-      "stars": 3,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "01float01/dsh-remote",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "AFAP/plugin-bastion-bridge-qizhi",
+      "slug": "GitRuozhi/dsh-mini-win",
       "stars": 2,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "ahn66/dsh-usage-lens",
+      "slug": "Gorilla-Kevv/scnu-thesis-formatter",
       "stars": 2,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "aik8s/cubesandbox-agent-adapter",
+      "slug": "hackmagic/AI-To-Sheet-Music",
       "stars": 2,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "Azek431/dsh-termux-bridge",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "BarneyZhaoooo/dsh-theme-native",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Bluebagbag/dsh-wordbook",
+      "slug": "hejielijob-commits/SemaRail",
       "stars": 2,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "brickhu/dsh-plugins",
+      "slug": "hnlg-coder/dsh-sisyphus-presets",
       "stars": 2,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "cangwu-ai/dsh-easyremote",
+      "slug": "HUANGjiale123-bit/dsh-desktop-control",
       "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile <你的profile> add \"D:\\下载\\dsh-desktop-control-1.0.2.tgz\"",
       "candidates": []
     },
     {
-      "slug": "casualjim/dsh-plugins",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add <path-or-package>",
-      "candidates": []
-    },
-    {
-      "slug": "chicochol/dsh-holopet",
+      "slug": "huguangyu666/open-source-first-skill",
       "stars": 2,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "ciceroyang/dsh-doctor",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin add seems to work: will this package actually show up in the web UI? Nothing is installed or written.",
-      "candidates": []
-    },
-    {
-      "slug": "cloudbywu/dshchem",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile web add link:...dsh-chem-core （profile package.json 已含 bundle）",
-      "candidates": []
-    },
-    {
-      "slug": "cmukanisa/dsh-remote-ssh",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "daboge-beach/dsh-skin-studio",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "dcsnkj/dsh-agent-sync",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "deepsleepAquarium/dsh-whale-post",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile <profile> add link:/abs/path/to/dsh-whale-post",
-      "candidates": []
-    },
-    {
-      "slug": "devockr/idsh",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Esper967/dsh-music-insight",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile <你的 profile 名> add <本仓库路径>/dsh-plugin",
-      "candidates": []
-    },
-    {
-      "slug": "Francesco149/dsh-deep-research",
+      "slug": "ig50-service/ig50-skill",
       "stars": 2,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "genesis-agents/dsh-plugins",
+      "slug": "jeffxuan/dsh-godot-game-studio",
+      "stars": 2,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "jonah791/dsh-compact-provider",
+      "stars": 2,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "jonah791/dsh-video-studio",
+      "stars": 2,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "juanweimao/dsh-long-session",
       "stars": 2,
       "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin add github:... would otherwise receive a package that cannot load.",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "karurukaruru/agent-software-map",
+      "stars": 2,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "keerzzz/dsh-wechat-ro",
+      "stars": 2,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "LCYLYM/dsh-plugin-compat-guardian",
+      "stars": 2,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "LiuCrane/dsh-model-router",
+      "stars": 2,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "liyixuan201211/dsh-audio-read",
+      "stars": 2,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "lovedheart/dsh-plugin-telegram",
+      "stars": 2,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "mbj733/dsh-hermes-memory",
+      "stars": 2,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Mchsd/dsh-qqbot-yuro",
+      "stars": 2,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "npx -p @deepseek-ai/dsh dsh plugin --profile qqbot add github:<your>/dsh-qqbot-yuro",
+      "candidates": []
+    },
+    {
+      "slug": "Moming114514/Sanye-dsh",
+      "stars": 2,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "mycyg/memory-palace",
+      "stars": 2,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "nataliwhite20534-droid/dsh-xhs-collector",
+      "stars": 2,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "nmbzth/dsh_update_check",
+      "stars": 2,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
       "candidates": []
     }
   ]

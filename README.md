@@ -37,48 +37,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-11-28 共收录 **31545** 个经核实的仓库。它们长这样：
+截至 2026-11-28 共收录 **31811** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 31545))
-    界面与体验 · 7848
+  root((DSH 插件生态 31811))
+    界面与体验 · 7911
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 5265
+    Agent 自动化与工作流 · 5314
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 4988
+    开发者工具 · 5036
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 3462
+    实用工具与其他 · 3475
       文件与编码
       格式转换
-    知识与研究 · 2162
+    知识与研究 · 2187
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2144
+    设计媒体与视觉 · 2170
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 1853
+    集成与分享 · 1861
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1756
+    生态与资源 · 1764
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1082
+    网页与浏览器 · 1090
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
-    多 Agent 编排协作 · 985
+    多 Agent 编排协作 · 1003
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
@@ -344,14 +344,14 @@ mindmap
 
 | 项目 | 简介 | 创建日期 |
 | --- | --- | --- |
-| [duduk233/miliastra-beyond-simulator](https://github.com/duduk233/miliastra-beyond-simulator) | 千星沙箱模拟器：Lua 驱动的 2D 奇域外置沙箱，同一份内容接入 DeepSeek Harness、Web 与 MCP 三端。 | 2026-09-23 |
-| [xiazeying/dsh-liang-rheostat](https://github.com/xiazeying/dsh-liang-rheostat) | 8 档滑动变阻器：拖动一刀切全屏交叉淡化壁纸与模型推理等级，装饰与功能二合一。 | 2026-11-27 |
-| [merrily01/dsh-quotacat](https://github.com/merrily01/dsh-quotacat) | LLM 供应商用量配额监控：输入框停靠胶囊、详情弹窗、阈值提醒与配额查询工具，已支持 GLM Coding Plan。 | 2026-11-26 |
-| [Yang-wudi/dsh-video-gen](https://github.com/Yang-wudi/dsh-video-gen) | 文生视频/图生视频插件：接 DashScope Wanx、豆包 Seedance、Google Veo、OpenAI Sora 与兼容中转。 | 2026-08-26 |
-| [kaideng1234/dsh-speech-loop](https://github.com/kaideng1234/dsh-speech-loop) | 实时语音回路：流式本地语音识别、VAD 自动发送、带预滚的抢占打断与 14 个中文音色。 | 2026-11-27 |
-| [polchan/dsh-group-chat](https://github.com/polchan/dsh-group-chat) | 多模型 bot 群聊：真实 DSH Agent 成员、流式对话、文件工具与房间内执行日志。 | 2026-11-27 |
-| [mantou132/dsh-plugin-agentdeck](https://github.com/mantou132/dsh-plugin-agentdeck) | 零配置手机远程控制：自动装 ACP 与 agentdeckd 并自启，配对二维码与保持唤醒控制。 | 2026-11-27 |
-| [linzhong-lin/dsh-qqbot](https://github.com/linzhong-lin/dsh-qqbot) | QQ 频道桥接：基于 OpenQQ（OneBot v11）的一对一/群聊桥接、语音合成发送与侧栏面板。 | 2026-11-27 |
+| [LJL454/dsh-computer-use](https://github.com/LJL454/dsh-computer-use) | 给 DSH 装上「一双手」：截屏看屏、控制鼠标键盘与窗口控件，支持批处理动作与可读的失败原因。 | 2026-10-18 |
+| [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | 面向 Agent 的 Google 趋势查询：用 59 个 Google Ads 锚点校准，输出每日真实搜索量。 | 2026-11-25 |
+| [KasLee14/Bangumi-MCP-Lite](https://github.com/KasLee14/Bangumi-MCP-Lite) | 本地只读 Bangumi MCP Server：动画/游戏条目与收藏查询，面向所有标准 MCP 客户端。 | 2026-11-28 |
+| [Leosheepzhz/dsh-orchestrator](https://github.com/Leosheepzhz/dsh-orchestrator) | 双模型三角色编排：规划者、编码执行者与只读独立评审，按会话配模型并保留物理只读约束。 | 2026-11-28 |
+| [QXingYShu/dsh-boot-animation](https://github.com/QXingYShu/dsh-boot-animation) | 鲸鱼娘启动加载动画：点击进入、多片随机、启动进度可见、失败有兜底，不改 DSH 本体源码。 | 2026-11-28 |
+| [wuchengfeng/dsh-paste-image-compat](https://github.com/wuchengfeng/dsh-paste-image-compat) | 修复粘贴截图报「仅支持 PNG/JPG/WebP/GIF」：把 TIFF 与误标剪贴板图先修成 PNG 再交给输入框。 | 2026-11-28 |
+| [Bluebagbag/dsh-read-together](https://github.com/Bluebagbag/dsh-read-together) | 陪读面板：一节 200~300 字，旁边有个跟着你读、会说话也会闭嘴的朋友。 | 2026-11-28 |
+| [WantToSnuggle/dsh-cocos-workbench](https://github.com/WantToSnuggle/dsh-cocos-workbench) | 在 DSH 里驱动 Cocos Creator 4：建项目、异步构建、本地预览、场景 MCP 工具与右侧栏工作台。 | 2026-11-27 |
 
 ## 📣 作者自荐
 
@@ -382,7 +382,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-11-28，全量目录收录 **31545** 个仓库、**42** 种主要语言；其中 **29031** 个声明了许可证，**31193** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-11-28，全量目录收录 **31811** 个仓库、**42** 种主要语言；其中 **29277** 个声明了许可证，**31458** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

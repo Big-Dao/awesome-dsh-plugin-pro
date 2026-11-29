@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -321,6 +321,54 @@
     "soyoungzsy/soya-workflows": {
       "reason": "作者声明仓库文件已损坏并停用安装（README 明示不要运行 install.sh 或当作有效 Skill 安装），当前无可安装插件",
       "date": "2026-11-28"
+    },
+    "gitruozhi/dsh-mini-win": {
+      "reason": "DSH agent 预设包（preset.yml + agent.cordis.yml，官方 minimal 预设的 Windows 双持久 shell 变体）：README 的安装是把仓库 git clone 进 ~/.dsh/.agent-presets/mini-win，无插件清单，不走 dsh plugin add",
+      "date": "2026-11-29"
+    },
+    "gorilla-kevv/scnu-thesis-formatter": {
+      "reason": "Agent Skill（SKILL.md + python-docx/matplotlib 脚本）：安装是把仓库目录复制进 ~/.dsh/skills/ 或用 scripts/package_skill.py 打包 .skill 导入，没有 cordis 插件或 dsh bundle 清单",
+      "date": "2026-11-29"
+    },
+    "hackmagic/ai-to-sheet-music": {
+      "reason": "Skill 形态：plugin/ 目录实为 SKILL.md + install.py + agents/references（install.py 复制进 %USERPROFILE%\\.agents\\skills\\），管线跑在独立 Python venv（requirements.txt/torch），没有 cordis 插件或 dsh bundle 清单",
+      "date": "2026-11-29"
+    },
+    "hejielijob-commits/semarail": {
+      "reason": "企业语义层控制台/服务产品（pnpm monorepo：@hejielijob/semarail-core tarball 全局 npm 安装 + Python 语义运行时 + Console + 数据库驱动），是独立 server/console 部署，不是装入 DSH 的插件/bundle",
+      "date": "2026-11-29"
+    },
+    "hnlg-coder/dsh-sisyphus-presets": {
+      "reason": "DSH agent 预设包（sisyphus / sisyphus-oracle 两个预设目录 + team-orchestration skill）：安装是 Copy-Item 目录进 $DSH_HOME\\.agent-presets 与 skills 目录，声明式预设无构建、无插件清单，没有 dsh plugin add 安装路径",
+      "date": "2026-11-29"
+    },
+    "huguangyu666/open-source-first-skill": {
+      "reason": "Agent Skill（SKILL.md + references 检索战术手册）：安装是把项目放入 ~/.dsh/skills/open-source-first/ 或 ~/.agents/skills/（另有 Claude Code 路径），热重载识别，没有 cordis 插件或 dsh bundle 清单",
+      "date": "2026-11-29"
+    },
+    "ig50-service/ig50-skill": {
+      "reason": "标准 Agent Skill（SKILL.md + scripts/references）：安装是 git clone --depth 1 进 ~/.agents/skills/ig50（或 ~/.dsh/skills），仓库自述为兼容 Claude Code/DSH 的 skill 目录形态，没有插件清单",
+      "date": "2026-11-29"
+    },
+    "karurukaruru/agent-software-map": {
+      "reason": "Agent Skill（SKILL.md + references + agents 模板）：安装是 git clone 进 ~/.codex/skills 或 ~/.claude/skills 等 Agent Skills 目录，没有 cordis 插件或 dsh bundle 清单",
+      "date": "2026-11-29"
+    },
+    "lcylym/dsh-plugin-compat-guardian": {
+      "reason": "CI 兼容性守护工具：npm exec 从 github 引导（onboard）进其他插件仓库开 PR 加 GitHub Actions workflow，作用对象是插件仓库的 CI 而非 DSH 宿主，本身不是装入 DSH 的插件/bundle",
+      "date": "2026-11-29"
+    },
+    "liyixuan201211/dsh-audio-read": {
+      "reason": "Agent skill（SKILL.md + scripts/audio.mjs）：安装是 git clone 进 ~/.dsh/skills/audio-read 后用 uv 建 Python 3.12 venv 装依赖（模型首次使用时下载），没有 cordis 插件或 dsh bundle 清单",
+      "date": "2026-11-29"
+    },
+    "moming114514/sanye-dsh": {
+      "reason": "SurfCore 的个人改造分支：独立 Node 桥接进程（git clone + npm install + systemd surfcore-bridge 服务 + 127.0.0.1:7800 管理面板），桥接 NapCat/OneBot 与 DSH，是网关部署方案而非装入 DSH 的插件/bundle",
+      "date": "2026-11-29"
+    },
+    "nataliwhite20534-droid/dsh-xhs-collector": {
+      "reason": "文档/验证仓库：内容是第三方 PyPI 包 cn-scraper-mcp（小红书采集 engine）在 DSH 中的使用验证与错误码对照，安装目标 pip install cn-scraper-mcp 是别人的包不是本仓库；仓库自身只有单个 xhs-batch-search.py 脚本，无插件/bundle 清单",
+      "date": "2026-11-29"
     }
   }
 }

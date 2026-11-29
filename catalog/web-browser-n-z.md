@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **476**
+- 本册收录 / Entries in this volume: **480**
 - 快照日期 / Snapshot date: **2026-11-28 UTC**
-- 最近人工复核 / Last review merge: **2026-11-28**
+- 最近人工复核 / Last review merge: **2026-11-29**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -278,14 +278,17 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [qq-24/dsh-web-fetch-fallback](https://github.com/qq-24/dsh-web-fetch-fallback) | Transparent local-fetch fallback for DeepSeek Harness: when the configured web_fetch provider fails, fetch the URL directly and return a successful result to the same tool. | JavaScript | 0 | MIT | 2026-11-13 |
 | [quei4r/dsh-host-kimi-search](https://github.com/quei4r/dsh-host-kimi-search) | Zero-config Kimi Coding web search provider for DeepSeek Harness: reuses the local kimi-coding credential, install and web_search just works. | JavaScript | 0 | MIT | 2026-08-19 |
 | [qunqin24/dsh-plugin-search-hub](https://github.com/qunqin24/dsh-plugin-search-hub) | Multi-engine web search plugin for DeepSeek Harness: free AI search rotation with cooldown, Tavily/Brave/Serper/Exa/Perplexity/Jina/Bocha/SearXNG, settings page. | TypeScript | 0 | MIT | 2026-10-19 |
+| [QwQBiG/dsh-chaoxing](https://github.com/QwQBiG/dsh-chaoxing) | DSH plugin: reads a whole Chaoxing assignment, answers it, fills the options and blanks, then stops before Submit. 学习通答题填充，永不提交。 | JavaScript | 0 | Apache-2.0 | 2026-11-28 |
 | [qwunros/dsh-insider-browser-use](https://github.com/qwunros/dsh-insider-browser-use) | 让dsh（以及你）使用浏览器 | JavaScript | 0 | MIT | 2026-11-20 |
 | [qwunros/dsh-search-mgr](https://github.com/qwunros/dsh-search-mgr) | 配置dsh的搜索提供商。目前已支持Exa、DeepSeek（其他供应商后续更新） | JavaScript | 0 | MIT | 2026-11-20 |
+| [QXingYShu/dsh-client-ui-sidebrowser](https://github.com/QXingYShu/dsh-client-ui-sidebrowser) | Right-sidebar browser for the DeepSeek Harness Web GUI: open DeepSeek web, Bing, 百度/有道翻译 or any URL beside your conversation, let the agent read and operate the page, and act on selected text with AI解释 (through the DeepSeek web session) or 翻译. | TypeScript | 0 | MIT | 2026-11-28 |
 | [r-ayin/dsh-web-search-bing](https://github.com/r-ayin/dsh-web-search-bing) | Keyless Bing HTML search provider plus a relay-aware fetch provider with per-hop redirect validation for the dsh web seam. | — | 0 | MIT | 2026-11-08 |
 | [r-ayin/dsh-web-search-duck](https://github.com/r-ayin/dsh-web-search-duck) | Web search provider that bridges an OpenAI Responses-API-compatible endpoint with the web_search_preview tool into the dsh web seam. | JavaScript | 0 | MIT | 2026-11-08 |
 | [RailgunHamster/dsh-web-search](https://github.com/RailgunHamster/dsh-web-search) | A DeepSeek Harness plugin for selecting and routing web search providers. | JavaScript | 0 | — | 2026-10-18 |
 | [referiw/dsh-plugin-tieba](https://github.com/referiw/dsh-plugin-tieba) | 只读百度贴吧的 DeepSeek Harness 插件：全量翻页、动态抽样、楼中楼、按楼层取图 | JavaScript | 0 | MIT | 2026-11-07 |
 | [rjn32s/dsh-whois-plugin](https://github.com/rjn32s/dsh-whois-plugin) | RDAP-backed whois tool plugin for DeepSeek Harness (dsh) — look up domain registration data as a model tool | JavaScript | 0 | MIT | 2026-08-22 |
 | [rm-Vstar/web-search-tinyfish](https://github.com/rm-Vstar/web-search-tinyfish) | A TinyFish web searching plugin for Deepseek Harness | TypeScript | 0 | MIT | 2026-08-28 |
+| [Robin-soulmate/dsh-browser-bridge](https://github.com/Robin-soulmate/dsh-browser-bridge) | DSH 浏览器操控：本机 WebSocket 桥 + Chromium 扩展，让智能体在你自己的浏览器里读页面、点按钮、填表单、截图。全程只走 127.0.0.1。 | JavaScript | 0 | MIT | 2026-11-28 |
 | [rocklau/dsh-rss-reader](https://github.com/rocklau/dsh-rss-reader) | OpenBook RSS Reader as a DeepSeek Harness (dsh) Web UI plugin: RSS tab in the conversation view ring, sidebar go-to-RSS shortcut, ambient article awareness, discuss-into-chat, notes/highlights, sync, agent tools and chat commands. | JavaScript | 0 | MIT | 2026-09-30 |
 | [RomanticMysteryLH/dsh-workbuddy-fetch](https://github.com/RomanticMysteryLH/dsh-workbuddy-fetch) | Routes the dsh web_fetch tool through the WorkBuddy desktop app gateway using its existing sign-in, with a configurable fallback to the built-in HTTP fetcher. | JavaScript | 0 | NOASSERTION | 2026-11-18 |
 | [ROY32172310/dsh-ego-webqa](https://github.com/ROY32172310/dsh-ego-webqa) | DSH bundle exposing ego-webqa as a native MCP delivery audit tool | JavaScript | 0 | MIT | 2026-10-31 |
@@ -321,6 +324,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [SivanCola/dsh-deepseek-search](https://github.com/SivanCola/dsh-deepseek-search) | DeepSeek Harness plugin: standalone-key DeepSeek web search — a left-sidebar search panel plus a deepseek_search tool for every model (独立 DeepSeek API Key) | JavaScript | 0 | MIT | 2026-11-10 |
 | [sjk1949/orca-cat](https://github.com/sjk1949/orca-cat) | A third-party launcher for the DeepSeek Harness. | C# | 0 | MIT | 2026-08-20 |
 | [skillre/dsh-plugin-tavily-firecrawl](https://github.com/skillre/dsh-plugin-tavily-firecrawl) | Tavily search and Firecrawl fetch providers for the DeepSeek Harness web seam, with a rotating multi-key credential pool | TypeScript | 0 | MIT | 2026-11-08 |
+| [Skirja/dsh-sidebar-browser-driver](https://github.com/Skirja/dsh-sidebar-browser-driver) | Agent tools for the DeepSeek Harness Desktop sidebar browser: open, inspect, click, type, upload, screenshot, console, network, and tabs. | JavaScript | 0 | MIT | 2026-11-28 |
 | [slow-stack/baleen](https://github.com/slow-stack/baleen) | 信息源聚合 DSH 插件：定时摄取 RSS / B 站 / YouTube，读正文与字幕做本地预筛和三档判断，每轮出一份增量汇报。彻底不做平台互动。 | JavaScript | 0 | Apache-2.0 | 2026-11-11 |
 | [smallhug/tkless](https://github.com/smallhug/tkless) | 为 AI Agent 提供低 Token 网页提取、搜索与 MCP 接入的 Rust 工具 | Rust | 0 | — | 2026-11-10 |
 | [snow-The/dsh-browser](https://github.com/snow-The/dsh-browser) | Browser interaction for DeepSeek Harness: drive local Chrome/Edge via playwright-core (CDP). Open, snapshot, click, type, scroll, evaluate, screenshot. Real browser, local-only. | JavaScript | 0 | MIT | 2026-11-01 |

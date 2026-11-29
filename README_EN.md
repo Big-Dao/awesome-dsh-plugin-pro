@@ -37,48 +37,48 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-11-28 the catalog lists **31,545** verified repositories. Here is the shape of it:
+As of 2026-11-28 the catalog lists **31,811** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 31545))
-    UI and experience · 7848
+  root((DSH ecosystem 31811))
+    UI and experience · 7911
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 5265
+    Agents automation workflows · 5314
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 4988
+    Developer tools · 5036
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 3462
+    Utilities and more · 3475
       Files and encodings
       Format conversion
-    Knowledge and research · 2162
+    Knowledge and research · 2187
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2144
+    Design media and vision · 2170
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
-    Integrations and sharing · 1853
+    Integrations and sharing · 1861
       Chat import and sharing
       Remote access
       IM and external integrations
-    Ecosystem and resources · 1756
+    Ecosystem and resources · 1764
       Plugin markets and registries
       Skill libraries and plugin managers
       Templates and scaffolds
-    Web and browser · 1082
+    Web and browser · 1090
       Browser bridge and page control
       Web search with citations
       Archiving and web forensics
-    Multi-agent orchestration · 985
+    Multi-agent orchestration · 1003
       Subagents and orchestration boards
       Fleets and agent teams
       Role division and acceptance checks
@@ -344,14 +344,14 @@ Screened recent projects, updated from time to time:
 
 | Project | Description | Created |
 | --- | --- | --- |
-| [duduk233/miliastra-beyond-simulator](https://github.com/duduk233/miliastra-beyond-simulator) | A Genshin Miliastra sandbox simulator: a Lua-driven 2D external sandbox wired to DeepSeek Harness, Web and MCP alike. | 2026-09-23 |
-| [xiazeying/dsh-liang-rheostat](https://github.com/xiazeying/dsh-liang-rheostat) | An 8-tier rheostat slider: one drag swaps full-app cross-faded wallpapers and the model's reasoning effort at once. | 2026-11-27 |
-| [merrily01/dsh-quotacat](https://github.com/merrily01/dsh-quotacat) | LLM provider usage & quota monitoring: composer-dock pill, detail dialog, threshold alerts and a quota tool; GLM Coding Plan supported today. | 2026-11-26 |
-| [Yang-wudi/dsh-video-gen](https://github.com/Yang-wudi/dsh-video-gen) | Text/image-to-video generation for DashScope Wanx, Doubao Seedance, Google Veo, OpenAI Sora and compatible relays. | 2026-08-26 |
-| [kaideng1234/dsh-speech-loop](https://github.com/kaideng1234/dsh-speech-loop) | A real-time voice loop: streaming local speech-to-text, VAD auto-send, barge-in with pre-roll and 14 Chinese edge-tts voices. | 2026-11-27 |
-| [polchan/dsh-group-chat](https://github.com/polchan/dsh-group-chat) | Multi-model bot group chats: real DSH Agent members, streaming, file tools and in-room execution logs. | 2026-11-27 |
-| [mantou132/dsh-plugin-agentdeck](https://github.com/mantou132/dsh-plugin-agentdeck) | Zero-config mobile remote control: auto-installs ACP & agentdeckd with autostart, pairing QR code and keep-awake controls. | 2026-11-27 |
-| [linzhong-lin/dsh-qqbot](https://github.com/linzhong-lin/dsh-qqbot) | QQ channel bridge over OpenQQ (OneBot v11): one-to-one and group chat, TTS sends, proactive-chat timers and a sidebar panel. | 2026-11-27 |
+| [LJL454/dsh-computer-use](https://github.com/LJL454/dsh-computer-use) | A pair of hands for DSH: screenshot reading plus mouse, keyboard and window control, with batch actions and readable failure reasons. | 2026-10-18 |
+| [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | Google Trends for agents: 59 Google Ads anchors calibrate daily true search volume; open-source MIT, CLI & MCP. | 2026-11-25 |
+| [KasLee14/Bangumi-MCP-Lite](https://github.com/KasLee14/Bangumi-MCP-Lite) | A local read-only Bangumi MCP server: anime/game subject and collection lookups for any standard MCP client. | 2026-11-28 |
+| [Leosheepzhz/dsh-orchestrator](https://github.com/Leosheepzhz/dsh-orchestrator) | Dual-model, three-role orchestration: planner, coding executor and physically read-only reviewer, with per-session model menus. | 2026-11-28 |
+| [QXingYShu/dsh-boot-animation](https://github.com/QXingYShu/dsh-boot-animation) | Whale-girl boot splash: click-to-enter, randomized clips, visible progress, fail-safe fallback — no host source touched. | 2026-11-28 |
+| [wuchengfeng/dsh-paste-image-compat](https://github.com/wuchengfeng/dsh-paste-image-compat) | Fixes the "only PNG/JPG/WebP/GIF" paste error: repairs TIFF and mislabelled clipboard images into PNG before the composer refuses them. | 2026-11-28 |
+| [Bluebagbag/dsh-read-together](https://github.com/Bluebagbag/dsh-read-together) | A companion reading panel: 200–300 characters a beat, with a friend who reads along — and knows when to hush. | 2026-11-28 |
+| [WantToSnuggle/dsh-cocos-workbench](https://github.com/WantToSnuggle/dsh-cocos-workbench) | Drive Cocos Creator 4 from DSH: project creation, async builds, local preview, scene MCP tools and a sidebar workbench. | 2026-11-27 |
 
 ## 📣 Author showcase
 
@@ -382,7 +382,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-11-28, the catalog lists **31,545** repositories across **42** primary languages; **29,031** declare a license and **31,193** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-11-28, the catalog lists **31,811** repositories across **42** primary languages; **29,277** declare a license and **31,458** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

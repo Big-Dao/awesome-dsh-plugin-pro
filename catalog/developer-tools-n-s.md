@@ -4,9 +4,9 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **887**
+- 本册收录 / Entries in this volume: **893**
 - 快照日期 / Snapshot date: **2026-11-28 UTC**
-- 最近人工复核 / Last review merge: **2026-11-28**
+- 最近人工复核 / Last review merge: **2026-11-29**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -516,7 +516,10 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [nirvanaslash/dsh-bat2exe](https://github.com/nirvanaslash/dsh-bat2exe) | Compile Windows .bat/.cmd launchers into real .exe shells from inside DeepSeek Harness: generated icon, C# wrapper, csc compile, optional shortcuts. | JavaScript | 0 | — | 2026-09-12 |
 | [niushuanan/dsh-adaptive-update](https://github.com/niushuanan/dsh-adaptive-update) | Check upstream manually or every six hours, use a narrowly scoped agent for compatibility work, and switch atomically with rollback. | TypeScript | 0 | MIT | 2026-10-06 |
 | [niushuanan/dsh-parallel-worktree](https://github.com/niushuanan/dsh-parallel-worktree) | Move parallel tasks into isolated Git worktrees, inspect conflicts, and merge the results safely into the current branch. | JavaScript | 0 | MIT | 2026-10-06 |
+| [nminhha229-dev/dsh-CLI-Anything](https://github.com/nminhha229-dev/dsh-CLI-Anything) | CLI hub for DSH: list, search, install and actually run cli-hub harnesses — with a real dependency probe that says whether a CLI is usable on this machine instead of just echoing its requirements. | JavaScript | 0 | Apache-2.0 | 2026-11-28 |
 | [nobu121/dsh-npm-runner](https://github.com/nobu121/dsh-npm-runner) | DeepSeek Harness plugin: discovers the npm/pnpm/yarn/bun scripts of the current workspace (never descending into node_modules) and runs any of them in the background from a compact control in the composer area or the session header. | JavaScript | 0 | MIT | 2026-09-11 |
+| [noctisynth/dsh-codex-provider](https://github.com/noctisynth/dsh-codex-provider) | DSH provider for the official ChatGPT open-source app protocol | TypeScript | 0 | — | 2026-11-28 |
+| [noctisynth/dsh-plugin-rioterm](https://github.com/noctisynth/dsh-plugin-rioterm) | Interactive Rio WebAssembly terminal for DeepSeek Harness | JavaScript | 0 | MIT | 2026-11-28 |
 | [Npaobi/dsh-workspace-drift](https://github.com/Npaobi/dsh-workspace-drift) | 项目环境体检助手 | TypeScript | 0 | — | 2026-08-17 |
 | [nu0y4/dsh-manual-bg](https://github.com/nu0y4/dsh-manual-bg) | One-click move a running shell command to the background in DeepSeek Harness: a run tool whose card carries a small SVG U-turn button. | JavaScript | 0 | MIT | 2026-10-18 |
 | [nuaaweixinye/dsh-gme-test-generator](https://github.com/nuaaweixinye/dsh-gme-test-generator) | GME Test Generator workflow tools for DeepSeek Harness (dsh): pick interfaces, generate and repair tests through a local Python backend, poll progress, and decide with consent. | TypeScript | 0 | MIT | 2026-09-19 |
@@ -651,6 +654,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [RaditPasya/dsh-web-git-sidebar](https://github.com/RaditPasya/dsh-web-git-sidebar) | Git panel for DeepSeek Harness — branch dropdown, commit graph, and previews in the left rail, plus an always-on footer dock that follows your session | TypeScript | 0 | MIT | 2026-10-07 |
 | [railgun20001/dsh-error-digest](https://github.com/railgun20001/dsh-error-digest) | DSH 对话错误汇总插件：折叠工具失败、回合失败与模型重试，跨会话合并后按出现频次排序 | JavaScript | 0 | MIT | 2026-11-11 |
 | [ramwin/dsh-branch-cleaner](https://github.com/ramwin/dsh-branch-cleaner) | 冗余分支清理插件 (Branch cleaner for DeepSeek Harness): 找出已合并/已 squash 合并/已 rebase 落地/上游已删/PR 已合并的 git 分支, 默认只报告, 删除前自动备份. Detect and delete stale merged branches in DSH. | JavaScript | 0 | MIT | 2026-10-20 |
+| [ramwin/dsh-skill-repo-update](https://github.com/ramwin/dsh-skill-repo-update) | DSH skill bundle: batch-maintain a git super-repo and its submodules (fetch, ff/rebase subs, bump pointers, push). 主仓 + 子模块批量维护技能。 | Python | 0 | MIT | 2026-11-28 |
 | [raomaiping-hash/dsh-rgate](https://github.com/raomaiping-hash/dsh-rgate) | Remote access login gate for DeepSeek Harness Web: password wall, /api gating, session cookies, Remote Access settings. | JavaScript | 0 | MIT | 2026-09-12 |
 | [ravenli059/dsh-login](https://github.com/ravenli059/dsh-login) | 用于dsh-web加强安全性的插件，可设置用户名密码进行登录 | JavaScript | 0 | MIT | 2026-09-12 |
 | [Raysnows/dsh-codearts-complete](https://github.com/Raysnows/dsh-codearts-complete) | DSH tool: fill a block of code at a cursor position via Huawei Cloud CodeArts (thinking disabled). | JavaScript | 0 | MIT | 2026-11-22 |
@@ -741,6 +745,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [seonzzy/dsh-zen-adapter](https://github.com/seonzzy/dsh-zen-adapter) | OpenCode Zen free models for DeepSeek Harness, with live catalog discovery and no dependencies. | JavaScript | 0 | MIT | 2026-10-22 |
 | [Seraphoenixy/dsh-channel-hub](https://github.com/Seraphoenixy/dsh-channel-hub) | DeepSeek Harness 插件：集中管理多家模型渠道的账号、动态目录、额度与用量，本地 SQLite 记账。 | TypeScript | 0 | MIT | 2026-11-22 |
 | [seudut/dsh-remote-sudo](https://github.com/seudut/dsh-remote-sudo) | Ask for a sudo password in the DSH composer and run remote root commands over SSH without putting the password in the transcript. | JavaScript | 0 | MIT | 2026-10-25 |
+| [SeveNOlogy7/dsh-labview-mcp-kit](https://github.com/SeveNOlogy7/dsh-labview-mcp-kit) | LabVIEW MCP for DeepSeek Harness: mounts Zuehlke/labview-mcp with its 124 tool schemas revealed on demand, provisions the pinned runtime, and hands work to the eight upstream role agents. | JavaScript | 0 | MIT | 2026-11-28 |
 | [SeyanaA/dsh-lock](https://github.com/SeyanaA/dsh-lock) | DSH 锁屏 / Touch ID 验证插件：重启或 48 小时未验证需密码或 Touch ID 解锁，设置页配置，macOS 26 Liquid Glass 风格 | JavaScript | 0 | MIT | 2026-11-07 |
 | [SeyanaA/dsh-model-pin](https://github.com/SeyanaA/dsh-model-pin) | Pin the default provider/model for newly created DeepSeek Harness sessions (the in-session picker still works) and remind you when configured providers add new models. Primarily used together with SeyanaA/Codex-to-DSH-Bridge. DSH/Cordis plugin. | JavaScript | 0 | MIT | 2026-11-01 |
 | [Shadoso-w/dsh-cli-mode](https://github.com/Shadoso-w/dsh-cli-mode) | Command-line mode for the DeepSeek Harness web GUI: a composer line starting with ！ or ! runs as a real command in the session workspace instead of being sent to the model. | JavaScript | 0 | MIT | 2026-10-01 |
@@ -789,6 +794,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [simpleobj/dsh-web-login](https://github.com/simpleobj/dsh-web-login) | 轻量版 DSH Web 登录插件：用账号密码替代启动 token 链接，单实例单用户，scrypt 加密存储，无额外依赖。 | JavaScript | 0 | MIT | 2026-11-17 |
 | [singei8/DSH-TOKEN-feiyong](https://github.com/singei8/DSH-TOKEN-feiyong) | DSH（DeepSeek Harness）动态 Cordis 计费插件：按官方价目表逐笔计算 token 花费（缓存命中 / 未命中 / 输出），高峰低谷分时计价，含账户余额、单次与本对话统计，数据本地持久化。 | JavaScript | 0 | MIT | 2026-09-20 |
 | [sink-monster/dsh-ide-mode](https://github.com/sink-monster/dsh-ide-mode) | IDE mode for the DeepSeek Harness web client: a top-left switch that turns the shell into an Explorer / Search / Git workspace with an editor, a command drawer and the live conversation. | JavaScript | 0 | MIT | 2026-11-24 |
+| [sinyookkkk/godogen-dsh](https://github.com/sinyookkkk/godogen-dsh) | Godogen engine-guide and asset-gen skills for DeepSeek Harness | Python | 0 | NOASSERTION | 2026-11-28 |
 | [Siom126/dsh-plugin-storage-inspector](https://github.com/Siom126/dsh-plugin-storage-inspector) | DeepSeek Harness local storage analyzer &amp; read-only cross-project dependency governance plugin | JavaScript | 0 | MIT | 2026-11-08 |
 | [SiriusWJ/dsh-kimi-code-oauth](https://github.com/SiriusWJ/dsh-kimi-code-oauth) | DeepSeek Harness plugin for Kimi Code subscription OAuth | JavaScript | 0 | NOASSERTION | 2026-09-29 |
 | [sirnple/dsh-provider-hub](https://github.com/sirnple/dsh-provider-hub) | Model provider &amp; account manager for DeepSeek Harness: multi-account API keys, failover, usage/quota panel, native Grok Build OAuth | JavaScript | 0 | MIT | 2026-11-10 |

@@ -367,13 +367,14 @@ async function syncRenames(renames, repositories, previousRepositories) {
     return { applied: [], review: [], identityChanges: [] };
   }
   const load = (name) => readFile(resolve(root, name), 'utf8').then(JSON.parse);
-  const [approved, curated, packages, descriptionsZh, descriptionsEn, featured] = await Promise.all([
+  const [approved, curated, packages, descriptionsZh, descriptionsEn, featured, selectionMeta] = await Promise.all([
     load('data/approved.json'),
     load('data/curated.json'),
     load('data/packages.json'),
     load('data/leaderboard-descriptions-zh.json'),
     load('data/leaderboard-descriptions-en.json'),
     load('data/featured.json'),
+    readOptionalJson('data/plugin-selection-meta.json', { meta: {} }),
   ]);
   const watched = [
     ...Object.keys(approved),
@@ -395,6 +396,7 @@ async function syncRenames(renames, repositories, previousRepositories) {
       packages,
       descriptions: [descriptionsZh, descriptionsEn],
       featured,
+      selectionMeta: selectionMeta.meta ?? {},
     },
     renames,
   );
@@ -408,6 +410,7 @@ async function syncRenames(renames, repositories, previousRepositories) {
       save('data/leaderboard-descriptions-zh.json', sync.descriptions[0]),
       save('data/leaderboard-descriptions-en.json', sync.descriptions[1]),
       save('data/featured.json', { ...featured, entries: sync.featuredEntries }),
+      save('data/plugin-selection-meta.json', { ...selectionMeta, meta: sync.selectionMeta }),
     ]);
   }
   return { applied: sync.applied, review: sync.review, identityChanges };

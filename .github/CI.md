@@ -27,6 +27,7 @@ flowchart TD
 | `publish-npm-feed.yml` | 宿主索引成功、feed 脚本变更、手动 | 仅跑快速数据校验（validate-packages / validate-market-catalog）、digest 去重、OIDC 发布（schema 4 目录 + packages.json sidecar），刷新 jsDelivr 缓存并触发 npmmirror 同步（失败只告警）；超时 10 分钟。重型回归测试只在 `validate-curated.yml` 中运行 |
 | `refresh-showcase.yml` | SHOWCASE.md 变更、手动 | 更新中英文 README 展示区 |
 | `reverify-packages.yml` | 每周一 23:33、手动 | 在线复核映射；仅报告，不改映射 |
+| `check-external-freshness.yml` | 每日 11:17（Asia/Singapore）、手动 | 独立探测 npm、npmmirror、jsDelivr、unpkg、网站代理与官方索引别名实际服务的版本/SHA；strict 模式下镜像不一致会失败，报告作为 artifact 保留 |
 | `validate-pr.yml` | PR 打开、更新、改标题/标签等 | 从 base 执行规则校验，不执行 PR 代码 |
 | `validate-curated.yml` | 相关 PR、main 脚本/工作流变更、手动 | actionlint、两组测试（含 feed 发布/提取回归测试，publish-npm-feed 不再重复运行）、在线策展校验、目录同步及 feed 生成验证 |
 | `validate-curation-push.yml` | main 审批/策展变更、手动 | 直接合入 main 时的策展与目录同步兜底 |

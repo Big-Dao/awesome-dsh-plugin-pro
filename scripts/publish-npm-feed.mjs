@@ -46,6 +46,23 @@ const compactCatalog = buildCompactMarketCatalog(catalog);
 const packagesRaw = await readFile(resolve(root, 'data/packages.json'), 'utf8');
 const selectionMetaRaw = await readFile(resolve(root, 'data/plugin-selection-meta.json'), 'utf8');
 const selectionMeta = JSON.parse(selectionMetaRaw);
+const selectionMetaErrors = [];
+if (!selectionMeta || typeof selectionMeta !== 'object' || selectionMeta === null || typeof selectionMeta.meta !== 'object' || Array.isArray(selectionMeta.meta)) {
+  selectionMetaErrors.push('top-level meta must be an object');
+} else {
+  for (const [key, value] of Object.entries(selectionMeta.meta)) {
+    if (!/^[a-z0-9._-]+\/[a-z0-9._-]+$/.test(key)) selectionMetaErrors.push(`${key}: key must be a lowercase owner/repo slug`);
+    if (!value || typeof value.s !== 'string' || value.s.length < 10 || value.s.length > 200) selectionMetaErrors.push(`${key}: s must be 10-200 chars`);
+    if (!Array.isArray(value?.k) || value.k.length < 2 || value.k.length > 15 || value.k.some((word) => typeof word !== 'string' || !word || word.length > 50)) {
+      selectionMetaErrors.push(`${key}: k must be 2-15 non-empty strings of at most 50 chars`);
+    }
+    if (selectionMetaErrors.length >= 10) break;
+  }
+}
+if (selectionMetaErrors.length) {
+  console.error(`data/plugin-selection-meta.json is invalid:\n${selectionMetaErrors.map((error) => `  ✗ ${error}`).join('\n')}`);
+  process.exit(1);
+}
 // The digest certifies the data content alone: feed_version/published_at are
 // volatile publish metadata stamped into the shipped catalog only after the
 // digest is fixed — including them here would make every rebuild a new

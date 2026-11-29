@@ -1,0 +1,33 @@
+name: Check external feed freshness
+
+# Independent consumer-side observability: the publish workflow can prove that
+# npm accepted a package, but only these probes prove what jsDelivr, unpkg,
+# npmmirror, the website proxy, and the official index aliases actually serve.
+# Runs after the normal nightly publication window and on demand. Strict mode
+# fails when the mirrors disagree with npm latest or the index aliases diverge.
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 22
+      - name: Probe registries, CDN mirrors, website proxy, and index aliases
+        run: node scripts/check-external-freshness.mjs --strict > freshness-report.json
+      - name: Upload the freshness report
+        if: always()
+        uses: actions/upload-artifact@b7c0e2a76f22edeb9d24e8d08f36d5008d0615f8 # v6
+        with:
+          name: external-freshness-report
+          path: freshness-report.json
+          if-no-files-found: ignore

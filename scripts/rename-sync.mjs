@@ -62,7 +62,7 @@ function syncMappedTargets(record, from, to) {
 /** Apply same-owner renames to the curation data; return per-file results and
  * the renames left for review (owner transfers, plus renames with nothing to sync). */
 export function applyRenames(
-  { approved = {}, curated = {}, packages = { entries: {} }, descriptions = [], featured },
+  { approved = {}, curated = {}, packages = { entries: {} }, descriptions = [], featured, selectionMeta = {} },
   renames,
 ) {
   const result = {
@@ -71,6 +71,7 @@ export function applyRenames(
     packages: { ...packages, entries: { ...packages.entries } },
     descriptions: descriptions.map((dict) => ({ ...dict })),
     featuredEntries: [...(featured?.entries ?? [])],
+    selectionMeta: { ...selectionMeta },
     applied: [],
     review: [],
   }
@@ -96,6 +97,8 @@ export function applyRenames(
     const packagesKey = storedKey(result.packages.entries, fromLower)
     if (packagesKey !== undefined)
       moves.push([result.packages.entries, packagesKey, rename.to.toLowerCase()])
+    const selectionKey = storedKey(result.selectionMeta, fromLower)
+    if (selectionKey !== undefined) moves.push([result.selectionMeta, selectionKey, rename.to.toLowerCase()])
     const descriptionMoves = []
     for (const dict of result.descriptions) {
       const key = storedKey(dict, fromLower)

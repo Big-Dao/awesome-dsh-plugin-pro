@@ -44,6 +44,7 @@ const baseData = () => ({
     { 'other/keep': '另一条' },
   ],
   featured: { entries: [{ full_name: 'Owner/Old-Repo', description: '精选' }] },
+  selectionMeta: { 'owner/old-repo': { s: '旧仓库选择摘要', k: ['旧仓', '选择'] } },
 });
 
 test('only github slug contexts move; npm names and #ref pins stay byte-identical', () => {
@@ -72,6 +73,7 @@ test('same-owner pure renames sync references and keep the original approval', (
   assert.equal(result.packages.entries['owner/old-repo'], undefined);
   assert.deepEqual(result.descriptions[0], { 'owner/new-repo': '旧名描述' });
   assert.deepEqual(result.featuredEntries, [{ full_name: 'Owner/New-Repo', description: '精选' }]);
+  assert.deepEqual(result.selectionMeta, { 'owner/new-repo': { s: '旧仓库选择摘要', k: ['旧仓', '选择'] } });
 });
 
 test('owner transfers and reference-free renames stay in the review queue', () => {

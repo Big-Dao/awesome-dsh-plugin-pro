@@ -59,6 +59,19 @@ test('invalid install mappings never reach npm', async (t) => {
   assert.doesNotMatch(result.stdout, /MOCK_NPM_PUBLISH/);
 });
 
+test('invalid selection metadata never reaches npm', async (t) => {
+  const root = await fixture(t);
+  const file = resolve(root, 'data/plugin-selection-meta.json');
+  const meta = JSON.parse(await readFile(file, 'utf8'));
+  const [slug] = Object.keys(meta.meta);
+  meta.meta[slug].s = 'short';
+  await writeFile(file, JSON.stringify(meta));
+  const result = await run(root, 'return {status:404,ok:false}');
+  assert.notEqual(result.status, 0);
+  assert.match(result.stderr, /plugin-selection-meta\.json is invalid/);
+  assert.doesNotMatch(result.stdout, /MOCK_NPM_PUBLISH/);
+});
+
 test('first publication, unchanged feed no-op and homepage correction', async (t) => {
   const root = await fixture(t);
   const first = await run(root, 'return {status:404,ok:false}');

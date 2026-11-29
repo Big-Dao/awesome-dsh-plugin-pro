@@ -12,7 +12,7 @@ flowchart TD
   Publish -. main 前进时最多两次重新生成 .-> Host
   Publish --> R2["推送 index / audit / release 快照到 Cloudflare R2 (Plan A)"]
   Host --> NPM["npm OIDC 发布"]
-  NPM --> Feed["npm feed: market-catalog-v4.json (schema 4) + market-catalog.json (schema 3) + packages.json"]
+  NPM --> Feed["npm feed: market-catalog-v4.json (schema 4) + packages.json + plugin-selection-meta.json"]
 ```
 
 图中的跨工作流箭头使用 `workflow_run`，只接受成功的 main 运行。所有数据源变更与补映射任务均先汇入宿主索引，再由宿主索引串联 Cloudflare R2 镜像与 npm feed 发布，避免 `entries[]` 与 `subscription` 口径分裂。最长正常链为「快照/映射任务 → 宿主索引 → npm feed」（深度 2，低于 GitHub 三层级联限制）。`publish-r2` 是 `continue-on-error`：上传失败只留 `::error::` 标注，不会让宿主运行变红、导致网关的 GitHub 路径拒绝已发布的新版本；上传后会逐个回读校验，全部一致才翻转 `latest.json`。宿主索引运行失败时 npm feed 仍按 main 上已发布的索引发布，避免已合入的映射/精选改动被挡住；下一次成功刷新会重新对齐两者。

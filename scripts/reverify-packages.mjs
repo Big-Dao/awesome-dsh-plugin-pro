@@ -24,7 +24,7 @@
 // how to resolve them) is scripts/catalog-mappings.mjs now; the retired
 // --write-pending pass only ever saw the old 1000-entry schema-2 feed.
 
-import { appendFile, readFile } from 'node:fs/promises';
+import { appendFile, readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { extractInstallTargets, npmBase } from './readme-install.mjs';
@@ -32,6 +32,8 @@ import { extractInstallTargets, npmBase } from './readme-install.mjs';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const README_NAMES = ['README.md', 'readme.md', 'README.zh-CN.md', 'README_zh.md', 'README_CN.md', 'README.zh.md', 'README-EN.md', 'README_EN.md'];
 const CONCURRENCY = 10;
+const jsonReportArg = process.argv.find((arg) => arg.startsWith('--json-report='));
+const jsonReportPath = jsonReportArg?.slice('--json-report='.length);
 
 // Repositories whose DSH plugin install documentation lives in a subdirectory
 // README rather than the repository root (monorepos / multi-host projects).
@@ -402,19 +404,39 @@ async function main() {
   problems.push(...registryProblems);
 
   // ---------------------------------------------------------------------------
-  // Report.
+  // Report. Duplicate package rows used to print the same upstream drift once
+  // per copy; the review queue is keyed by unique problem text instead.
+  const uniqueProblems = [...new Set(problems)];
+  const uniqueNotes = [...new Set(notes)];
   console.log(`re-verified ${commandSlugs.length} command entries against upstream READMEs (${manualSkipped} manual skipped)`);
-  if (problems.length) {
-    console.error(`\n${problems.length} drift problem(s):`);
-    for (const problem of problems) console.error(`  ✗ ${problem}`);
-    await summaryBlock('⚠️ Packages mapping drift', problems.map((p) => `- ${p}`).join('\n'));
+  if (jsonReportPath) {
+    await writeFile(resolve(root, jsonReportPath), `${JSON.stringify({
+      generated_at: new Date().toISOString(),
+      command_entries: commandSlugs.length,
+      manual_skipped: manualSkipped,
+      drift_instances: problems.length,
+      unique_drift: uniqueProblems.length,
+      warning_instances: notes.length,
+      unique_warnings: uniqueNotes.length,
+      problems: uniqueProblems,
+      warnings: uniqueNotes,
+    }, null, 2)}\n`);
   }
-  if (notes.length) {
-    for (const note of notes) console.warn(`Warning: ${note}`);
-    await summaryBlock('Packages re-verification notes', notes.map((n) => `- ${n}`).join('\n'));
+  if (uniqueProblems.length) {
+    console.error(`\n${uniqueProblems.length} unique drift problem(s) (${problems.length} instances before dedupe):`);
+    for (const problem of uniqueProblems) console.error(`  ✗ ${problem}`);
+    await summaryBlock('⚠️ Packages mapping drift', uniqueProblems.map((p) => `- ${p}`).join('\n'));
+  }
+  if (uniqueNotes.length) {
+    for (const note of uniqueNotes) console.warn(`Warning: ${note}`);
+    const shown = uniqueNotes.slice(0, 200);
+    await summaryBlock(
+      'Packages re-verification notes',
+      `${shown.map((n) => `- ${n}`).join('\n')}${uniqueNotes.length > shown.length ? `\n- … and ${uniqueNotes.length - shown.length} more; see the JSON report artifact` : ''}`,
+    );
   }
 
-  if (problems.length) process.exit(1);
+  if (uniqueProblems.length) process.exit(1);
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

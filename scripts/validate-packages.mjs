@@ -94,6 +94,12 @@ const stringList = (entry, key, slug) => {
 
 let packageCount = 0;
 
+const canonicalPackageObject = (pkg) => JSON.stringify(
+  Object.keys(pkg ?? {})
+    .sort()
+    .map((key) => [key, pkg[key]]),
+);
+
 for (const [slug, entry] of Object.entries(entries)) {
   if (!LOWER_SLUG.test(slug)) {
     errors.push(`${slug}: key must be a lowercase owner/repo slug`);
@@ -144,9 +150,18 @@ for (const [slug, entry] of Object.entries(entries)) {
     if (!Array.isArray(pkgs) || pkgs.length === 0) {
       errors.push(`${slug}: command install needs a non-empty packages array`);
     } else {
+      const seenPackageObjects = new Map();
       for (const [index, pkg] of pkgs.entries()) {
         const where = `${slug} packages[${index}]`;
         packageCount += 1;
+        if (pkg && typeof pkg === 'object' && !Array.isArray(pkg)) {
+          const canonical = canonicalPackageObject(pkg);
+          if (seenPackageObjects.has(canonical)) {
+            errors.push(`${where}: exact duplicate of packages[${seenPackageObjects.get(canonical)}] — keep one copy`);
+          } else {
+            seenPackageObjects.set(canonical, index);
+          }
+        }
         if (typeof pkg.command !== 'string' || !pkg.command.includes('plugin')) {
           errors.push(`${where}: command must be a dsh plugin install command`);
         } else if (/[<>]/.test(pkg.command)) {

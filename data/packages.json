@@ -1386,12 +1386,6 @@
           "install": "@angelky7/dsh-browser-control",
           "source": "npm:@angelky7/dsh-browser-control",
           "command": "dsh plugin --profile web add @angelky7/dsh-browser-control"
-        },
-        {
-          "profile": "web",
-          "install": "@angelky7/dsh-browser-control",
-          "source": "npm:@angelky7/dsh-browser-control",
-          "command": "dsh plugin --profile web add @angelky7/dsh-browser-control"
         }
       ],
       "status": "readme-verified",
@@ -1596,12 +1590,6 @@
     },
     "asaiuta/dsh-session-hub": {
       "packages": [
-        {
-          "profile": "web",
-          "install": "dsh-session-hub",
-          "source": "npm:dsh-session-hub",
-          "command": "dsh plugin --profile web add dsh-session-hub"
-        },
         {
           "profile": "web",
           "install": "dsh-session-hub",
@@ -1815,12 +1803,6 @@
     },
     "baihejiangnan/dsh-session-context-menu": {
       "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/baihejiangnan/dsh-session-context-menu",
-          "source": "github:baihejiangnan/dsh-session-context-menu",
-          "command": "dsh plugin --profile web add github:baihejiangnan/dsh-session-context-menu"
-        },
         {
           "profile": "web",
           "install": "https://github.com/baihejiangnan/dsh-session-context-menu",
@@ -2979,12 +2961,6 @@
           "install": "dsh-taskboard",
           "source": "npm:dsh-taskboard",
           "command": "dsh plugin --profile web add dsh-taskboard"
-        },
-        {
-          "profile": "web",
-          "install": "dsh-taskboard",
-          "source": "npm:dsh-taskboard",
-          "command": "dsh plugin --profile web add dsh-taskboard"
         }
       ],
       "status": "readme-verified",
@@ -3759,12 +3735,6 @@
           "install": "dsh-plugin-wallpaper-engine",
           "source": "npm:dsh-plugin-wallpaper-engine",
           "command": "dsh plugin --profile web add dsh-plugin-wallpaper-engine"
-        },
-        {
-          "profile": "web",
-          "install": "dsh-plugin-wallpaper-engine",
-          "source": "npm:dsh-plugin-wallpaper-engine",
-          "command": "dsh plugin --profile web add dsh-plugin-wallpaper-engine"
         }
       ],
       "status": "readme-verified",
@@ -3848,12 +3818,6 @@
     },
     "eternalnight996/memory-eternal": {
       "packages": [
-        {
-          "profile": "desktop",
-          "install": "memory-eternal",
-          "source": "npm:memory-eternal",
-          "command": "dsh plugin --profile desktop add memory-eternal"
-        },
         {
           "profile": "desktop",
           "install": "memory-eternal",
@@ -4250,12 +4214,6 @@
     },
     "flymysql/dsh-remote": {
       "packages": [
-        {
-          "profile": "web",
-          "install": "dsh-remote",
-          "source": "npm:dsh-remote",
-          "command": "dsh plugin --profile web add dsh-remote"
-        },
         {
           "profile": "web",
           "install": "dsh-remote",
@@ -4872,18 +4830,6 @@
     },
     "han-1413141/dsh-cost-meter": {
       "packages": [
-        {
-          "profile": "web",
-          "install": "dsh-cost-meter",
-          "source": "npm:dsh-cost-meter",
-          "command": "dsh plugin --profile web add dsh-cost-meter"
-        },
-        {
-          "profile": "web",
-          "install": "dsh-cost-meter",
-          "source": "npm:dsh-cost-meter",
-          "command": "dsh plugin --profile web add dsh-cost-meter"
-        },
         {
           "profile": "web",
           "install": "dsh-cost-meter",
@@ -7099,12 +7045,6 @@
           "install": "https://github.com/LeemanCheung/dsh-task-dag",
           "source": "github:LeemanCheung/dsh-task-dag",
           "command": "dsh plugin --profile web add github:LeemanCheung/dsh-task-dag"
-        },
-        {
-          "profile": "web",
-          "install": "https://github.com/LeemanCheung/dsh-task-dag",
-          "source": "github:LeemanCheung/dsh-task-dag",
-          "command": "dsh plugin --profile web add github:LeemanCheung/dsh-task-dag"
         }
       ],
       "status": "readme-verified",
@@ -7655,18 +7595,6 @@
     },
     "lutrodev/dsh-roleplay": {
       "packages": [
-        {
-          "profile": "web",
-          "source": "npm:@lutrodev/dsh-roleplay",
-          "install": "@lutrodev/dsh-roleplay",
-          "command": "dsh plugin --profile web add -w @lutrodev/dsh-roleplay"
-        },
-        {
-          "profile": "web",
-          "source": "npm:@lutrodev/dsh-roleplay",
-          "install": "@lutrodev/dsh-roleplay",
-          "command": "dsh plugin --profile web add -w @lutrodev/dsh-roleplay"
-        },
         {
           "profile": "web",
           "source": "npm:@lutrodev/dsh-roleplay",
@@ -9853,12 +9781,6 @@
           "install": "https://github.com/PerryLink/dsh-memento",
           "source": "github:PerryLink/dsh-memento",
           "command": "dsh plugin --profile web add github:PerryLink/dsh-memento"
-        },
-        {
-          "profile": "web",
-          "install": "dsh-memento",
-          "source": "npm:dsh-memento",
-          "command": "dsh plugin --profile web add dsh-memento"
         },
         {
           "profile": "web",
@@ -12533,12 +12455,6 @@
           "install": "dsh-plugin-bridge",
           "source": "npm:dsh-plugin-bridge",
           "command": "dsh plugin --profile web add dsh-plugin-bridge"
-        },
-        {
-          "profile": "web",
-          "install": "dsh-plugin-bridge",
-          "source": "npm:dsh-plugin-bridge",
-          "command": "dsh plugin --profile web add dsh-plugin-bridge"
         }
       ],
       "status": "readme-verified",
@@ -12725,12 +12641,6 @@
           "install": "dsh-code",
           "source": "npm:dsh-code",
           "command": "dsh plugin --profile cli add dsh-code"
-        },
-        {
-          "profile": "cli",
-          "install": "https://github.com/unlinearity/dsh-code",
-          "source": "github:unlinearity/dsh-code",
-          "command": "dsh plugin --profile cli add github:unlinearity/dsh-code"
         },
         {
           "profile": "cli",
@@ -12997,12 +12907,6 @@
     },
     "weijiafu14/pi2dsh": {
       "packages": [
-        {
-          "profile": "default",
-          "install": "pi2dsh@next",
-          "source": "npm:pi2dsh@next",
-          "command": "dsh plugin add pi2dsh@next"
-        },
         {
           "profile": "default",
           "install": "pi2dsh@next",
@@ -14596,12 +14500,6 @@
           "install": "https://github.com/yu-wenchao/dsh-free-models-hub",
           "source": "github:yu-wenchao/dsh-free-models-hub",
           "command": "dsh plugin --profile web add github:yu-wenchao/dsh-free-models-hub"
-        },
-        {
-          "profile": "web",
-          "install": "https://github.com/yu-wenchao/dsh-free-models-hub",
-          "source": "github:yu-wenchao/dsh-free-models-hub",
-          "command": "dsh plugin --profile web add github:yu-wenchao/dsh-free-models-hub"
         }
       ],
       "status": "readme-verified",
@@ -14691,12 +14589,6 @@
     },
     "yunuo110/dsh-gitbash": {
       "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/yunuo110/dsh-gitbash",
-          "source": "github:yunuo110/dsh-gitbash",
-          "command": "dsh plugin --profile web add github:yunuo110/dsh-gitbash"
-        },
         {
           "profile": "web",
           "install": "https://github.com/yunuo110/dsh-gitbash",
@@ -14913,12 +14805,6 @@
     },
     "zeng6125-rgb/dsh-llm-retry-settings": {
       "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/zeng6125-rgb/dsh-llm-retry-settings",
-          "source": "github:zeng6125-rgb/dsh-llm-retry-settings",
-          "command": "dsh plugin --profile web add github:zeng6125-rgb/dsh-llm-retry-settings"
-        },
         {
           "profile": "web",
           "install": "https://github.com/zeng6125-rgb/dsh-llm-retry-settings",
@@ -15696,12 +15582,6 @@
     },
     "mt-youya/dsh-plugins": {
       "packages": [
-        {
-          "profile": "desktop",
-          "source": "npm:@cyrusdoyle/dsh-plugins",
-          "install": "@cyrusdoyle/dsh-plugins",
-          "command": "dsh plugin --profile desktop add @cyrusdoyle/dsh-plugins"
-        },
         {
           "profile": "desktop",
           "source": "npm:@cyrusdoyle/dsh-plugins",
@@ -20029,24 +19909,6 @@
           "source": "npm:@lmzhen/dsh-evolution-all",
           "install": "@lmzhen/dsh-evolution-all",
           "command": "dsh plugin --profile web add @lmzhen/dsh-evolution-all"
-        },
-        {
-          "profile": "web",
-          "source": "npm:@lmzhen/dsh-evolution-all",
-          "install": "@lmzhen/dsh-evolution-all",
-          "command": "dsh plugin --profile web add @lmzhen/dsh-evolution-all"
-        },
-        {
-          "profile": "web",
-          "source": "npm:@lmzhen/dsh-evolution-all",
-          "install": "@lmzhen/dsh-evolution-all",
-          "command": "dsh plugin --profile web add @lmzhen/dsh-evolution-all"
-        },
-        {
-          "profile": "web",
-          "source": "npm:@lmzhen/dsh-evolution-all",
-          "install": "@lmzhen/dsh-evolution-all",
-          "command": "dsh plugin --profile web add @lmzhen/dsh-evolution-all"
         }
       ],
       "status": "readme-verified",
@@ -22812,12 +22674,6 @@
     },
     "no-prm/dsh-explorer": {
       "packages": [
-        {
-          "profile": "web",
-          "source": "github:No-PRM/dsh-explorer#path:/dsh-plugins/dsh-explorer",
-          "install": "https://github.com/No-PRM/dsh-explorer#path:/dsh-plugins/dsh-explorer",
-          "command": "dsh plugin --profile web add github:No-PRM/dsh-explorer#path:/dsh-plugins/dsh-explorer"
-        },
         {
           "profile": "web",
           "source": "github:No-PRM/dsh-explorer#path:/dsh-plugins/dsh-explorer",
@@ -42738,12 +42594,6 @@
     },
     "tinynian/dsh-harness-os": {
       "packages": [
-        {
-          "profile": "web",
-          "source": "github:TinyNian/dsh-harness-os#path:packages/dsh-startup-screen",
-          "install": "https://github.com/TinyNian/dsh-harness-os#path:packages/dsh-startup-screen",
-          "command": "dsh plugin --profile web add \"github:TinyNian/dsh-harness-os#path:packages/dsh-startup-screen\""
-        },
         {
           "profile": "web",
           "source": "github:TinyNian/dsh-harness-os#path:packages/dsh-startup-screen",

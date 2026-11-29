@@ -4,10 +4,10 @@
 >
 > Repositories newly added to the `dsh-plugin` topic that the maintainer has not verified yet. Refreshed daily by `scripts/update.mjs`; review-only, not a user-facing page.
 
-- 生成时间 / Generated: **2026-11-28**
+- 生成时间 / Generated: **2026-11-29**
 - 快照日期 / Snapshot date: **2026-11-28 (UTC)**
 - 待审核 / Pending: **277**
-- 从快照消失的已核准仓库 / Approved repositories missing from the snapshot: **52**
+- 从快照消失的已核准仓库 / Approved repositories missing from the snapshot: **51**
 - Star 异常增长 / Star-growth alerts: **4** — 先看下方告警节 / see the alert section first
 - 改名/身份待复核 / Renames pending review: **36**
 
@@ -425,7 +425,6 @@ Approved but no longer present in the current snapshot. Same-owner renames were 
 - Luca4Don3/dsh-shell
 - Luca4Don3/dsh-web-search
 - mc-lhz/dsh-add-headers-to-completions
-- music875/dsh-model-pulse
 - NoWint/Oh-My-DSH
 - pseudonymzjt/dsh-direct-human-style
 - Rexopia/dsh-plugin-knowra

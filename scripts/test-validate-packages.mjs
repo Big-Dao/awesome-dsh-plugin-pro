@@ -99,3 +99,18 @@ test('unapproved snapshot-absent entries and excluded manual entries always hard
   assert.match(res.stderr, /bob\/orphan-manual: not in the current snapshot/);
   assert.match(res.stderr, /carol\/excluded-manual: excluded_repos entry must not carry a packages mapping/);
 });
+
+test('exact duplicate package objects hard-fail', async (t) => {
+  const entry = cmdEntry('alice/live-plugin');
+  entry.packages.push({ ...entry.packages[0] });
+  const root = await makeFixture(t, {
+    packages: { 'alice/live-plugin': entry },
+    curated: { excluded_repos: {}, market_exclusions: {} },
+    repositories: [{ full_name: 'alice/live-plugin' }],
+    approved: { 'alice/live-plugin': '2026-11-01' },
+  });
+
+  const res = runValidator(root);
+  assert.notEqual(res.status, 0);
+  assert.match(res.stderr, /alice\/live-plugin packages\[1\]: exact duplicate of packages\[0\]/);
+});

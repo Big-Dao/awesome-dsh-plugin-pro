@@ -199,6 +199,12 @@ if (checkOnly) {
       indexErrors.push(`CATALOG.md reports ${index.total} repositories, but the volumes contain ${published.size}`);
     }
   }
+  const overRenderLimit = pages.filter((page) => page.bytes >= 1024 * 1024);
+  if (overRenderLimit.length) {
+    indexErrors.push(
+      `catalog volume(s) over GitHub's 1 MB Markdown render limit: ${overRenderLimit.map((page) => `${page.path} (${(page.bytes / 1024).toFixed(0)} KB)`).join(', ')}`,
+    );
+  }
   // data/stats.json feeds the README repositories badge; a stale file keeps
   // showing the previous merge's count on every page until the next merge.
   const publishedStats = await readPublishedStats();

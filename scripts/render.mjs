@@ -397,6 +397,15 @@ const VOLUME_SPLITS = {
     { key: 'agents-workflows-n-t', upTo: 't', label: 'N–T' },
     { key: 'agents-workflows-u-z', upTo: 'z', label: 'U–Z' },
   ],
+  // Split as of 2026-11-29: the single page reached 1.27 MB, past GitHub's
+  // 1 MB render cliff. Owner-letter byte share: A–F 28% / G–M 30% / N–S 18% /
+  // T–Z 24%, keeping every volume well below the 850 KB warning line.
+  'developer-tools': [
+    { key: 'developer-tools', upTo: 'f', label: 'A–F' },
+    { key: 'developer-tools-g-m', upTo: 'm', label: 'G–M' },
+    { key: 'developer-tools-n-s', upTo: 's', label: 'N–S' },
+    { key: 'developer-tools-t-z', upTo: 'z', label: 'T–Z' },
+  ],
   // Owner-letter byte share as of 2026-11-04 (the single page hit 866 KB, past
   // the 850 KB mark): A–M 58% / N–Z 42%.
   'web-browser': [

@@ -30,6 +30,14 @@ jobs:
         with:
           node-version: 22
       - name: Re-verify every mapped entry against its upstream README
-        run: node scripts/reverify-packages.mjs
+        run: node scripts/reverify-packages.mjs --json-report=Temp/reverify-packages-report.json
+
+      - name: Upload the machine-readable drift report
+        if: always()
+        uses: actions/upload-artifact@b7c0e2a76f22edeb9d24e8d08f36d5008d0615f8 # v6
+        with:
+          name: reverify-packages-report
+          path: Temp/reverify-packages-report.json
+          if-no-files-found: ignore
       - name: Run the extractor and reverify unit tests
         run: node --test scripts/test-readme-install.mjs scripts/test-reverify-packages.mjs

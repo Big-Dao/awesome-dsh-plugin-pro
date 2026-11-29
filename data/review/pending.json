@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:23:51.283Z",
+  "generated_at": "2026-11-29T00:59:10.802Z",
   "snapshot_date": "2026-11-28",
   "pending": [
     {
@@ -5498,7 +5498,6 @@
     "Luca4Don3/dsh-shell",
     "Luca4Don3/dsh-web-search",
     "mc-lhz/dsh-add-headers-to-completions",
-    "music875/dsh-model-pulse",
     "NoWint/Oh-My-DSH",
     "pseudonymzjt/dsh-direct-human-style",
     "Rexopia/dsh-plugin-knowra",

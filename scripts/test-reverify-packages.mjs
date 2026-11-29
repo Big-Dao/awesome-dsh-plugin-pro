@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { SUBPAGE_READMES, verifyReadmeText } from './reverify-packages.mjs';
+import { SUBPAGE_READMES, classifyDriftProblem, classifyReverifyWarning, verifyReadmeText } from './reverify-packages.mjs';
 
 test('manual entries skip verification with no problems or notes', () => {
   const result = verifyReadmeText(
@@ -87,4 +87,14 @@ test('SUBPAGE_READMES configures valid relative markdown paths for known monorep
       assert.ok(!p.startsWith('/') && !p.includes('..') && p.endsWith('.md'), p);
     }
   }
+});
+
+test('drift and warning classifiers produce machine-actionable categories', () => {
+  assert.equal(classifyDriftProblem('a/b: recorded target npm:a does not exist on the registry — drop the target'), 'npm_registry_missing');
+  assert.equal(classifyDriftProblem('a/b: recorded target npm:a is no longer documented in the upstream README — update or drop the mapping'), 'npm_target_not_documented');
+  assert.equal(classifyDriftProblem('a/b: recorded target github:a/b is no longer documented in the upstream README — update or drop the mapping'), 'github_target_not_documented');
+  assert.equal(classifyDriftProblem('a/b: recorded target url:https://github.com/a/b/releases/download/v1/x.tgz is no longer documented in the upstream README — update or drop the mapping'), 'versioned_release_url_stale');
+  assert.equal(classifyDriftProblem('a/b: command for npm:a changed upstream — recorded "x", README now shows "y"'), 'command_changed');
+  assert.equal(classifyReverifyWarning('a/b: upstream additionally documents npm:a (cmd) — consider recording it'), 'upstream_additional_target');
+  assert.equal(classifyReverifyWarning('a/b: registry lookup for npm:a failed (network) — retry next run'), 'registry_lookup_network');
 });

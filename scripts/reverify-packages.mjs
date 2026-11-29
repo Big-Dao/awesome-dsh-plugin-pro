@@ -264,6 +264,35 @@ export function verifyReadmeText(slug, record, text) {
   return { problems, notes };
 }
 
+export function classifyDriftProblem(message) {
+  const target = message.match(/recorded target (\S+)/)?.[1] ?? null;
+  if (message.includes(': command for ')) return 'command_changed';
+  if (message.includes(' does not exist on the registry')) return 'npm_registry_missing';
+  if (message.includes(' pins a ')) return 'npm_pin_missing';
+  if (!message.includes(' is no longer documented in the upstream README')) return 'other';
+  if (target?.startsWith('url:') && target.includes('/releases/download/')) return 'versioned_release_url_stale';
+  if (target?.startsWith('url:')) return 'other_url_stale';
+  if (target?.startsWith('github:')) return 'github_target_not_documented';
+  if (target?.startsWith('npm:')) return 'npm_target_not_documented';
+  return 'other_target_stale';
+}
+
+export function classifyReverifyWarning(message) {
+  if (message.includes(': upstream additionally documents ')) return 'upstream_additional_target';
+  if (message.includes(': registry lookup for ') && message.includes('HTTP ')) return 'registry_lookup_http';
+  if (message.includes(': registry lookup for ') && message.includes('failed')) return 'registry_lookup_network';
+  return 'other';
+}
+
+function countsBy(items, classify) {
+  const counts = {};
+  for (const item of items) {
+    const category = classify(item);
+    counts[category] = (counts[category] ?? 0) + 1;
+  }
+  return Object.fromEntries(Object.entries(counts).sort(([a], [b]) => a.localeCompare(b)));
+}
+
 async function main() {
   const [packages, snapshot] = await Promise.all([
     readFile(resolve(root, 'data/packages.json'), 'utf8').then(JSON.parse),
@@ -418,16 +447,20 @@ async function main() {
       unique_drift: uniqueProblems.length,
       warning_instances: notes.length,
       unique_warnings: uniqueNotes.length,
-      problems: uniqueProblems,
-      warnings: uniqueNotes,
+      problem_categories: countsBy(uniqueProblems, classifyDriftProblem),
+      warning_categories: countsBy(uniqueNotes, classifyReverifyWarning),
+      problems: uniqueProblems.map((message) => ({ message, category: classifyDriftProblem(message) })),
+      warnings: uniqueNotes.map((message) => ({ message, category: classifyReverifyWarning(message) })),
     }, null, 2)}\n`);
   }
   if (uniqueProblems.length) {
     console.error(`\n${uniqueProblems.length} unique drift problem(s) (${problems.length} instances before dedupe):`);
+    console.error(`  categories: ${Object.entries(countsBy(uniqueProblems, classifyDriftProblem)).map(([category, count]) => `${category}=${count}`).join(', ')}`);
     for (const problem of uniqueProblems) console.error(`  ✗ ${problem}`);
     await summaryBlock('⚠️ Packages mapping drift', uniqueProblems.map((p) => `- ${p}`).join('\n'));
   }
   if (uniqueNotes.length) {
+    console.warn(`Warning categories: ${Object.entries(countsBy(uniqueNotes, classifyReverifyWarning)).map(([category, count]) => `${category}=${count}`).join(', ')}`);
     for (const note of uniqueNotes) console.warn(`Warning: ${note}`);
     const shown = uniqueNotes.slice(0, 200);
     await summaryBlock(

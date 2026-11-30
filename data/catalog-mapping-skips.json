@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -369,6 +369,50 @@
     "nataliwhite20534-droid/dsh-xhs-collector": {
       "reason": "文档/验证仓库：内容是第三方 PyPI 包 cn-scraper-mcp（小红书采集 engine）在 DSH 中的使用验证与错误码对照，安装目标 pip install cn-scraper-mcp 是别人的包不是本仓库；仓库自身只有单个 xhs-batch-search.py 脚本，无插件/bundle 清单",
       "date": "2026-11-29"
+    },
+    "shellexy/dsh-webviewgtk": {
+      "reason": "a GTK4/WebKitGTK web launcher shell for the host, installed via apt/npx — not an installable DSH plugin bundle",
+      "date": "2026-11-30"
+    },
+    "truehooha/dsh-plugin-dev-skill": {
+      "reason": "a skill pack copied into skill directories, no dsh plugin add target",
+      "date": "2026-11-30"
+    },
+    "walksls/not-smarter-just-faster": {
+      "reason": "a preset plus benchmark write-up (agent.cordis.yml applied by hand), no installable bundle",
+      "date": "2026-11-30"
+    },
+    "wenaixi/dsh-plugin-dev": {
+      "reason": "self-described development skill, not a plugin; no install target",
+      "date": "2026-11-30"
+    },
+    "xisnn/harness2-dsh": {
+      "reason": "a converter CLI that emits installable DSH bundles from Harness2 trees; not itself a plugin",
+      "date": "2026-11-30"
+    },
+    "zhaokaka21/daily-sanxing": {
+      "reason": "skills and Claude Code commands installed by copying into skill directories, no plugin install target",
+      "date": "2026-11-30"
+    },
+    "zzy2210/y1n-agent-flow": {
+      "reason": "preset.cordis.yml plus skills mounted as a preset, no plugin install target",
+      "date": "2026-11-30"
+    },
+    "33moren33/dsh-slice-bench": {
+      "reason": "a runtime benchmark harness that boots plugins in a minimal Cordis tree, not an installable DSH plugin",
+      "date": "2026-11-30"
+    },
+    "86cloudyun-afk/dsh-gungnir": {
+      "reason": "red-team orchestration framework (preset and MCP tools), no documented dsh plugin install target",
+      "date": "2026-11-30"
+    },
+    "admiremaozhuxi/dsh-bili-learn": {
+      "reason": "README documents no install path; no package.json or dsh manifest evidence",
+      "date": "2026-11-30"
+    },
+    "aenotr/local-imagegen-skill": {
+      "reason": "a skill directory copied into the skills root (~/.agents/skills), no plugin install target",
+      "date": "2026-11-30"
     }
   }
 }

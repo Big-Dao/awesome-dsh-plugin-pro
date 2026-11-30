@@ -69,5 +69,6 @@
   "fourzkw/dsh-drawai": "DrawAI canvas: an editable drawing canvas in the DSH right sidebar, with two extra tools that let the model redraw and edit images directly.",
   "Nwflower/dsh-claude-style": "Theme plugin that recreates the Claude Code Desktop look and interaction feel inside DeepSeek Harness.",
   "ZSeven-W/dsh-game-studio": "Describe a small game in one sentence and play it in the DSH sidebar: 15 agent tools for DSH, buildable in Codex / Claude Code / Antigravity, with AI art and export to Web, GitHub Pages or WeChat Mini Games.",
-  "Fei-Craft/DS-Bot": "A team of long-lived bots for DeepSeek Harness: main bots, bot-to-bot messages and group chats, all running in one host."
+  "Fei-Craft/DS-Bot": "A team of long-lived bots for DeepSeek Harness: main bots, bot-to-bot messages and group chats, all running in one host.",
+  "JimLiu/open-artifact": "Open Artifact: any coding agent can produce editable, commentable artifacts — slides, UI designs, whiteboards, sheets, docs — stored as plain local files, with comments sent back to the agent session."
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "entries": {
     "00080000/dsh-project-memory": {
       "packages": [
@@ -18902,18 +18902,19 @@
       "verified_via": "manifest@b8a927b1865f",
       "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
     },
-    "kouzakiumi/dsh-antigravity-acp": {
+    "kouzakiumi/dsh-google-one": {
       "packages": [
         {
           "profile": "web",
-          "source": "npm:dsh-bundle-antigravity-host",
-          "install": "dsh-bundle-antigravity-host",
-          "command": "dsh plugin --profile web add dsh-bundle-antigravity-host"
+          "source": "npm:dsh-google-one",
+          "install": "dsh-google-one",
+          "command": "dsh plugin --profile web add dsh-google-one"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-16",
-      "verified_via": "README + npm registry"
+      "verified_date": "2026-11-30",
+      "verified_via": "README + npm registry (dsh-google-one@0.1.4)",
+      "verified_by": "review"
     },
     "marchliu/dsh-cybernetics": {
       "packages": [
@@ -41402,7 +41403,7 @@
       "verified_via": "manifest@c3986f358909",
       "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
     },
-    "harm0ny-ai/dsh-video2agent": {
+    "harm0ny-ai/video2agent": {
       "packages": [
         {
           "profile": "web",
@@ -162104,7 +162105,7 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "having5548/dsh-downloader": {
+    "ceruleancode/dsh-downloader": {
       "packages": [
         {
           "profile": "desktop",
@@ -171742,7 +171743,7 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "18840024879/dsh-float": {
+    "wanghongji0205/dsh-float": {
       "packages": [
         {
           "profile": "desktop",
@@ -256097,13 +256098,13 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "msz-legend/dsh-mobile-bridge": {
+    "msz-legend/dsh-mobile-agent": {
       "packages": [
         {
           "profile": "web",
-          "source": "github:msz-legend/dsh-mobile-bridge",
-          "command": "dsh plugin --profile web add github:msz-legend/dsh-mobile-bridge",
-          "install": "https://github.com/msz-legend/dsh-mobile-bridge"
+          "source": "github:msz-legend/dsh-mobile-agent",
+          "command": "dsh plugin --profile web add github:msz-legend/dsh-mobile-agent",
+          "install": "https://github.com/msz-legend/dsh-mobile-agent"
         }
       ],
       "status": "repo-fallback",
@@ -261272,13 +261273,13 @@
       "install_mode": "manual",
       "manual_instructions": "Copy the plugin/ directory into the profile's node_modules as dsh-update-check (package.json + lib/), append the insert entry (id upd-check, name 'dsh-update-check') to that profile's cordis.patch.yml, then restart DSH. The npm package dsh-update-check@0.1.0 exists but declares no repository field, so registry ownership pointing at this repo cannot be proven."
     },
-    "qinuotu/pixel-creative-taste-suite": {
+    "qinuotu/dsh-creative-taste-showcase": {
       "packages": [
         {
           "profile": "web",
-          "source": "github:qinuotu/pixel-creative-taste-suite",
-          "command": "dsh plugin --profile web add github:qinuotu/pixel-creative-taste-suite",
-          "install": "https://github.com/qinuotu/pixel-creative-taste-suite"
+          "source": "github:qinuotu/dsh-creative-taste-showcase",
+          "command": "dsh plugin --profile web add github:qinuotu/dsh-creative-taste-showcase",
+          "install": "https://github.com/qinuotu/dsh-creative-taste-showcase"
         }
       ],
       "status": "repo-fallback",
@@ -261510,13 +261511,13 @@
       "verified_via": "manifest@package.json (npm repository match) @master",
       "verified_by": "ci-auto"
     },
-    "odynx/dsh-plugin-locale-tr": {
+    "sysrogue/dsh-plugin-locale-tr": {
       "packages": [
         {
           "profile": "web",
-          "source": "github:odynx/dsh-plugin-locale-tr",
-          "command": "dsh plugin --profile web add github:odynx/dsh-plugin-locale-tr",
-          "install": "https://github.com/odynx/dsh-plugin-locale-tr"
+          "source": "github:sysrogue/dsh-plugin-locale-tr",
+          "command": "dsh plugin --profile web add github:sysrogue/dsh-plugin-locale-tr",
+          "install": "https://github.com/sysrogue/dsh-plugin-locale-tr"
         }
       ],
       "status": "repo-fallback",
@@ -265641,6 +265642,191 @@
       "verified_date": "2026-11-29",
       "verified_via": "manifest@76b9ea3eaa56",
       "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "pipilu123566/deepseek-harness-plugin": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "Unmaintained since 2026-11-06; three sub-plugins (dsh-balance / dsh-remote-desktop / dsh-documents) each install from their own GitHub release tarball per their linked READMEs; no npm package"
+    },
+    "prophetcrab/dsh-qqbot": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "main branch is navigation-only; install the platform release tarball (macOS arm64 / Windows x64) from Releases per releases/README.md"
+    },
+    "qiaozheng9/dsh-delete-session": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "run the local installer (npm ci + installer script); it adds the bundle to a Windows Desktop profile and is pinned to DSH 0.2.2-rc.1"
+    },
+    "quan2005/dsh-plugin-jinji": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "install the dsh-plugin/ directory as a local link in the plugin manager; the bundled reader service (127.0.0.1:4417) auto-starts on enable"
+    },
+    "shaobrad639-cpu/jiwei": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "run node install.mjs from a clone; the installer prints the schedules-ready.md path to hand to the agent"
+    },
+    "shayexiangpaimeng/dsh-memory": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "npm i github:shayexiangpaimeng/dsh-memory and mount via cordis.yml per README; the scoped npm package is not published yet (registry 404)"
+    },
+    "tiantangcao1980-web/kjds": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "build the bundle, then have the agent call plugin_manager install_bundle with the package directory; profile records it as link:"
+    },
+    "unknownfish125/dsh-deepmemory": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "sudo bash scripts/install.sh — installs the memory-server systemd unit, registers the dsh-deepmemory web bundle and agent presets; prints a restart checklist"
+    },
+    "weiyuzheng-cn/dsh-ecom-price": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "from a cloned checkout: dsh plugin --profile desktop add \"file:$PWD/plugin\" (README documents this verbatim)"
+    },
+    "wg5759/dsh-pager": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "register modules via the provided script (symlinks/junctions), then merge the printed YAML entries into cordis.patch.yml; Android APK ships separately"
+    },
+    "wofeng3094172/dsh-hcem": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "load the plugin/ directory locally per 安装必看.md; requires Python, ffmpeg, CrispASR and the bundled HCEM.exe"
+    },
+    "yuyang2230/dsh-zcode-coding-plan": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "append the plugin block to ~/.dsh/profiles/desktop/cordis.patch.yml per README; requires the ZCode CLI client installed"
+    },
+    "zhoucode/dsh-squad": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "build locally, then dsh plugin --profile web add ./artifacts/dsh-squad-plugin-0.9.2.tgz --offline"
+    },
+    "0231071/dsh-mobile-remote": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "package is private:true: let the agent call plugin_manager install_bundle with the local bundle dir, append \"dsh-mobile-remote\" to dsh.profile.bundles, then pnpm install in that directory"
+    },
+    "17861102832/fleet-os": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "mount via pnpm dsh web --patch ./cordis.yml with absolute paths per README"
+    },
+    "2522669008-zcy/dsh-time-prefix": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "README forbids repo-address install (no root package.json); download and point the install path at the desktop/ or web/ subdirectory"
+    },
+    "a839124348/dsh-gewu": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "append the insert block to ~/.dsh/profiles/web/cordis.patch.yml (INSTALL-FOR-AI.md has the exact block)"
+    },
+    "acleverfreebird/dsh-ppt-animation": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "install pointing at the packages/ppt-animation package directory inside a local checkout"
+    },
+    "adachi-hougetsu/dsh-api-tools": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "four local package directories, e.g. dsh plugin --profile web add ./dsh-api-meter (plus dsh-ui-api-meter, dsh-refresh, dsh-ui-refresh) — host and UI packages upgrade in pairs"
+    },
+    "1ntoodeep/dsh-mcp-project": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:1nTooDeep/dsh-mcp-project",
+          "command": "dsh plugin --profile web add github:1nTooDeep/dsh-mcp-project",
+          "install": "https://github.com/1nTooDeep/dsh-mcp-project"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-30",
+      "verified_via": "review",
+      "verified_by": "review"
     }
   }
 }

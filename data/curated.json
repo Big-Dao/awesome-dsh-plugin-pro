@@ -24249,7 +24249,9 @@
     "fooying/dsh-market-hub": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
     "HaloSunQAQ/dsh-skill-bazaar": "A DSH skill marketplace / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
     "herman19a01/H19-DSH-Plugin": "A DSH plugin storefront / repository panel — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
-    "yacuo/skillkey-plugin": "A curated skill-repository directory — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    "yacuo/skillkey-plugin": "A curated skill-repository directory — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
+    "alchaincyf/huashu-design": "A viral cross-runtime HTML-native design skill (31k-star audience across Claude Code / Codex / Cursor) with poor community feedback and a high DSH install-failure rate — the market does not distribute packages that mostly fail to install; stays in the catalog, off the star board.",
+    "alchaincyf/nuwa-skill": "A viral cross-runtime agent skill for distilling thinking styles (39k-star audience across 50+ runtimes) with poor community feedback and a high DSH install-failure rate — the market does not distribute packages that mostly fail to install; stays in the catalog, off the star board."
   },
   "updated_at": "2026-11-30",
   "selection_metadata": {

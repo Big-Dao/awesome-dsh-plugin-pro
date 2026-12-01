@@ -6,7 +6,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 
 - 本册收录 / Entries in this volume: **900**
 - 快照日期 / Snapshot date: **2026-11-29 UTC**
-- 最近人工复核 / Last review merge: **2026-11-30**
+- 最近人工复核 / Last review merge: **2026-12-01**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |

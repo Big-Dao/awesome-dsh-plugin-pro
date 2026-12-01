@@ -6,7 +6,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 
 - 本册收录 / Entries in this volume: **1213**
 - 快照日期 / Snapshot date: **2026-11-29 UTC**
-- 最近人工复核 / Last review merge: **2026-11-30**
+- 最近人工复核 / Last review merge: **2026-12-01**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |

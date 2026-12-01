@@ -1,10 +1,8 @@
 {
-  "generated_at": "2026-11-30T01:27:35.011Z",
+  "generated_at": "2026-12-01T01:02:57.520Z",
   "snapshot_date": "2026-11-29",
   "pending": [],
-  "missing": [
-    "Deliver0/dsh-labai-gateway"
-  ],
+  "missing": [],
   "star_anomalies": {
     "snapshot_date": "2026-11-29",
     "previous_snapshot_date": "2026-11-28",

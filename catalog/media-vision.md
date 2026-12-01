@@ -6,7 +6,7 @@ DSH 插件全量目录的「设计、媒体与视觉」分册 / The "Design, Med
 
 - 本册收录 / Entries in this volume: **2182**
 - 快照日期 / Snapshot date: **2026-11-29 UTC**
-- 最近人工复核 / Last review merge: **2026-11-30**
+- 最近人工复核 / Last review merge: **2026-12-01**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |

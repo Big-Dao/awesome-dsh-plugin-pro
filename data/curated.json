@@ -10743,7 +10743,6 @@
     "ChinXavier/dsh-gui-agent": "agents-workflows",
     "CHIP-PHILO-GH/dsh-mcu-lab": "developer-tools",
     "ChisaAlter/dsh-acp-agents": "multi-agents",
-    "ChisaAlter/WhaleIsle": "ui-experience",
     "chiya695/dsh-archiver": "utilities",
     "ChiYuKe/dsh-message-map": "ui-experience",
     "chnjames/dsh-plugin-market": "ecosystem-resources",
@@ -18135,7 +18134,6 @@
     "liangzhipengdamon-maker/governloop-dsh": "agents-workflows",
     "loshanvren/dsh-codex-reset-tracker": "developer-tools",
     "niushuanan/xiaozhuang-dsh": "utilities",
-    "sergey-akhalkov/dsh-setup": "agents-workflows",
     "vasptiger/vasp-scope": "knowledge-research",
     "whyihaveyou/dsh-workstation": "ui-experience",
     "xiaoshihou514/archived_dsh-vision": "media-vision",
@@ -20046,7 +20044,6 @@
     "xionglongztz/dsh-media-keys": "utilities",
     "xnn-08/dsh-mathpad": "ui-experience",
     "xuanli-cn/dsh-ascii-ocean": "ui-experience",
-    "yangdw2024/dsh-chat-find": "ui-experience",
     "yeisme/muweave-dsh": "media-vision",
     "ygp987/dsh-qwen-token-plan": "developer-tools",
     "yhuan416/dsh-opencode-client": "multi-agents",
@@ -20392,7 +20389,6 @@
     "belowthetree/dsh-note": "ui-experience",
     "buanding32-cmyk/dsh-shared-memory-panel": "multi-agents",
     "bytedd/dsh-plugin-feishu-prompt-library": "agents-workflows",
-    "chengyayu/text2video": "media-vision",
     "clarkgyg/dsh-init": "developer-tools",
     "cotton1candy/dsh-cua-desktop": "agents-workflows",
     "crocketc/dsh-capability-manager": "agents-workflows",
@@ -20413,7 +20409,6 @@
     "fanfan-2011/billion-compact": "agents-workflows",
     "FF-KTA-RW/dsh-subagent-model-scope": "multi-agents",
     "FoxandWhale/dsh-sticky-memory": "knowledge-research",
-    "Genkkk/dsh-mission-control": "multi-agents",
     "gujun720/dsh-task-bench": "ui-experience",
     "heenljy/dsh-persona-cards": "agents-workflows",
     "heerte869-droid/minke": "agents-workflows",
@@ -20437,7 +20432,6 @@
     "JoeEmp/plan-ex": "agents-workflows",
     "joythatway/dsh-submit-check": "ecosystem-resources",
     "jwcy-jy/dsh-redact-guard": "developer-tools",
-    "Kairos0922/dsh-langfuse": "developer-tools",
     "kaniol-lck/dsh-mesh": "integrations-sharing",
     "kmeng/3d-magic-house": "media-vision",
     "koopmannleon19977-cmyk/pairgate": "integrations-sharing",
@@ -20538,7 +20532,13 @@
     "zuiaixiaobuding/dsh-xianyu-scroll": "web-browser",
     "zujin647/dsh-electronic-video": "media-vision",
     "zveryga5/dsh-compaction-slider": "agents-workflows",
-    "femnn/dsh-device-fleet": "integrations-sharing"
+    "femnn/dsh-device-fleet": "integrations-sharing",
+    "ChisaAlter/Wisle": "ui-experience",
+    "sergey-akhalkov/dsh-studio": "agents-workflows",
+    "yangdw2024/dsh-omni-find": "ui-experience",
+    "chengyayu/dsh-cutdesk": "media-vision",
+    "Genkkk/dsh-command-deck": "multi-agents",
+    "Kairos0922/dsh-langfuse-otel": "developer-tools"
   },
   "description_overrides": {
     "43456-awa/dsh-notepad": "钉在 DeepSeek Harness Web GUI 的常驻记事本插件，可拖动、可固定。",
@@ -20809,7 +20809,6 @@
     "chenxiachan/thoughtdag": "Kept out of the star board: stars accrued as a standalone cross-agent canvas/CLI tool (Claude Code / Codex / MCP / Ollama) since Feb 2026; the DeepSeek Harness plugin section is new. Stays in the catalog.",
     "cherrchen/Rivetdeck": "Kept out of the star board: a desktop shell/launcher/client, not an installable DSH plugin. Stays in the catalog.",
     "cheshireez/dsh-skill-hub": "Kept out of the star board: a skill hub whose Market tab imports skills from built-in curated repos and custom owner/repo sources — the market cannot include another market. Stays in the catalog.",
-    "ChisaAlter/WhaleIsle": "Kept out of the star board: a desktop shell/launcher. Stays in the catalog.",
     "Chiyang001/DSH_Plugin_Store": "Kept out of the star board: a plugin market / store / directory — the market cannot include another market (community plugin store with discovery/search/install mirroring). Stays in the catalog.",
     "chnjames/dsh-plugin-market": "Kept out of the star board: a plugin market / store / directory — the market cannot include another market. Stays in the catalog.",
     "chokwinlee/deepseek-harness-desktop": "Kept out of the star board: a desktop host with a native SwiftUI remote app. Stays in the catalog.",
@@ -21567,7 +21566,8 @@
     "herman19a01/H19-DSH-Plugin": "Kept out of the star board: an in-app plugin storefront / repository panel with browse-and-install — the market cannot include another market. Stays in the catalog.",
     "plugin-academy/dsh-plugin-academy": "Kept out of the star board: a plugin-index catalog browser that adds third-party indexes into Discover — the market cannot include another market. Stays in the catalog.",
     "yacuo/skillkey-plugin": "Kept out of the star board: a curated skill-repository directory browser in the sidebar — the market cannot include another market. Stays in the catalog.",
-    "tianacloud/dsh-tiana": "Kept out of the star board: stars accrued as a free-cloud-hosting promotion — the repo sat at ~1★ for nine days after release, then grew +77/+19/+40/+50★ per snapshot day from 2026-11-26 with 7 forks, 4 watchers and 0 issues; the DSH deployment plugin itself is genuine. Stays in the catalog and the downstream market."
+    "tianacloud/dsh-tiana": "Kept out of the star board: stars accrued as a free-cloud-hosting promotion — the repo sat at ~1★ for nine days after release, then grew +77/+19/+40/+50★ per snapshot day from 2026-11-26 with 7 forks, 4 watchers and 0 issues; the DSH deployment plugin itself is genuine. Stays in the catalog and the downstream market.",
+    "ChisaAlter/Wisle": "Kept out of the star board: a desktop shell/launcher. Stays in the catalog."
   },
   "excluded_repos": {
     "01men/CDPP": "Not a DSH plugin — a cross-border document-processing platform repo (no README, no DSH install path).",
@@ -23413,7 +23413,6 @@
     "chenweigao/perch": "Standalone native macOS client for coding agents, with DeepSeek Harness connected via ACP. Excluded from the downstream market.",
     "cherrchen/Rivetdeck": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market.",
     "cheshireez/dsh-skill-hub": "a skill store importing skills from curated and custom GitHub sources; the market cannot include another market",
-    "ChisaAlter/WhaleIsle": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog, kept off the star board and the downstream market.",
     "Chiyang001/DSH_Plugin_Store": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
     "chnjames/dsh-plugin-market": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
     "chokwinlee/deepseek-harness-desktop": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog, kept off the star board and the downstream market.",
@@ -24251,9 +24250,21 @@
     "herman19a01/H19-DSH-Plugin": "A DSH plugin storefront / repository panel — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
     "yacuo/skillkey-plugin": "A curated skill-repository directory — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
     "alchaincyf/huashu-design": "A viral cross-runtime HTML-native design skill (31k-star audience across Claude Code / Codex / Cursor) with poor community feedback and a high DSH install-failure rate — the market does not distribute packages that mostly fail to install; stays in the catalog, off the star board.",
-    "alchaincyf/nuwa-skill": "A viral cross-runtime agent skill for distilling thinking styles (39k-star audience across 50+ runtimes) with poor community feedback and a high DSH install-failure rate — the market does not distribute packages that mostly fail to install; stays in the catalog, off the star board."
+    "alchaincyf/nuwa-skill": "A viral cross-runtime agent skill for distilling thinking styles (39k-star audience across 50+ runtimes) with poor community feedback and a high DSH install-failure rate — the market does not distribute packages that mostly fail to install; stays in the catalog, off the star board.",
+    "ChisaAlter/Wisle": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog, kept off the star board and the downstream market."
   },
-  "updated_at": "2026-11-30",
+  "updated_at": {
+    "0": "2",
+    "1": "0",
+    "2": "2",
+    "3": "6",
+    "4": "-",
+    "5": "1",
+    "6": "1",
+    "7": "-",
+    "8": "3",
+    "9": "0"
+  },
   "selection_metadata": {
     "01float01/dsh-remote": {
       "s": "在局域网内起一个带密码与 TLS 的网关，让手机平板浏览器直接访问本机 DSH Web 界面并自动切换手机版布局",
@@ -29504,16 +29515,6 @@
         "屏保"
       ]
     },
-    "yangdw2024/dsh-chat-find": {
-      "s": "会话内无损 Ctrl+F 检索：CSS 高亮 API 不改 DOM，支持大小写/全词/正则、上下文命中列表与右侧刻度条",
-      "k": [
-        "会话搜索",
-        "Ctrl+F",
-        "高亮",
-        "正则",
-        "minimap"
-      ]
-    },
     "yeisme/muweave-dsh": {
       "s": "短剧漫剧创作插件矩阵：剧本分镜导演审片、连续性圣经、五维质检、无损粗剪与 FCPXML/剪映导出共 10 个 DSH 包",
       "k": [
@@ -33067,16 +33068,6 @@
         "知识库"
       ]
     },
-    "chengyayu/text2video": {
-      "s": "一句话到短视频：分镜拆解、多服务商多模型、按秒估价与末帧续拍，侧栏面板加工具",
-      "k": [
-        "视频生成",
-        "text2video",
-        "分镜",
-        "短视频",
-        "估价"
-      ]
-    },
     "clarkgyg/dsh-init": {
       "s": "给 DSH 加 /init 命令：扫描仓库并生成或改进每次会话加载的 AGENTS.md",
       "k": [
@@ -33270,15 +33261,6 @@
         "memory",
         "回忆录",
         "人设"
-      ]
-    },
-    "genkkk/dsh-mission-control": {
-      "s": "多项目驾驶舱：看清每个 agent 在做什么、哪里需要你，可同时与多个项目对话",
-      "k": [
-        "多项目",
-        "mission control",
-        "监控",
-        "协作"
       ]
     },
     "gujun720/dsh-task-bench": {
@@ -33493,16 +33475,6 @@
         "安全",
         "审计",
         "密钥"
-      ]
-    },
-    "kairos0922/dsh-langfuse": {
-      "s": "Langfuse 合规的 OpenTelemetry 追踪：每轮一条 trace，含会话、用户、延迟与 token",
-      "k": [
-        "langfuse",
-        "otel",
-        "追踪",
-        "可观测",
-        "token"
       ]
     },
     "kaniol-lck/dsh-mesh": {
@@ -34450,6 +34422,45 @@
         "远程控制",
         "adb",
         "电视"
+      ]
+    },
+    "yangdw2024/dsh-omni-find": {
+      "s": "会话内无损 Ctrl+F 检索：CSS 高亮 API 不改 DOM，支持大小写/全词/正则、上下文命中列表与右侧刻度条",
+      "k": [
+        "会话搜索",
+        "Ctrl+F",
+        "高亮",
+        "正则",
+        "minimap"
+      ]
+    },
+    "chengyayu/dsh-cutdesk": {
+      "s": "一句话到短视频：分镜拆解、多服务商多模型、按秒估价与末帧续拍，侧栏面板加工具",
+      "k": [
+        "视频生成",
+        "text2video",
+        "分镜",
+        "短视频",
+        "估价"
+      ]
+    },
+    "Genkkk/dsh-command-deck": {
+      "s": "多项目驾驶舱：看清每个 agent 在做什么、哪里需要你，可同时与多个项目对话",
+      "k": [
+        "多项目",
+        "mission control",
+        "监控",
+        "协作"
+      ]
+    },
+    "Kairos0922/dsh-langfuse-otel": {
+      "s": "Langfuse 合规的 OpenTelemetry 追踪：每轮一条 trace，含会话、用户、延迟与 token",
+      "k": [
+        "langfuse",
+        "otel",
+        "追踪",
+        "可观测",
+        "token"
       ]
     }
   }

@@ -257332,146 +257332,6 @@
       "verified_via": "README + npm registry",
       "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
     },
-    "sergey-akhalkov/dsh-setup": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-admin-indicator",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-admin-indicator",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-admin-indicator\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-answer-page",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-answer-page",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-answer-page\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-codex-subagent",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-codex-subagent",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-codex-subagent\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-exploratory-testing",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-exploratory-testing",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-exploratory-testing\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-goal-continuity",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-goal-continuity",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-goal-continuity\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-hindsight",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-hindsight",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-hindsight\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-huashu-design",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-huashu-design",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-huashu-design\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-issue-triage",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-issue-triage",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-issue-triage\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-loop-guard",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-loop-guard",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-loop-guard\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-mcp-lazy",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-mcp-lazy",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-mcp-lazy\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-nuphus-mcp",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-nuphus-mcp",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-nuphus-mcp\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-observability",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-observability",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-observability\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-openspec",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-openspec",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-openspec\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-ponytail",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-ponytail",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-ponytail\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-question-timeout",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-question-timeout",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-question-timeout\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-refactoring",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-refactoring",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-refactoring\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-rtk",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-rtk",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-rtk\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-rust",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-rust",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-rust\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-serena",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-serena",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-serena\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-verification-gate",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-verification-gate",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-verification-gate\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-workflows",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-workflows",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-workflows\""
-        },
-        {
-          "profile": "web",
-          "source": "github:sergey-akhalkov/dsh-setup#path:/packages/plugin-working-principles",
-          "install": "https://github.com/sergey-akhalkov/dsh-setup#path:/packages/plugin-working-principles",
-          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-setup#path:/packages/plugin-working-principles\""
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-11-28",
-      "verified_via": "manifest@d69b78a9d73c",
-      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
-    },
     "sutanglime/dsh-companion-memory": {
       "packages": [
         {
@@ -265827,6 +265687,146 @@
       "verified_date": "2026-11-30",
       "verified_via": "review",
       "verified_by": "review"
+    },
+    "sergey-akhalkov/dsh-studio": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-admin-indicator",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-admin-indicator",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-admin-indicator\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-answer-page",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-answer-page",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-answer-page\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-codex-subagent",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-codex-subagent",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-codex-subagent\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-exploratory-testing",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-exploratory-testing",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-exploratory-testing\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-goal-continuity",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-goal-continuity",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-goal-continuity\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-hindsight",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-hindsight",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-hindsight\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-huashu-design",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-huashu-design",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-huashu-design\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-issue-triage",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-issue-triage",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-issue-triage\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-loop-guard",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-loop-guard",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-loop-guard\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-mcp-lazy",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-mcp-lazy",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-mcp-lazy\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-nuphus-mcp",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-nuphus-mcp",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-nuphus-mcp\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-observability",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-observability",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-observability\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-openspec",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-openspec",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-openspec\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-ponytail",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-ponytail",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-ponytail\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-question-timeout",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-question-timeout",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-question-timeout\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-refactoring",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-refactoring",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-refactoring\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-rtk",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-rtk",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-rtk\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-rust",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-rust",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-rust\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-serena",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-serena",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-serena\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-verification-gate",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-verification-gate",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-verification-gate\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-workflows",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-workflows",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-workflows\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sergey-akhalkov/dsh-studio#path:/packages/plugin-working-principles",
+          "install": "https://github.com/sergey-akhalkov/dsh-studio#path:/packages/plugin-working-principles",
+          "command": "dsh plugin --profile web add \"github:sergey-akhalkov/dsh-studio#path:/packages/plugin-working-principles\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-11-28",
+      "verified_via": "manifest@d69b78a9d73c",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
     }
   }
 }

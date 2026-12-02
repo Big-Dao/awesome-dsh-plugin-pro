@@ -1,253 +1,108 @@
 {
-  "generated_at": "2026-11-29T22:16:41.385Z",
+  "generated_at": "2026-12-02T10:08:39.185Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
-  "carried_forward": 35,
+  "carried_forward": 14,
   "applied": [],
   "review": [
     {
-      "slug": "pipilu123566/deepseek-harness-plugin",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "prophetcrab/dsh-qqbot",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "qiaozheng9/dsh-delete-session",
+      "slug": "PerryLink/dsh-plugin-ci",
       "stars": 2,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "quan2005/dsh-plugin-jinji",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "reincarnationhurry-cell/dsh-fishmate",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "shaobrad639-cpu/jiwei",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "shayexiangpaimeng/dsh-memory",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "shellexy/dsh-webviewgtk",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "tiantangcao1980-web/kjds",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "TrueHOOHA/dsh-plugin-dev-skill",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin add 安装 |",
-      "candidates": []
-    },
-    {
-      "slug": "UnKnownFish125/dsh-deepmemory",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "walksls/not-smarter-just-faster",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "WeiyuZheng-CN/dsh-ecom-price",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile desktop add \"file:$PWD/plugin\"",
-      "candidates": []
-    },
-    {
-      "slug": "Wenaixi/dsh-plugin-dev",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile <profile> add ./path/to/my-plugin",
-      "candidates": []
-    },
-    {
-      "slug": "wg5759/dsh-pager",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "whyihaveyou/dsh-plugin-tutorial",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin add , --dump-config , headless . /",
-      "candidates": []
-    },
-    {
-      "slug": "WoFeng3094172/dsh-HCEM",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "xisnn/harness2-dsh",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile <p> add <bundle>",
-      "candidates": []
-    },
-    {
-      "slug": "yuyang2230/dsh-zcode-coding-plan",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Zhaokaka21/daily-sanxing",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "zhenghaoyang24/obsidian-plugin-deepshian",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "zhouCode/dsh-squad",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add ./artifacts/dsh-squad-plugin-0.9.2.tgz --offline",
-      "candidates": []
-    },
-    {
-      "slug": "zuomeizuoyang/legado-reader",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "zzy2210/y1n-agent-flow",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "0231071/dsh-mobile-remote",
+      "slug": "Alone-Ray/dsh-plugins",
       "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
+      "reason": "command is not a concrete paste-safe `dsh plugin` invocation; no package.json",
+      "hint": "dsh plugin --profile <profile> add \"github:Alone-Ray/dsh-plugins#path:plugins/session-cost\"",
+      "candidates": [
+        "github:Alone-Ray/dsh-plugins#path:plugins/session-cost"
+      ]
     },
     {
-      "slug": "17861102832/fleet-os",
+      "slug": "AndyZHENG0715/dsh-recovery",
       "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile web add link:/abs/path/dsh-recovery/packages/dsh-recovery-watchdog",
       "candidates": []
     },
     {
-      "slug": "1nTooDeep/dsh-mcp-project",
+      "slug": "ankepoipoi/agent-model-scout",
       "stars": 1,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "2522669008-zcy/dsh-time-prefix",
+      "slug": "Anseya/flow-tower-context",
       "stars": 1,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "33moren33/dsh-slice-bench",
+      "slug": "ARKsealin/stylome",
       "stars": 1,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "86cloudyun-afk/dsh-gungnir",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "a839124348/dsh-gewu",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "acleverfreebird/dsh-ppt-animation",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Adachi-Hougetsu/dsh-api-tools",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add ./dsh-api-meter",
-      "candidates": []
-    },
-    {
-      "slug": "admiremaozhuxi/dsh-bili-learn",
+      "slug": "ASDLYF/Bilibili-Quark-Transform",
       "stars": 1,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "Aenotr/local-imagegen-skill",
+      "slug": "asuramaya/osiris",
       "stars": 1,
       "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "awa21212/decay-rag",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "baimengyan242-dot/BAI",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "bayhnf/dsh-remote-client",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile server add , and Set up server installs it for you. |",
+      "candidates": []
+    },
+    {
+      "slug": "bigricedumpling/typocket",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "BobAnderssoon/dafeiyu-desktop-pet",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "bryanchen463/dsh-desktop-pet",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     }

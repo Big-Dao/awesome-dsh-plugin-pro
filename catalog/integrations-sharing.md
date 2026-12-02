@@ -4,7 +4,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1894**
+- 本册收录 / Entries in this volume: **1893**
 - 快照日期 / Snapshot date: **2026-12-01 UTC**
 - 最近人工复核 / Last review merge: **2026-12-02**
 
@@ -406,7 +406,6 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [qzy033/dsh-astrbot-gateway](https://github.com/qzy033/dsh-astrbot-gateway) | 大肥鱼桥：DSH 与 AstrBot 之间的桥接插件，指令下行、结果只走文件交付，不直发用户 | JavaScript | 3 | MIT | 2026-11-07 |
 | [Raiyan007-gb/dsh-remote-tunnel-easy](https://github.com/Raiyan007-gb/dsh-remote-tunnel-easy) | DSH plugin bundle: scan a QR to open the deepseek-harness web UI on your phone inside the same session - cloudflared quick tunnel, no database, Windows/macOS/Linux | JavaScript | 3 | MIT | 2026-10-31 |
 | [riki-forsure/dsh-napcatqq-remote](https://github.com/riki-forsure/dsh-napcatqq-remote) | 基于 NapCatQQ / OneBot 11 的 DeepSeek Harness QQ 远程操控插件，支持文件、图片、表情、任务追加与会话切换。 | JavaScript | 3 | MIT | 2026-11-13 |
-| [s17179XTY/dsh-mobile](https://github.com/s17179XTY/dsh-mobile) | dsh-mobile — 用於 DeepSeek Harness 的手机連接 | JavaScript | 3 | MIT | 2026-09-19 |
 | [sakthiveltofficial/dsh-shopify-plugins](https://github.com/sakthiveltofficial/dsh-shopify-plugins) | Shopify plugin for DeepSeek Harness: 213 model-facing shopify_* tools over the Shopify Admin REST + GraphQL APIs (products, orders, customers, inventory, fulfillments, discounts, content, webhooks, themes, billing, bulk operations) with Admin API access-token auth. | JavaScript | 3 | MIT | 2026-09-26 |
 | [SAXEM1997/dsh-cherry-bridge](https://github.com/SAXEM1997/dsh-cherry-bridge) | DeepSeek Harness plugin bridging to Cherry Studio desktops over the LAN: QR pairing, 15 cherry_* tools, a settings page for devices and tool scope, and an experimental subagent that delegates the way DSH's own subagent does (Claude Code / Codex style) with the child on a Cherry Studio agent | TypeScript | 3 | MIT | 2026-11-12 |
 | [seamas0825-lab/dsh-youmind-plugin](https://github.com/seamas0825-lab/dsh-youmind-plugin) | YouMind OpenAPI tools and skill bundle for DeepSeek Harness | JavaScript | 3 | MIT | 2026-09-12 |

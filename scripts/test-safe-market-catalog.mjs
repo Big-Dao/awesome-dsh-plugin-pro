@@ -33,6 +33,7 @@ test('delivery applies every market exclusion and preserves subscription order',
     'shutongX/dsh-plugins-index',
     'Ebony-Vinyl/dsh-our-free-model',
     'yjh051108/dsh-routing-suite',
+    'alchaincyf/nuwa-skill',
     ...SELF_EXCLUDED_REPOS,
   ]) {
     assert.ok(!deliveredNames.has(name), `${name} is excluded from the market`)
@@ -43,7 +44,6 @@ test('delivery applies every market exclusion and preserves subscription order',
   for (const name of [
     'tw93/Mole',
     'reactive-resume/reactive-resume',
-    'alchaincyf/nuwa-skill',
   ]) {
     assert.ok(deliveredNames.has(name), `${name} is board-only excluded and should remain available in the market`)
   }

@@ -1,10 +1,47 @@
 {
-  "generated_at": "2026-12-02T01:15:38.921Z",
+  "generated_at": "2026-12-02T09:42:19.690Z",
   "snapshot_date": "2026-12-01",
-  "pending": [],
+  "pending": [
+    {
+      "first_seen": "2026-12-02",
+      "full_name": "openanysi/openany-mcp",
+      "html_url": "https://github.com/openanysi/openany-mcp",
+      "description": "The B2A (business to agent) marketplace. One MCP endpoint for 4,400+ APIs across social, SEO/search, crypto, company/leads, finance and legal, plus 168+ AI models for chat, reasoning, image, video and audio, including GPT, Claude, Gemini, DeepSeek, Qwen, Midjourney, Veo and Kling. Browse free; pay per call.",
+      "language": "Go",
+      "stargazers_count": 3,
+      "forks_count": 0,
+      "license": "MIT",
+      "created_at": "2026-11-03T12:30:07Z",
+      "pushed_at": "2026-11-29T00:41:14Z",
+      "topics": [
+        "dsh-plugin",
+        "gemini-cli-extension"
+      ]
+    },
+    {
+      "first_seen": "2026-12-02",
+      "full_name": "s17179XTY/dsh-mobile",
+      "html_url": "https://github.com/s17179XTY/dsh-mobile",
+      "description": "dsh-mobile — 用於 DeepSeek Harness 的手机連接",
+      "language": "JavaScript",
+      "stargazers_count": 3,
+      "forks_count": 0,
+      "license": "MIT",
+      "created_at": "2026-08-16T21:57:19Z",
+      "pushed_at": "2026-08-17T14:23:44Z",
+      "topics": [
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "deepseek-harness-plugins",
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugins",
+        "plugin"
+      ]
+    }
+  ],
   "missing": [
-    "FuRongJun-1999/dsh-memory",
-    "nexu-io/opengame"
+    "FuRongJun-1999/dsh-memory"
   ],
   "star_anomalies": {
     "snapshot_date": "2026-12-01",

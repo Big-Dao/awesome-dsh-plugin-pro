@@ -34,7 +34,7 @@ jobs:
 
       - name: Upload the machine-readable drift report
         if: always()
-        uses: actions/upload-artifact@b7c0e2a76f22edeb9d24e8d08f36d5008d0615f8 # v6
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: reverify-packages-report
           path: Temp/reverify-packages-report.json

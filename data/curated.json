@@ -3881,7 +3881,6 @@
     "Ryuu-64/dsh-session-tools": "multi-agents",
     "rz-123/dsh-plugin-conversation-purge": "agents-workflows",
     "S-AN-Shu/dsh-progress-narrator": "ui-experience",
-    "s17179XTY/dsh-mobile": "integrations-sharing",
     "sa998aaron/better-LVGL-for-dsh": "developer-tools",
     "SaberQing/dsh-study-notes": "knowledge-research",
     "Sad-Jack/deepseek-harness-russian": "ui-experience",
@@ -7298,7 +7297,6 @@
     "liuhuishang/dsh-five-session-evolution": "agents-workflows",
     "MrXiongBear/dsh-orchestrator-canvas": "agents-workflows",
     "zenmokandouhenshuai/dsh-notes-wall": "utilities",
-    "openanysi/openany-mcp": "developer-tools",
     "momijijin/dsh-session-grove": "agents-workflows",
     "HeIIoAgain/dsh-wechat-notify": "integrations-sharing",
     "SleepNap/dsh-session-inbox": "agents-workflows",
@@ -17953,7 +17951,6 @@
     "wenliang9527/quick-send": "utilities",
     "whitesandshi/dsh-codex-control": "utilities",
     "why3316-g/why-dsh-security-check": "developer-tools",
-    "whyself/amadeus-next": "developer-tools",
     "wilsonchengassistant/dsh-file-download": "utilities",
     "winghv/dsh-acp-activity": "developer-tools",
     "wingsky-1/dsh-skill-explorer": "ecosystem-resources",
@@ -19711,7 +19708,6 @@
     "mycherish/dsh-plugin-cealum-tint": "ui-experience",
     "natgurlain/dsh-dreaming": "knowledge-research",
     "neilweixing/dsh-jira-board": "integrations-sharing",
-    "nexu-io/opengame": "media-vision",
     "ningqi24/dsh-tencent-buddy-fix": "developer-tools",
     "nixuejun888/dsh-jarvis-sphere": "ui-experience",
     "noir-hedgehog/DeepseekHarnessEmbed": "integrations-sharing",
@@ -21897,7 +21893,6 @@
     "lanxiake/dsh-vyra-plugins": "Kept out of the star board: a plugin & skill market maintained alongside the dsh-Veyra fork — the market cannot include another market. Stays in the catalog.",
     "tzzs/dsh-skill-dashboard": "Kept out of the star board: a skills manager with a built-in skill store browsing skills.sh / Tencent SkillHub / GitHub — the market cannot include another market. Stays in the catalog.",
     "HAppy-2436/dsh-status": "Kept out of the star board: a native macOS menu bar companion app, not an installable DSH plugin (the plugin half lives in dsh-status-bridge). Stays in the catalog.",
-    "nexu-io/opengame": "Kept out of the star board: stars accrued as a general-purpose multi-host AI game studio (OpenGame, 22 local agents, BYOA/BYOK, OpenDesign ecosystem launch); the DeepSeek Harness side is one optional source-checkout integration (integrations/dsh). Stays in the catalog.",
     "dake6767/dsh-phalanx": "Kept out of the star board: a desktop shell/standalone app, not an installable DSH plugin. Stays in the catalog.",
     "zj6511235/dsh-skill-manager": "Kept out of the star board: a plugin market/store — the market cannot include another market. Stays in the catalog.",
     "TengJiao33/skillnet-dsh": "the market cannot include another market — 内置「发现与安装」面板检索 SkillNet 目录并安装/更新技能（宿主内技能商城）",
@@ -26492,17 +26487,6 @@
         "侧栏",
         "issue",
         "Jira Server"
-      ]
-    },
-    "nexu-io/opengame": {
-      "s": "多宿主 AI 游戏工作室：模板化生成 3D 与小游戏，含配乐配音与发布流水线，DSH 侧经集成插件接入",
-      "k": [
-        "游戏开发",
-        "game studio",
-        "3D",
-        "模板",
-        "AI 生成",
-        "DSH 集成"
       ]
     },
     "ningqi24/dsh-tencent-buddy-fix": {

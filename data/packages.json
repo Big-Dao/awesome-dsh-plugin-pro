@@ -188887,20 +188887,6 @@
       "install_mode": "manual",
       "manual_instructions": "README 文档化 npm 名 dsh-single-instance-guard，registry 404（corpus sweep 2026-11-21 核验）；发布后可恢复 npm 映射。"
     },
-    "s17179xty/dsh-mobile": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/s17179XTY/dsh-mobile",
-          "source": "url:https://github.com/s17179XTY/dsh-mobile",
-          "command": "dsh plugin --profile web add https://github.com/s17179XTY/dsh-mobile"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
     "koanjan/dsh-plugin-boundary": {
       "packages": [],
       "status": "readme-verified",
@@ -254185,15 +254171,6 @@
       "install_mode": "manual",
       "manual_instructions": "按 README 把本仓交给 coding agent 读 AGENTS.md 部署，或自跑 python3 wizard/setup.py init / check / install（默认创建独立 research profile）；需 Python3.10+、uv、zstd 与 OpenAI 兼容模型服务。"
     },
-    "nexu-io/opengame": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-11-28",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "在 OpenMotion 源码 checkout 内运行 node integrations/dsh/install.ts --profile PROFILE --data-dir /abs/workspace/data --language en，安装器会构建 integrations/dsh/plugin 并启用工作区与动作卡组件。"
-    },
     "yestarone/feiyuos-memory-graph": {
       "packages": [],
       "status": "readme-verified",
@@ -256380,20 +256357,6 @@
           "source": "github:online-y/dsh-skill-mcp-butler",
           "command": "dsh plugin --profile web add github:online-y/dsh-skill-mcp-butler",
           "install": "https://github.com/online-y/dsh-skill-mcp-butler"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-11-28",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "openanysi/openany-mcp": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:openanysi/openany-mcp",
-          "command": "dsh plugin --profile web add github:openanysi/openany-mcp",
-          "install": "https://github.com/openanysi/openany-mcp"
         }
       ],
       "status": "repo-fallback",

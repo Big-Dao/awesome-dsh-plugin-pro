@@ -37,11 +37,11 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-01 the catalog lists **32,368** verified repositories. Here is the shape of it:
+As of 2026-12-01 the catalog lists **32,366** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 32368))
+  root((DSH ecosystem 32366))
     UI and experience · 8023
       Usage and billing panels
       Sidebar workbenches
@@ -51,7 +51,7 @@ mindmap
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 5126
+    Developer tools · 5125
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
@@ -66,7 +66,7 @@ mindmap
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
-    Integrations and sharing · 1894
+    Integrations and sharing · 1893
       Chat import and sharing
       Remote access
       IM and external integrations
@@ -381,7 +381,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-01, the catalog lists **32,368** repositories across **42** primary languages; **29,783** declare a license and **32,007** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-01, the catalog lists **32,366** repositories across **42** primary languages; **29,781** declare a license and **32,005** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

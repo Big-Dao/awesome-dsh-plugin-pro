@@ -10,9 +10,9 @@ This page automatically lists public repositories under GitHub's [`dsh-plugin` t
 
 The catalog is split into one volume per category — the full list outgrew GitHub's single-page Markdown rendering limit. Each row below is a complete volume.
 
-- Repositories: **32368**
+- Repositories: **32366**
 - Primary languages: **42**
-- Declared licenses: **29783**
+- Declared licenses: **29781**
 - Refreshed: **2026-12-01 UTC**
 - 最近人工复核 / Last review merge: **2026-12-02**
 
@@ -28,11 +28,11 @@ The catalog is split into one volume per category — the full list outgrew GitH
 | [设计、媒体与视觉 / Design, Media & Vision](./catalog/media-vision.md) | 2201 |
 | [网页与浏览器（A–M） / Web & Browser (A–M)](./catalog/web-browser.md) | 624 |
 | [网页与浏览器（N–Z） / Web & Browser (N–Z)](./catalog/web-browser-n-z.md) | 488 |
-| [集成与分享 / Integrations & Sharing](./catalog/integrations-sharing.md) | 1894 |
+| [集成与分享 / Integrations & Sharing](./catalog/integrations-sharing.md) | 1893 |
 | [知识与研究 / Knowledge & Research](./catalog/knowledge-research.md) | 2232 |
 | [开发者工具（A–F） / Developer Tools (A–F)](./catalog/developer-tools.md) | 1459 |
 | [开发者工具（G–M） / Developer Tools (G–M)](./catalog/developer-tools-g-m.md) | 1497 |
-| [开发者工具（N–S） / Developer Tools (N–S)](./catalog/developer-tools-n-s.md) | 912 |
+| [开发者工具（N–S） / Developer Tools (N–S)](./catalog/developer-tools-n-s.md) | 911 |
 | [开发者工具（T–Z） / Developer Tools (T–Z)](./catalog/developer-tools-t-z.md) | 1258 |
 | [多 Agent 编排与协作 / Multi-Agent Orchestration & Teams](./catalog/multi-agents.md) | 1018 |
 | [Agent、自动化与工作流（A–F） / Agents, Automation & Workflows (A–F)](./catalog/agents-workflows.md) | 1479 |

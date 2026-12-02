@@ -4,7 +4,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **912**
+- 本册收录 / Entries in this volume: **911**
 - 快照日期 / Snapshot date: **2026-12-01 UTC**
 - 最近人工复核 / Last review merge: **2026-12-02**
 
@@ -167,7 +167,6 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [omdsh-dev/dsh-file-trace](https://github.com/omdsh-dev/dsh-file-trace) | DSH Web UI 文件追踪插件：记录模型读取/写入/编辑的每个文件（含代码执行中的 fs 调用，代码读取/写入标注），终端风 diff、Markdown/KaTeX/Mermaid/图片渲染、文件直达资源管理器。适配至 dsh 0.2.2-rc.1，纯客户端零核心改动 | JavaScript | 3 | BSD-3-Clause | 2026-11-08 |
 | [omdsh-dev/dsh-tool-csv](https://github.com/omdsh-dev/dsh-tool-csv) | DSH CSV 数据工具插件：解析/查询/统计/转换 CSV 文本（RFC 4180），零依赖状态机解析器，注册 csv 工具 | TypeScript | 3 | MIT | 2026-11-18 |
 | [omdsh-dev/dsh-tool-encoding](https://github.com/omdsh-dev/dsh-tool-encoding) | DSH 编码/哈希工具插件：base64/base64url/url/hex 编解码、md5/sha1/sha256/sha512 哈希、UUID 生成，零依赖 | TypeScript | 3 | MIT | 2026-11-18 |
-| [openanysi/openany-mcp](https://github.com/openanysi/openany-mcp) | The B2A (business to agent) marketplace. One MCP endpoint for 4,400+ APIs across social, SEO/search, crypto, company/leads, finance and legal, plus 168+ AI models for chat, reasoning, image, video and audio, including GPT, Claude, Gemini, DeepSeek, Qwen, Midjourney, Veo and Kling. Browse free; pay per call. | Go | 3 | MIT | 2026-11-28 |
 | [OtterMind/sqlx](https://github.com/OtterMind/sqlx) | A Rust database CLI for agents with encrypted datasources and on-demand native/JDBC workers | Rust | 3 | NOASSERTION | 2026-11-06 |
 | [oxlyn/dsh-model-health](https://github.com/oxlyn/dsh-model-health) | dsh model health status check | TypeScript | 3 | MIT | 2026-11-19 |
 | [PangYiMing/dsh-mobile-control](https://github.com/PangYiMing/dsh-mobile-control) | DSH plugin for controlling mobile devices (ADB/iOS) — DeepSeek Harness 操控手机插件 | JavaScript | 3 | MIT | 2026-09-12 |

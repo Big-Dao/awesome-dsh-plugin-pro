@@ -6,8 +6,8 @@
 
 - 生成时间 / Generated: **2026-12-02**
 - 快照日期 / Snapshot date: **2026-12-01 (UTC)**
-- 待审核 / Pending: **0**
-- 从快照消失的已核准仓库 / Approved repositories missing from the snapshot: **2**
+- 待审核 / Pending: **2**
+- 从快照消失的已核准仓库 / Approved repositories missing from the snapshot: **1**
 - Star 异常增长 / Star-growth alerts: **9** — 先看下方告警节 / see the alert section first
 - 改名/身份待复核 / Renames pending review: **5**
 
@@ -86,7 +86,8 @@ Same-owner, same-repository-id renames were synced automatically across approved
 
 | # | Project | Stars | Created | First seen | Description |
 | ---: | --- | ---: | ---: | ---: | --- |
-
+| 1 | [openanysi/openany-mcp](https://github.com/openanysi/openany-mcp) | 3 | 2026-11-03 | 2026-12-02 | The B2A (business to agent) marketplace. One MCP endpoint for 4,400+ APIs across social, SEO/search, crypto, company/leads, finance and legal, plus 168+ AI models for chat, reasoning, image, video and audio, including GPT, Claude, Gemini, DeepSeek, Qwen, Midjourney, Veo and Kling. Browse free; pay per call. |
+| 2 | [s17179XTY/dsh-mobile](https://github.com/s17179XTY/dsh-mobile) | 3 | 2026-08-16 | 2026-12-02 | dsh-mobile — 用於 DeepSeek Harness 的手机連接 |
 
 ## 从快照消失的已核准仓库 / Approved repositories missing from the snapshot
 
@@ -95,4 +96,3 @@ Same-owner, same-repository-id renames were synced automatically across approved
 Approved but no longer present in the current snapshot. Same-owner renames were already synced automatically, so what remains is mostly deletion, privating, or a recycled slug — after checking, remove them from [data/approved.json](../approved.json) or handle them via the renames-pending-review section above.
 
 - FuRongJun-1999/dsh-memory
-- nexu-io/opengame

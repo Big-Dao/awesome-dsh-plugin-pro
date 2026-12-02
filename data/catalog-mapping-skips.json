@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -375,28 +375,28 @@
       "date": "2026-11-30"
     },
     "truehooha/dsh-plugin-dev-skill": {
-      "reason": "a skill pack copied into skill directories, no dsh plugin add target",
-      "date": "2026-11-30"
+      "reason": "纯 Agent Skill 包（辅助 DSH 插件开发的知识库），README 使用方式是把 dsh-plugin-dev/ 目录复制进 .claude/skills/ 等 skill 目录，没有 dsh plugin 安装目标",
+      "date": "2026-12-02"
     },
     "walksls/not-smarter-just-faster": {
-      "reason": "a preset plus benchmark write-up (agent.cordis.yml applied by hand), no installable bundle",
-      "date": "2026-11-30"
+      "reason": "Agent 预设包（思维链风格锚定），安装是把目录拷进 ~/.dsh/.agent-presets/we-need/ 并跑同步脚本，属手工拷贝形态，无 dsh plugin 安装目标",
+      "date": "2026-12-02"
     },
     "wenaixi/dsh-plugin-dev": {
-      "reason": "self-described development skill, not a plugin; no install target",
-      "date": "2026-11-30"
+      "reason": "README 自述「本项目是一个 Skill，绝不是 DSH 插件本身」——插件开发知识库，复制进 skill 目录使用，没有 dsh plugin 安装目标",
+      "date": "2026-12-02"
     },
     "xisnn/harness2-dsh": {
-      "reason": "a converter CLI that emits installable DSH bundles from Harness2 trees; not itself a plugin",
-      "date": "2026-11-30"
+      "reason": "转换器 CLI：把 Harness² 目录转成可安装的 DSH bundle（package.json + cordis.patch.yml），安装对象是它生成的 bundle 而非本仓库，本仓库无 dsh 安装目标",
+      "date": "2026-12-02"
     },
     "zhaokaka21/daily-sanxing": {
-      "reason": "skills and Claude Code commands installed by copying into skill directories, no plugin install target",
-      "date": "2026-11-30"
+      "reason": "skill 形态：docs/install-dsh.md 指引把 skill/daily-routine 复制到 ~/.dsh/skills/，属手工拷贝，无 dsh plugin 安装目标",
+      "date": "2026-12-02"
     },
     "zzy2210/y1n-agent-flow": {
-      "reason": "preset.cordis.yml plus skills mounted as a preset, no plugin install target",
-      "date": "2026-11-30"
+      "reason": "预设文件手工拷贝：cp 到 ~/.dsh/.agent-presets/y1n-flow 与 profiles/web/presets/，属手工拷贝形态，无 dsh plugin 安装目标",
+      "date": "2026-12-02"
     },
     "33moren33/dsh-slice-bench": {
       "reason": "a runtime benchmark harness that boots plugins in a minimal Cordis tree, not an installable DSH plugin",
@@ -411,8 +411,8 @@
       "date": "2026-11-30"
     },
     "aenotr/local-imagegen-skill": {
-      "reason": "a skill directory copied into the skills root (~/.agents/skills), no plugin install target",
-      "date": "2026-11-30"
+      "reason": "DSH Skill 包（技能说明 + 本地脚本，前端仅此仓库）：复制进 skill 目录使用，配合本机 ComfyUI 后端；无 dsh plugin 安装目标",
+      "date": "2026-12-02"
     }
   }
 }

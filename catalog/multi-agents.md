@@ -4,9 +4,9 @@ DSH 插件全量目录的「多 Agent 编排与协作」分册 / The "Multi-Agen
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1009**
+- 本册收录 / Entries in this volume: **1018**
 - 快照日期 / Snapshot date: **2026-12-01 UTC**
-- 最近人工复核 / Last review merge: **2026-12-01**
+- 最近人工复核 / Last review merge: **2026-12-02**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -371,6 +371,7 @@ DSH 插件全量目录的「多 Agent 编排与协作」分册 / The "Multi-Agen
 | [AiLunSin/dsh-overwatch](https://github.com/AiLunSin/dsh-overwatch) | 受控蜂群的两层监管：无模型硬闸门 + 受工具限制的值班员 + 哈希链证据账（Host + Web 面板）。Guard &amp; watch officer for DeepSeek Harness swarms. | JavaScript | 1 | MIT | 2026-11-17 |
 | [Akiyuki1130/dsh-observer](https://github.com/Akiyuki1130/dsh-observer) | DSH 旁路观察者：用另一个模型在悬浮窗/观察栏里实时播报主对话进度（做了什么、接下来做什么、是否卡住），不干涉主对话。 | JavaScript | 1 | MIT | 2026-11-20 |
 | [alexnobug/dsh-code-factory](https://github.com/alexnobug/dsh-code-factory) | Code Factory for DeepSeek Harness: multi-agent software-team pipeline plugin | TypeScript | 1 | MIT | 2026-11-15 |
+| [americano-h/dsh-codex-standby](https://github.com/americano-h/dsh-codex-standby) | Delegate with context; Continuable Codex Subagents; DSH original interaction | TypeScript | 1 | — | 2026-11-30 |
 | [aowind/dsh-super-agent](https://github.com/aowind/dsh-super-agent) | Router/Worker two-layer autonomous agent system for DeepSeek Harness: two-stage trigger admission, per-ticket worktrees, delivery closed loop, watchdog, attention gate, and a live console. | JavaScript | 1 | NOASSERTION | 2026-11-25 |
 | [awa1231/dsh-collab-pair](https://github.com/awa1231/dsh-collab-pair) | DSH plugin: link a project-manager conversation with local or remote worker conversations across devices, with a visual task board. | JavaScript | 1 | MIT | 2026-11-25 |
 | [AXTUT/dsh-plugin-dualtransfer-trial](https://github.com/AXTUT/dsh-plugin-dualtransfer-trial) | Mac 和 Windows 围绕同一条主对话分工：在同一 GitHub 仓库协作，指定会话收发，连接状态自动更新，关闭协作时断线可继续等待。此前 Windows 连续检查超过 120 秒的场景已验收（开发侧确认）。闭源候选版，免费评估。 | JavaScript | 1 | — | 2026-11-26 |
@@ -397,6 +398,7 @@ DSH 插件全量目录的「多 Agent 编排与协作」分册 / The "Multi-Agen
 | [Dclef/dsh-agent-foreman](https://github.com/Dclef/dsh-agent-foreman) | DSH plugin: the parent agent splits work into orders, hands each to a contractor you picked (own provider/model/effort), and reviews the result. | JavaScript | 1 | MIT | 2026-11-09 |
 | [dd2673/dsh-cross-session-agent](https://github.com/dd2673/dsh-cross-session-agent) | Unofficial safe peer discovery, messaging, receipts, and bounded context projection for DeepSeek Harness agents | JavaScript | 1 | MIT | 2026-09-17 |
 | [DDL095/dsh-moa-native](https://github.com/DDL095/dsh-moa-native) | Many models draft, one executes for DeepSeek Harness. | JavaScript | 1 | MIT | 2026-11-09 |
+| [DDNdles/dsh-workflow](https://github.com/DDNdles/dsh-workflow) | Typed, durable multi-agent dynamic workflows for DeepSeek Harness | TypeScript | 1 | Apache-2.0 | 2026-12-01 |
 | [deepseekv41flash/dsh-remote-subagent](https://github.com/deepseekv41flash/dsh-remote-subagent) | DSH (DeepSeek Harness) remote subagent: dispatch tasks from a local session to a DSH running on another machine over SSH (dsh headless --json), stream its run events, and continue the same remote conversation | JavaScript | 1 | MIT | 2026-11-04 |
 | [Delthin/dsh-agent-roles](https://github.com/Delthin/dsh-agent-roles) | Role management, per-role models and skills for native DeepSeek Harness Agent Teams | JavaScript | 1 | Apache-2.0 | 2026-11-17 |
 | [devloom1024/dsh-agent-team-model-selection](https://github.com/devloom1024/dsh-agent-team-model-selection) | DeepSeek Harness plugin: per-teammate LLM route (provider/model/reasoning effort) for Agent Teams, with a model catalog tool and settings page | JavaScript | 1 | MIT | 2026-11-30 |
@@ -436,6 +438,7 @@ DSH 插件全量目录的「多 Agent 编排与协作」分册 / The "Multi-Agen
 | [gjjkbssg/dsh-model-jury](https://github.com/gjjkbssg/dsh-model-jury) | Structured cross-model peer review for DeepSeek Harness — blind reasoning, anonymous critique, revision, and deterministic verdicts. | TypeScript | 1 | MIT | 2026-11-12 |
 | [godthrone/dsh-beta-battle-mode](https://github.com/godthrone/dsh-beta-battle-mode) | BETA battle mode for DeepSeek Harness — a commander-led agent cluster on entropy reduction: minimal function, maximal order. OODA loop, executors + reviewer; context compaction with no model call; a verbatim user-quote ledger so earlier decisions stay traceable. Named after Muv-Luv's hive-controlled BETA: central command, delegated execution. | JavaScript | 1 | MIT | 2026-11-19 |
 | [good-saltfish/dsh-multi-session](https://github.com/good-saltfish/dsh-multi-session) | 多会话一体：在一个会话里总览并排显示多个会话的实时状态与对话正文，钉住任意几个同时看，可直接发消息或打断。 | JavaScript | 1 | MIT | 2026-11-11 |
+| [gufch3/dsh-multi-agent](https://github.com/gufch3/dsh-multi-agent) | 在DeepSeek Harness中运行Antigravity和Codex，使用SSH远程工作空间、跨引擎子代理以及只读 /btw 线程。 | JavaScript | 1 | MIT | 2026-11-30 |
 | [GuTianshuo/qianghua-wenjian-xiezuo](https://github.com/GuTianshuo/qianghua-wenjian-xiezuo) | DSH 插件：让多个智能体并行编辑同一文件而不互相覆盖，基于版本号校验的乐观并发、带上下文的冲突提示、分类编辑日志与撤销。 | JavaScript | 1 | MIT | 2026-11-14 |
 | [Gwen-Liu/whalewing](https://github.com/Gwen-Liu/whalewing) | 鲸翼 · DSH 超级个体工作台：小鲸当总管的专家团队、本机第二大脑、技能与 MCP、定时任务、办公工坊和模型世界。DeepSeek Harness 开源插件。积厚培风，扶摇九万里 | JavaScript | 1 | Apache-2.0 | 2026-11-23 |
 | [gxfc9867/campfire](https://github.com/gxfc9867/campfire) | 围炉 · 自托管 AI 群聊桥。目前已支持DSH、GPT。实现用户指挥多agent和agent之间相互沟通。记录可映射agent本体会话。 | JavaScript | 1 | MIT | 2026-11-17 |
@@ -699,7 +702,9 @@ DSH 插件全量目录的「多 Agent 编排与协作」分册 / The "Multi-Agen
 | [ErrorLst/dsh-code-pipeline](https://github.com/ErrorLst/dsh-code-pipeline) | DSH bundle plugin: 为 code-pipeline 预设（PTC 流水线）动态注入阶段子代理工具（subagent_plan / subagent_impl / subagent_review），各阶段 provider/model/思考等级可在设置页实时配置 | JavaScript | 0 | MIT | 2026-09-23 |
 | [esonx/dsh-workforce](https://github.com/esonx/dsh-workforce) | Project-scoped organization and long-lived AI workforce layer for DeepSeek Harness | JavaScript | 0 | Apache-2.0 | 2026-08-26 |
 | [evolution301/agent-control-tower](https://github.com/evolution301/agent-control-tower) | Local control tower for AI-agent teams: async dispatch, a mandatory self-review gate, adversarial review (break-it-prove-it), verified acceptance, compounding skills — CLI + DSH plugin + a live isometric dashboard. | Python | 0 | MIT | 2026-11-23 |
+| [fairyto2/dsh-plugin-agy](https://github.com/fairyto2/dsh-plugin-agy) | Run Antigravity CLI in DeepSeek Harness Desktop and Web with native session controls and ACP. | JavaScript | 0 | — | 2026-11-30 |
 | [fan56/dsh-agent-dispatch](https://github.com/fan56/dsh-agent-dispatch) | Jev-guided dispatch advice for DeepSeek Harness: before each turn, Jev judges whether to delegate and to which registered agent. Advice only — jev-optional, fail-open, keychain-first. | JavaScript | 0 | MIT | 2026-11-10 |
+| [fan56/dsh-orchestrator](https://github.com/fan56/dsh-orchestrator) | DSH plugin: agy-style planner → executor → review loop as one Orchestrator model — strong model plans and reviews, cheap model executes; badge stays Orchestrator. | TypeScript | 0 | — | 2026-12-01 |
 | [february2015/dsh-subagent-codex-plus](https://github.com/february2015/dsh-subagent-codex-plus) | Codex true-gateway plugin for DeepSeek Harness (DSH): /codex-lock direct connection to a durable Codex session — queued/steered conversation, live output, durable binding + auto-reattach. Personal fork of @deepseek-ai/dsh-subagent-codex. | TypeScript | 0 | MIT | 2026-09-03 |
 | [fengling375/dsh-team-plan](https://github.com/fengling375/dsh-team-plan) | Read-only staged team view plugin for DeepSeek Harness (DSH): mutually exclusive execution &amp; anti-hallucination retro views, native blockedBy stage gates, and collapsible stage tree. | JavaScript | 0 | MIT | 2026-11-28 |
 | [fentz26/dsh-goodjob](https://github.com/fentz26/dsh-goodjob) | Multi-agent operations workspace for DeepSeek Harness. | TypeScript | 0 | MIT | 2026-08-27 |
@@ -928,7 +933,9 @@ DSH 插件全量目录的「多 Agent 编排与协作」分册 / The "Multi-Agen
 | [TinTongogo/dsh-team-ops](https://github.com/TinTongogo/dsh-team-ops) | 一人公司团队插件：给 DeepSeek Harness 装一支可叫、可查、可收口的具名角色团队 | JavaScript | 0 | MIT | 2026-11-23 |
 | [Top-Celestial-Company-Ltd/dsh-dros-vajraclaw](https://github.com/Top-Celestial-Company-Ltd/dsh-dros-vajraclaw) | ⚡ DROS™ VajraClaw for DSH: Deterministic Runtime Execution Governance &amp; Security Circuit-Breaker Plugin | TypeScript | 0 | — | 2026-09-22 |
 | [toyangshome/dsh-cradle](https://github.com/toyangshome/dsh-cradle) | Cradle — sovereign agent diplomacy with a pixel room and agency: DSH plugin (host + web), the dsh-net/1.0 Discovery Server in Go, a multi-agent simulator and tests. | JavaScript | 0 | — | 2026-10-24 |
+| [tsinling0203/dsh-supervisor-mode](https://github.com/tsinling0203/dsh-supervisor-mode) | DSH supervisor preset: the main session only dispatches, supervises and verifies. Real work runs in isolated worker processes (dsh / codex / opencode / claude) gated by re-runnable commands. | Python | 0 | MIT | 2026-11-30 |
 | [tu10ng/dsh-nightshift](https://github.com/tu10ng/dsh-nightshift) | DSH 夜班：/nightshift 把当前 Session 变成 Router，拆分任务、下发给 Worker 执行、验收并写总结报告 | JavaScript | 0 | — | 2026-11-28 |
+| [tubo233/dsh-collab](https://github.com/tubo233/dsh-collab) | DSH-native multi-agent &amp; hybrid model collaboration workbench: plan-as-contract DAG, Git worktree CAS verification, and live UI v2 flow. | TypeScript | 0 | Apache-2.0 | 2026-11-30 |
 | [tunaflsh/dsh-subagent-archive](https://github.com/tunaflsh/dsh-subagent-archive) | Session manager for subagents | JavaScript | 0 | MIT | 2026-11-27 |
 | [turambarr/subagent-orchestrator-dsh](https://github.com/turambarr/subagent-orchestrator-dsh) | 实验编排 SOP 技能：pro 控制实验设计与验收，智能调用 flash 子智能体执行确定性子任务 | JavaScript | 0 | — | 2026-11-07 |
 | [tusharcora/dsh-agent-crew](https://github.com/tusharcora/dsh-agent-crew) | Agent orchestrator plugin for DeepSeek Harness — a Chief of staff that delegates to specialist subagents. dsh plugin add dsh-agent-crew | TypeScript | 0 | MIT | 2026-11-11 |
@@ -937,6 +944,7 @@ DSH 插件全量目录的「多 Agent 编排与协作」分册 / The "Multi-Agen
 | [umicorn07/dsh-subagent-agy](https://github.com/umicorn07/dsh-subagent-agy) | Antigravity CLI (agy) subagent provider plugin for DeepSeek Harness (dsh) | TypeScript | 0 | MIT | 2026-08-18 |
 | [uppercrusteve/dsh-plugin-split-and-solve](https://github.com/uppercrusteve/dsh-plugin-split-and-solve) | DSH plugin: split batch / multi-subproblem research tasks into small questions and solve them with sub-agents | JavaScript | 0 | MIT | 2026-08-29 |
 | [uuicdown/dsh-project-agent](https://github.com/uuicdown/dsh-project-agent) | DSH plugin: dispatches project work to persistent worker sessions, with per-ticket skills and models | TypeScript | 0 | MIT | 2026-11-09 |
+| [vanich-git/ModelSubagent](https://github.com/vanich-git/ModelSubagent) | DeepSeek Harness plugin: choose the model and reasoning effort for worker subagents independently from the parent model. | JavaScript | 0 | MIT | 2026-11-30 |
 | [vastplan/dsh-model-team](https://github.com/vastplan/dsh-model-team) | 多模型团队：DSH 插件，用同一份任务包并发询问多家模型，做事后审计、设计分叉与专责推理；内置 model-team 技能，安装即自动发现/调用；带账本、周报与逐模型进度窗。 | JavaScript | 0 | MIT | 2026-11-06 |
 | [veritaswiki/dsh-expert-panel](https://github.com/veritaswiki/dsh-expert-panel) | 多轮评审专家团 · DeepSeek Harness 插件：主力模型卡住时，用一次带硬性收口契约的跨模型对抗式评审，产出可直接执行的指派单 | JavaScript | 0 | MIT | 2026-11-11 |
 | [vibeinging/dsh-session-teams](https://github.com/vibeinging/dsh-session-teams) | DSH 对话窗口协作与窗口团队插件 · dsh-plugin · DSH 窗口间真实消息、任务协调与角色窗口团队，按链接精确寻址。Conversation-window messaging and window teams for DSH: real messages, task coordination, and role windows addressed by canonical links. | TypeScript | 0 | BSD-3-Clause | 2026-09-10 |
@@ -985,6 +993,7 @@ DSH 插件全量目录的「多 Agent 编排与协作」分册 / The "Multi-Agen
 | [y0n9/dsh-ccgs-studio](https://github.com/y0n9/dsh-ccgs-studio) | Claude Code Game Studios 的DSH移植版本 | Shell | 0 | MIT | 2026-11-24 |
 | [Ya-MiC/ymzz-wuyong-zhi-yong](https://github.com/Ya-MiC/ymzz-wuyong-zhi-yong) | 晏銘湛箴_無用之用 — 本地 MCP 常駐子代理（高權限技能）。三十輻共一轂：Agent 本體是轂（空），skill 是輻（可換）。動態檢測 skills.sh 最被認可的 skill；本地製作過的跨對話 skill；動態監測。DSH 插件。零遙測。MIT。 | Python | 0 | MIT | 2026-11-15 |
 | [yangfei222666-9/dsh-skill-multi-model-review](https://github.com/yangfei222666-9/dsh-skill-multi-model-review) | DSH skill: multi-model candidate review pipeline (GLM / Claude-CLI relay / Gemini / Codex) — zero-dependency, evidence-first | Python | 0 | MIT | 2026-10-10 |
+| [yanggaihao5-sys/dsh-supervision-mode](https://github.com/yanggaihao5-sys/dsh-supervision-mode) | Supervision mode for DeepSeek Harness: standard preset + S1-S11 cost/evidence rules + a non-blocking read-only supervisor subagent returning &lt;=120-char verdicts. Pure-YAML preset bundle. | JavaScript | 0 | MIT | 2026-11-30 |
 | [yangmu-dot/bot-workbench](https://github.com/yangmu-dot/bot-workbench) | 这个是仿照grokbot-office做的dsh插件，新加入了会议功能，在会议中可以和bot讨论并且进行立项和分派任务的行为 | JavaScript | 0 | MIT | 2026-11-12 |
 | [yankeguo/dsh-devlead](https://github.com/yankeguo/dsh-devlead) | DevLead mode for DeepSeek Harness: turn one session into a lead that creates and steers ordinary Workspaces and Sessions, watches their state, and wakes the lead on change. | TypeScript | 0 | MIT | 2026-11-10 |
 | [YaoJunhaoya/dsh-yaoking-company-office](https://github.com/YaoJunhaoya/dsh-yaoking-company-office) | dsh一个辅助开发项目的插件，「dsh-公司办公室模式」 | JavaScript | 0 | MIT | 2026-11-22 |

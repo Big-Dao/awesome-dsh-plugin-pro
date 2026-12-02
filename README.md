@@ -37,48 +37,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-01 共收录 **32007** 个经核实的仓库。它们长这样：
+截至 2026-12-01 共收录 **32367** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 32007))
-    界面与体验 · 7951
+  root((DSH 插件生态 32367))
+    界面与体验 · 8023
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 5356
+    Agent 自动化与工作流 · 5413
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 5059
+    开发者工具 · 5125
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 3502
+    实用工具与其他 · 3566
       文件与编码
       格式转换
-    知识与研究 · 2201
+    知识与研究 · 2232
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2181
+    设计媒体与视觉 · 2201
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 1876
+    集成与分享 · 1894
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1773
+    生态与资源 · 1783
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1099
+    网页与浏览器 · 1112
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
-    多 Agent 编排协作 · 1009
+    多 Agent 编排协作 · 1018
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
@@ -343,14 +343,14 @@ mindmap
 近期筛选收录的新项目，不定期更新：
 
 | 项目 | 简介 | 创建日期 |
-| [chaot363/dsh-notification-focus](https://github.com/chaot363/dsh-notification-focus) | 把 DSH 桌面版提醒搬进 Windows 原生弹窗：四种提醒类型、免打扰时段、久坐提醒与本地历史，弹窗内可直接操作。 | 2026-11-29 |
-| [SiliconRaven/dsh-planet](https://github.com/SiliconRaven/dsh-planet) | 把 DSH 画成一颗可玩的小星球：一座岛是一个项目、一个小人是一个对话，可批准、可跳转，还能当小城经营。 | 2026-11-26 |
-| [kmeng/3d-magic-house](https://github.com/kmeng/3d-magic-house) | 3D 造梦工场：孩子用自然语言创建可打印模型，预览导出 STL，小熊猫跟着拓竹 P2S 的打印状态跳舞。 | 2026-11-29 |
-| [shkzhang/dsh-together](https://github.com/shkzhang/dsh-together) | 多 Harness 聚合：同一对话内无缝切换 Claude Code、Codex、OpenCode，共享上下文与原生工具权限。 | 2026-11-29 |
-| [yangdw2024/dsh-silkline](https://github.com/yangdw2024/dsh-silkline) | 丝鸢：零安装移动 PWA，桌面与手机并发审批与提问竞速，E2EE 加密与 IM 卡片把 DSH 装进手机。 | 2026-11-29 |
-| [qichizhou/pocket-dsh](https://github.com/qichizhou/pocket-dsh) | 把电脑上的 DSH 会话装进口袋：手机发字发图、翻旧记录、收锁屏推送，两个方向都能传文件。 | 2026-11-28 |
-| [cq2021-coder/dsh-global-search](https://github.com/cq2021-coder/dsh-global-search) | IDEA 式工作区全局搜索：Cmd+Shift+F 即时 ripgrep 检索，富预览、就地编辑与一键跳转侧栏。 | 2026-11-29 |
-| [chengyayu/text2video](https://github.com/chengyayu/text2video) | 一句话到短视频：作品按有序片段组成，多服务商多模型、按秒估价、末帧续拍，侧栏面板加 agent 工具。 | 2026-11-29 |
+| [Researchzy/Researchzy-academic-skills](https://github.com/Researchzy/Researchzy-academic-skills) | 学术研究技能全家桶：检索 2.5 亿真实论文、合法获取全文、精读建 Paper Card、审稿统计与回复起草。 | 2026-11-01 |
+| [shet114513/dsh-streamvision](https://github.com/shet114513/dsh-streamvision) | 持续屏幕视觉：块级差分与场景切分把屏幕变化变成 Agent 能读的事件流，而不是一张张孤立截图。 | 2026-11-15 |
+| [xiang-deng/moumantai](https://github.com/xiang-deng/moumantai) | 个人 mini 应用运行时：侧栏 Mini 应用中心、手机与手表实时预览、设备配对与能力管理。 | 2026-06-22 |
+| [Hanerson/CANNESS](https://github.com/Hanerson/CANNESS) | 昇腾 CANN 算子开发流水线：规格到 kernel、测试包、远端 NPU 评测与 CANNBench 导出。 | 2026-10-29 |
+| [8cheh/dsh-medit](https://github.com/8cheh/dsh-medit) | 把 medit AI 音乐编辑器（DAW）装进侧栏：95 个 MCP 工具让 Agent 编曲制作，模型复用 DSH 已配置。 | 2026-11-30 |
+| [mugencomic/dsh-comfyui](https://github.com/mugencomic/dsh-comfyui) | 本机 ComfyUI 工作流进对话：一句话生图、编辑、扩图、生视频与语音，进度条与托盘齐备。 | 2026-11-30 |
+| [oldfe12138/dsh-wechat-bot](https://github.com/oldfe12138/dsh-wechat-bot) | 扫码从微信远程驾驶家里机器上的 Agent：发消息、批审批、收文件，配对在 DSH 内完成。 | 2026-11-29 |
+| [kikokikoTHU/dsh-my-jira](https://github.com/kikokikoTHU/dsh-my-jira) | 侧栏 Jira 面板：按项目、类型、状态与经办人筛选议题，读详情评论并流转工单。 | 2026-11-30 |
 
 ## 📣 作者自荐
 
@@ -381,7 +381,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-01，全量目录收录 **32007** 个仓库、**42** 种主要语言；其中 **29466** 个声明了许可证，**31646** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-01，全量目录收录 **32367** 个仓库、**42** 种主要语言；其中 **29782** 个声明了许可证，**32006** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

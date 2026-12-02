@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T10:08:39.185Z",
+  "generated_at": "2026-12-02T13:16:08.583Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
-  "carried_forward": 14,
+  "carried_forward": 41,
   "applied": [],
   "review": [
     {
@@ -103,6 +103,197 @@
       "slug": "bryanchen463/dsh-desktop-pet",
       "stars": 1,
       "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Cantarella-Fisalia/dsh-langgraph-canvas",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile desktop add \"link:$pluginPath\"",
+      "candidates": []
+    },
+    {
+      "slug": "ccl4-56-23-5/DSH-Plugins",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "changli7047/DeepSeek-Harness-Plugins",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "chenyinrusi/dsh-repo-health",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "chiyan11/dsh-ptforge",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "cjz-wr/agent-engineering-workflow",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "cksbsqw/dsh-browser-plugins",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "cuteG41cute/dsh-api",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "cuteG41cute/dsh-memory-db",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "cuteG41cute/dsh-mobile",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "cuteG41cute/dsh-time-stamp",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "CZ-ZL/duo",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "d0nj/dsh-plugins",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "darker2016/dsh-feedetail",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "David7583/baigong_research_atlas",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "dff652/deepseek-harness-community-plugins",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile <profile> add -w ./dff652-dsh-ai-asset-hub-0.1.3.tgz",
+      "candidates": []
+    },
+    {
+      "slug": "dippingOrange/dsh-conductor",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "dongsheng123132/dsh-workspace-plugins",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile desktop add dsh-move-up",
+      "candidates": []
+    },
+    {
+      "slug": "dpwgc/dsh-coding-workflow",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "dragonLongZ/log-mcp-starter",
+      "stars": 1,
+      "reason": "npm @zxlll/dsh-log-context declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add @zxlll/dsh-log-context",
+      "candidates": [
+        "npm:@zxlll/dsh-log-context"
+      ]
+    },
+    {
+      "slug": "drscrewdriver/dsh-session-search",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "dsboylw/LazyNoobsCockloft",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "duxingxiake3/dsh-memory",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile default add ./dsh-memory",
+      "candidates": []
+    },
+    {
+      "slug": "DyingWallet/dsh-pet-configurable-llm",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Dynesshely/dsh-plugin-notify",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "eleysia111/agy-video-reader",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Elinpf/dsh-plugin-forge",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     }

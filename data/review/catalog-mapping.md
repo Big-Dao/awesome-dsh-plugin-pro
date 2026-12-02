@@ -7,8 +7,8 @@
 - 本次扫描 / scanned: **0**
 - 自动补充 / auto-applied: **0**（manifest 证据 0）
 - 本轮新增待裁决 / new review: **0**
-- 结转待裁决 / carried forward: **14**
-- 待裁决总计 / total review: **14**
+- 结转待裁决 / carried forward: **41**
+- 待裁决总计 / total review: **41**
 
 ## 自动补充 / Auto-applied（0）
 
@@ -16,7 +16,7 @@
 | --- | ---: | --- | --- |
 | — | — | — | — |
 
-## 待裁决 / Needs review（14）
+## 待裁决 / Needs review（41）
 
 | 仓库 / Repo | ★ | 原因 / Why not automatic | README 提示 / Hint |
 | --- | ---: | --- | --- |
@@ -34,4 +34,31 @@
 | [bigricedumpling/typocket](https://github.com/bigricedumpling/typocket) | 1 | no install command extracted; package.json declares no dsh bundle |  |
 | [BobAnderssoon/dafeiyu-desktop-pet](https://github.com/BobAnderssoon/dafeiyu-desktop-pet) | 1 | no install command extracted; no package.json |  |
 | [bryanchen463/dsh-desktop-pet](https://github.com/bryanchen463/dsh-desktop-pet) | 1 | no install command extracted; package.json declares no dsh bundle |  |
+| [Cantarella-Fisalia/dsh-langgraph-canvas](https://github.com/Cantarella-Fisalia/dsh-langgraph-canvas) | 1 | no install command extracted; package.json declares no dsh bundle | dsh plugin --profile desktop add "link:$pluginPath" |
+| [ccl4-56-23-5/DSH-Plugins](https://github.com/ccl4-56-23-5/DSH-Plugins) | 1 | no install command extracted; no package.json |  |
+| [changli7047/DeepSeek-Harness-Plugins](https://github.com/changli7047/DeepSeek-Harness-Plugins) | 1 | no install command extracted; no package.json |  |
+| [chenyinrusi/dsh-repo-health](https://github.com/chenyinrusi/dsh-repo-health) | 1 | no install command extracted; no package.json |  |
+| [chiyan11/dsh-ptforge](https://github.com/chiyan11/dsh-ptforge) | 1 | no install command extracted; no package.json |  |
+| [cjz-wr/agent-engineering-workflow](https://github.com/cjz-wr/agent-engineering-workflow) | 1 | no install command extracted; no package.json |  |
+| [cksbsqw/dsh-browser-plugins](https://github.com/cksbsqw/dsh-browser-plugins) | 1 | no install command extracted; no package.json |  |
+| [cuteG41cute/dsh-api](https://github.com/cuteG41cute/dsh-api) | 1 | no install command extracted; no package.json |  |
+| [cuteG41cute/dsh-memory-db](https://github.com/cuteG41cute/dsh-memory-db) | 1 | no install command extracted; no package.json |  |
+| [cuteG41cute/dsh-mobile](https://github.com/cuteG41cute/dsh-mobile) | 1 | no install command extracted; no package.json |  |
+| [cuteG41cute/dsh-time-stamp](https://github.com/cuteG41cute/dsh-time-stamp) | 1 | no install command extracted; package.json declares no dsh bundle |  |
+| [CZ-ZL/duo](https://github.com/CZ-ZL/duo) | 1 | no install command extracted; package.json declares no dsh bundle |  |
+| [d0nj/dsh-plugins](https://github.com/d0nj/dsh-plugins) | 1 | no install command extracted; package.json declares no dsh bundle |  |
+| [darker2016/dsh-feedetail](https://github.com/darker2016/dsh-feedetail) | 1 | no install command extracted; no package.json |  |
+| [David7583/baigong_research_atlas](https://github.com/David7583/baigong_research_atlas) | 1 | no install command extracted; no package.json |  |
+| [dff652/deepseek-harness-community-plugins](https://github.com/dff652/deepseek-harness-community-plugins) | 1 | no install command extracted; package.json declares no dsh bundle | dsh plugin --profile &lt;profile&gt; add -w ./dff652-dsh-ai-asset-hub-0.1.3.tgz |
+| [dippingOrange/dsh-conductor](https://github.com/dippingOrange/dsh-conductor) | 1 | no install command extracted; package.json declares no dsh bundle |  |
+| [dongsheng123132/dsh-workspace-plugins](https://github.com/dongsheng123132/dsh-workspace-plugins) | 1 | no install command extracted; no package.json | dsh plugin --profile desktop add dsh-move-up |
+| [dpwgc/dsh-coding-workflow](https://github.com/dpwgc/dsh-coding-workflow) | 1 | no install command extracted; no package.json |  |
+| [dragonLongZ/log-mcp-starter](https://github.com/dragonLongZ/log-mcp-starter) | 1 | npm @zxlll/dsh-log-context declares no repository (authorship unproven); no package.json | dsh plugin --profile web add @zxlll/dsh-log-context |
+| [drscrewdriver/dsh-session-search](https://github.com/drscrewdriver/dsh-session-search) | 1 | no install command extracted; package.json declares no dsh bundle |  |
+| [dsboylw/LazyNoobsCockloft](https://github.com/dsboylw/LazyNoobsCockloft) | 1 | no install command extracted; no package.json |  |
+| [duxingxiake3/dsh-memory](https://github.com/duxingxiake3/dsh-memory) | 1 | no install command extracted; no package.json | dsh plugin --profile default add ./dsh-memory |
+| [DyingWallet/dsh-pet-configurable-llm](https://github.com/DyingWallet/dsh-pet-configurable-llm) | 1 | no install command extracted; package.json declares no dsh bundle |  |
+| [Dynesshely/dsh-plugin-notify](https://github.com/Dynesshely/dsh-plugin-notify) | 1 | no install command extracted; no package.json |  |
+| [eleysia111/agy-video-reader](https://github.com/eleysia111/agy-video-reader) | 1 | no install command extracted; no package.json |  |
+| [Elinpf/dsh-plugin-forge](https://github.com/Elinpf/dsh-plugin-forge) | 1 | no install command extracted; no package.json |  |
 

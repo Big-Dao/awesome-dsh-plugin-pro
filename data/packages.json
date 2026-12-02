@@ -265765,6 +265765,29 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "README 安装：克隆仓库后在 DSH「Plugins → Add plugin」选择仓库内的 plugin/ 子目录（插件本体为 Node 零依赖 bundle）。"
+    },
+    "violet-amethyst/meeting-crew": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-02",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "v0.8.0 公开预览版，适用于 DSH Web。实时转写需要配置自己的语音服务凭据。终端安装命令：dsh plugin --profile web add https://github.com/Violet-Amethyst/meeting-crew/releases/download/v0.8.0/dsh-meeting-mode-0.8.0.tgz"
+    },
+    "wjddidi-1/dsh-plugin-toolkit": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-plugin-toolkit",
+          "command": "dsh plugin --profile web add dsh-plugin-toolkit",
+          "install": "dsh-plugin-toolkit"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-02",
+      "verified_via": "review",
+      "verified_by": "review"
     }
   }
 }

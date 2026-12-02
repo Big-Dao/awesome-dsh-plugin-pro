@@ -4,7 +4,7 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1257**
+- 本册收录 / Entries in this volume: **1258**
 - 快照日期 / Snapshot date: **2026-12-01 UTC**
 - 最近人工复核 / Last review merge: **2026-12-02**
 
@@ -102,6 +102,7 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 | [YiHarvest/dsh-failure-capsule](https://github.com/YiHarvest/dsh-failure-capsule) | Local-first failure evidence capsules for DeepSeek Harness sessions | TypeScript | 7 | MIT | 2026-09-30 |
 | [ziyou979/dsh-llm-oauth](https://github.com/ziyou979/dsh-llm-oauth) | DeepSeek Harness plugin: OAuth / subscription-plan LLM providers (Grok, GitHub Copilot, OpenAI Codex, Anthropic, OpenRouter) | TypeScript | 7 | MIT | 2026-11-06 |
 | [tianji-qingtian/dsh-model-router](https://github.com/tianji-qingtian/dsh-model-router) | 模型路由与成本优化器：简单问题 flash 直答、故障自动降级、会话 token/缓存/成本实时面板 \| Model router &amp; cost optimizer for DeepSeek Harness: flash quick-answers for simple questions, failure fallback, live token/cache/cost panel | JavaScript | 6 | MIT | 2026-09-30 |
+| [WJDdidi-1/dsh-plugin-toolkit](https://github.com/WJDdidi-1/dsh-plugin-toolkit) | Preflight, release and test DeepSeek Harness plugins: check a folder or any GitHub repository, wait for npm to serve the version, keep the market index honest. | JavaScript | 6 | Apache-2.0 | 2026-11-29 |
 | [xing-shuyin/dsh-ui-tools](https://github.com/xing-shuyin/dsh-ui-tools) | DeepSeek Harness (dsh) web 开发者工具面板 —— 文件浏览 / 多终端 / Git / 后台任务 | JavaScript | 6 | — | 2026-10-31 |
 | [xingxue-ux/dsh-reverse-mode](https://github.com/xingxue-ux/dsh-reverse-mode) | Reverse-engineering agent preset for DeepSeek Harness: a REA (rea-agents) MCP bridge mounted only by the 逆向模式 preset, with an install-time analysis-engine self-check | JavaScript | 6 | NOASSERTION | 2026-11-12 |
 | [xiongjiamu/dsh-atomgit](https://github.com/xiongjiamu/dsh-atomgit) | AtomGit plugin bundle for DeepSeek Harness (dsh): atomgit-skills workflows + ag CLI + platform-hosted AtomGit/GitCode MCP tools | JavaScript | 6 | — | 2026-09-12 |

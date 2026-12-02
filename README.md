@@ -37,11 +37,11 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-01 共收录 **32367** 个经核实的仓库。它们长这样：
+截至 2026-12-01 共收录 **32368** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 32367))
+  root((DSH 插件生态 32368))
     界面与体验 · 8023
       用量与计费面板
       侧边栏工作台
@@ -51,7 +51,7 @@ mindmap
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 5125
+    开发者工具 · 5126
       Git 与 diff
       模型网关与密钥
       调试与诊断
@@ -345,7 +345,7 @@ mindmap
 | 项目 | 简介 | 创建日期 |
 | [Researchzy/Researchzy-academic-skills](https://github.com/Researchzy/Researchzy-academic-skills) | 学术研究技能全家桶：检索 2.5 亿真实论文、合法获取全文、精读建 Paper Card、审稿统计与回复起草。 | 2026-11-01 |
 | [shet114513/dsh-streamvision](https://github.com/shet114513/dsh-streamvision) | 持续屏幕视觉：块级差分与场景切分把屏幕变化变成 Agent 能读的事件流，而不是一张张孤立截图。 | 2026-11-15 |
-| [xiang-deng/moumantai](https://github.com/xiang-deng/moumantai) | 个人 mini 应用运行时：侧栏 Mini 应用中心、手机与手表实时预览、设备配对与能力管理。 | 2026-06-22 |
+| [WJDdidi-1/dsh-plugin-toolkit](https://github.com/WJDdidi-1/dsh-plugin-toolkit) | DSH Web 插件诊断面板，配套命令行支持插件预检、测试和 npm 发布验证。 | 2026-10-30 |
 | [Hanerson/CANNESS](https://github.com/Hanerson/CANNESS) | 昇腾 CANN 算子开发流水线：规格到 kernel、测试包、远端 NPU 评测与 CANNBench 导出。 | 2026-10-29 |
 | [8cheh/dsh-medit](https://github.com/8cheh/dsh-medit) | 把 medit AI 音乐编辑器（DAW）装进侧栏：95 个 MCP 工具让 Agent 编曲制作，模型复用 DSH 已配置。 | 2026-11-30 |
 | [mugencomic/dsh-comfyui](https://github.com/mugencomic/dsh-comfyui) | 本机 ComfyUI 工作流进对话：一句话生图、编辑、扩图、生视频与语音，进度条与托盘齐备。 | 2026-11-30 |
@@ -381,7 +381,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-01，全量目录收录 **32367** 个仓库、**42** 种主要语言；其中 **29782** 个声明了许可证，**32006** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-01，全量目录收录 **32368** 个仓库、**42** 种主要语言；其中 **29783** 个声明了许可证，**32007** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

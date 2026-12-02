@@ -37,11 +37,11 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-01 the catalog lists **32,367** verified repositories. Here is the shape of it:
+As of 2026-12-01 the catalog lists **32,368** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 32367))
+  root((DSH ecosystem 32368))
     UI and experience · 8023
       Usage and billing panels
       Sidebar workbenches
@@ -51,7 +51,7 @@ mindmap
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 5125
+    Developer tools · 5126
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
@@ -345,7 +345,7 @@ Screened recent projects, updated from time to time:
 | Project | Description | Created |
 | [Researchzy/Researchzy-academic-skills](https://github.com/Researchzy/Researchzy-academic-skills) | A 41-skill academic research suite: search 250M real papers, get lawful full text, close-read into Paper Cards, review statistics and draft reviewer responses. | 2026-11-01 |
 | [shet114513/dsh-streamvision](https://github.com/shet114513/dsh-streamvision) | Continuous screen vision: block-level differencing and scene segmentation turn screen change into events an agent can read, instead of single screenshots. | 2026-11-15 |
-| [xiang-deng/moumantai](https://github.com/xiang-deng/moumantai) | A self-hosted runtime for personal mini-apps: a sidebar Mini-Apps Hub, live phone/watch previews, device pairing and capability management. | 2026-06-22 |
+| [WJDdidi-1/dsh-plugin-toolkit](https://github.com/WJDdidi-1/dsh-plugin-toolkit) | A DSH Web plugin diagnostics panel with a CLI for preflight checks, testing, and npm release verification. | 2026-10-30 |
 | [Hanerson/CANNESS](https://github.com/Hanerson/CANNESS) | An Ascend CANN operator pipeline: spec → kernel → test package → remote NPU evaluation → CANNBench export. | 2026-10-29 |
 | [8cheh/dsh-medit](https://github.com/8cheh/dsh-medit) | The medit AI music editor (DAW) as a sidebar panel: 95 MCP tools let the agent compose, reusing the model already configured in DSH. | 2026-11-30 |
 | [mugencomic/dsh-comfyui](https://github.com/mugencomic/dsh-comfyui) | Local ComfyUI workflows in conversation: generate, edit, outpaint, make video or speech with one sentence, with progress and tray built in. | 2026-11-30 |
@@ -381,7 +381,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-01, the catalog lists **32,367** repositories across **42** primary languages; **29,782** declare a license and **32,006** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-01, the catalog lists **32,368** repositories across **42** primary languages; **29,783** declare a license and **32,007** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

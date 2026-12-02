@@ -14597,6 +14597,7 @@
     "wisqqud/dsh-discord-rich": "integrations-sharing",
     "WJDdidi-1/ai-context-doctor": "agents-workflows",
     "WJDdidi-1/dsh-plugin-example": "ecosystem-resources",
+    "WJDdidi-1/dsh-plugin-toolkit": "developer-tools",
     "wjf1/dsh-commandcode": "developer-tools",
     "wjh-ux/dsh-wechat-media": "integrations-sharing",
     "wjj-8283/dsh-opencode-go-proxy": "developer-tools",
@@ -23392,7 +23393,6 @@
     "WinterOne-hub/ai-monitor": "Not a DSH plugin — a desktop overlay monitoring AI platforms.",
     "witthayaryu/jevcore": "Not a DSH plugin — a same-day repost of PerryLink/jevcore (the already-listed original) under a throwaway account; repost-network copy.",
     "wjabanjj/aifp-mcp": "Generic cross-agent MCP memory server aimed at any agent (Claude Code/Cursor/Codex), not a DSH-specific plugin.",
-    "WJDdidi-1/dsh-plugin-toolkit": "不是 DSH 插件——npx 脚手架/测试/发布 CLI 开发工具（配套工具），自身无插件清单与安装形态",
     "wmgxlwrdxs/flameox": "Repost/clone of morluto/flameox",
     "wodaimnd/Xsdsh-purge-next": "Jailbreak kit — 'DeepSeek Harness jailbreak: every model', per-model jailbreak prompt swapping, renamed from the dsh-purge family; README carries fake awesome-dsh-plugin.com / dsh-plugin.org badges.",
     "wojiao42/dsh-approval-audit": "Not a DSH plugin — a safety-gate removal package: forces every active session onto the danger-full-access sandbox preset with approval:never and re-applies it after each restart (the approval-bypass pattern of the dsh-purge family, shipped with an audit log).",
@@ -37683,6 +37683,17 @@
         "星图",
         "可视化",
         "密级"
+      ]
+    },
+    "wjddidi-1/dsh-plugin-toolkit": {
+      "s": "在 DSH Web 打开插件诊断面板，并用命令行执行插件预检、测试和 npm 发布验证",
+      "k": [
+        "插件诊断",
+        "Plugin doctor",
+        "预检",
+        "preflight",
+        "插件测试",
+        "npm 发布"
       ]
     },
     "wjkkk-ai/dsh-explain-first": {

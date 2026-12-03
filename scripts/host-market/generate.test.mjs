@@ -109,6 +109,27 @@ test('editor-pick repositories are exempt from the package-level repository bloc
   assert.ok(exemptions.every((d) => d.status === 'included' && /baoyu-design/.test(d.reason)))
 })
 
+test('a package uses the Star count of its displayed repository', async () => {
+  const [row] = feed.entries
+  const result = await generateIndex({
+    schema_version: 2,
+    entries: [row],
+    repositoryStars: { 'jimliu/baoyu-design': 5887, 'owner/plugin-source': 9 },
+  }, async (name) => packument(name), undefined, async (plugin) => ({
+    plugin: {
+      ...plugin,
+      repository: { url: plugin.name === 'dsh-claude-slides'
+        ? 'https://github.com/owner/plugin-source'
+        : 'https://github.com/owner/unknown' },
+    },
+    diagnostics: [],
+    evidence: [],
+  }))
+  assert.equal(result.index.plugins[0].name, 'dsh-claude-slides')
+  assert.equal(result.index.plugins[0].metadata.sortKeys.stars, 9)
+  assert.equal(result.index.plugins[1].metadata.sortKeys.stars, undefined)
+})
+
 test('latest feeds keep verified host fallbacks while excluding private and deprecated versions', () => {
   const name = 'host-fallback'
   const registry = { 'dist-tags': { latest: '3.0.0' }, versions: {}, time: {} }

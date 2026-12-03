@@ -2,7 +2,7 @@
   "source": "https://github.com/topics/dsh-plugin",
   "query": "topic:dsh-plugin",
   "fetched_at": "2026-12-02T12:26:27.431Z",
-  "total_count": 36558,
+  "total_count": 36561,
   "repositories": [
     {
       "id": 113965016,
@@ -70798,6 +70798,31 @@
         "dsh",
         "dsh-plugin",
         "dsh-plugins"
+      ]
+    },
+    {
+      "id": 1334211162,
+      "full_name": "FuRongJun-1999/dsh-memory",
+      "html_url": "https://github.com/FuRongJun-1999/dsh-memory",
+      "description": "灵枢 LINGSHU · 为 AI Agent 提供可追溯、可复核的本地长期记忆，建立可信的自我。以 Markdown 保存记忆，支持分层写入复核与带证据的召回，适配 DeepSeek Harness 和其他 MCP 宿主。",
+      "homepage": "https://github.com/FuRongJun-1999/dsh-memory/blob/main/docs/灵枢使用教程.md",
+      "language": "Python",
+      "stargazers_count": 772,
+      "forks_count": 76,
+      "open_issues_count": 1,
+      "license": "MIT",
+      "archived": false,
+      "disabled": false,
+      "created_at": "2026-08-14T13:28:26Z",
+      "updated_at": "2026-12-03T09:20:27Z",
+      "pushed_at": "2026-12-03T13:40:15Z",
+      "default_branch": "main",
+      "size_kb": 57274,
+      "topics": [
+        "dsh-plugins",
+        "knowledge-graphs",
+        "mcp-server",
+        "persistent-memory-"
       ]
     },
     {
@@ -227725,6 +227750,47 @@
       ]
     },
     {
+      "id": 1340504349,
+      "full_name": "JerryLiu369/agent-web-search",
+      "html_url": "https://github.com/JerryLiu369/agent-web-search",
+      "description": "Agent Web Search: Multi-provider web search CLI, MCP server, and Hermes/DSH plugin for AI agents. Zero lock-in across 16 independent grounding (Responses, Messages, ARK, Gemini, Grok, DeepSeek) and search backends (Exa, Parallel, Brave, Tavily, Perplexity, DDGS).",
+      "homepage": "https://pypi.org/project/agent-web-search-mcp/",
+      "language": "Python",
+      "stargazers_count": 18,
+      "forks_count": 8,
+      "open_issues_count": 0,
+      "license": "MIT",
+      "archived": false,
+      "disabled": false,
+      "created_at": "2026-08-20T09:10:41Z",
+      "updated_at": "2026-12-02T06:25:53Z",
+      "pushed_at": "2026-12-02T06:28:30Z",
+      "default_branch": "main",
+      "size_kb": 1052,
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "brave-search",
+        "claude-code",
+        "cli",
+        "codex",
+        "exa",
+        "google-grounding",
+        "hermes-agent",
+        "hermes-plugin",
+        "llms-txt",
+        "mcp",
+        "mcp-server",
+        "opencode",
+        "perplexity",
+        "python",
+        "rag",
+        "search-aggregator",
+        "tavily",
+        "web-search"
+      ]
+    },
+    {
       "id": 1340505430,
       "full_name": "aa2246740/dsh-resume",
       "html_url": "https://github.com/aa2246740/dsh-resume",
@@ -379641,6 +379707,31 @@
       "size_kb": 31,
       "topics": [
         "dsh-plugin"
+      ]
+    },
+    {
+      "id": 1368599887,
+      "full_name": "NakamuraIA/dsh-plugin-speech",
+      "html_url": "https://github.com/NakamuraIA/dsh-plugin-speech",
+      "description": "Read assistant replies aloud in DeepSeek Harness: text-to-speech providers with streaming playback.",
+      "homepage": "https://www.npmjs.com/package/@nakamuraia/dsh-plugin-speech",
+      "language": "TypeScript",
+      "stargazers_count": 5,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "license": "MIT",
+      "archived": false,
+      "disabled": false,
+      "created_at": "2026-09-13T16:33:58Z",
+      "updated_at": "2026-12-01T09:24:53Z",
+      "pushed_at": "2026-11-09T15:42:22Z",
+      "default_branch": "main",
+      "size_kb": 950,
+      "topics": [
+        "plugin",
+        "speech",
+        "tts",
+        "typescript"
       ]
     },
     {

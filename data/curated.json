@@ -1,4 +1,9 @@
 {
+  "retained_without_topic": {
+    "FuRongJun-1999/dsh-memory": 1334211162,
+    "JerryLiu369/agent-web-search": 1340504349,
+    "NakamuraIA/dsh-plugin-speech": 1368599887
+  },
   "category_overrides": {
     "173787247/dsh-wsl-git": "developer-tools",
     "AFunDog/dsh-sidebar-git-graph": "developer-tools",

@@ -12,10 +12,24 @@ async function fixture(t) {
   const root = await mkdtemp(resolve(tmpdir(), 'feed-publish-test-'));
   t.after(() => rm(root, { recursive: true, force: true }));
   await mkdir(resolve(root, 'scripts'));
+  await mkdir(resolve(root, 'scripts/host-market'));
   await cp(resolve(repo, 'data'), resolve(root, 'data'), { recursive: true });
   for (const name of ['publish-npm-feed', 'safe-market-catalog', 'market-shadow', 'render', 'star-anomaly', 'validate-packages', 'validate-market-catalog', 'market-wire', 'readme-install', 'market-pool', 'categories', 'markdown']) {
     await cp(resolve(repo, `scripts/${name}.mjs`), resolve(root, `scripts/${name}.mjs`));
   }
+  await cp(resolve(repo, 'scripts/host-market/source-inputs.mjs'), resolve(root, 'scripts/host-market/source-inputs.mjs'));
+  const hash = (bytes) => createHash('sha256').update(bytes).digest('hex');
+  const reportPath = resolve(root, 'data/dsh-market-index.report.json');
+  const report = JSON.parse(await readFile(reportPath));
+  for (const file of Object.keys(report.candidateSelection.sourceSha256)) {
+    report.candidateSelection.sourceSha256[file] = hash(await readFile(resolve(root, file)));
+  }
+  report.starSource = 'repository';
+  const reportRaw = JSON.stringify(report);
+  await writeFile(reportPath, reportRaw);
+  const releasePath = resolve(root, 'data/dsh-market-release.json');
+  const release = JSON.parse(await readFile(releasePath));
+  await writeFile(releasePath, JSON.stringify({ ...release, auditSha256: hash(reportRaw) }));
   return root;
 }
 async function run(root, response, publish = true) {
@@ -56,6 +70,7 @@ test('invalid install mappings never reach npm', async (t) => {
   await writeFile(file, JSON.stringify(packages));
   const result = await run(root, 'return {status:404,ok:false}');
   assert.notEqual(result.status, 0);
+  assert.match(result.stderr, /Waiting for a validated subscription.*data\/packages\.json/);
   assert.doesNotMatch(result.stdout, /MOCK_NPM_PUBLISH/);
 });
 
@@ -129,7 +144,15 @@ test('a subscription-only publication changes the npm digest and retains its log
   const reportFile = resolve(root, 'data/dsh-market-index.report.json');
   const report = JSON.parse(await readFile(reportFile, 'utf8'));
   report.indexSha256 = createHash('sha256').update(raw).digest('hex');
-  await writeFile(reportFile, JSON.stringify(report));
+  const reportRaw = JSON.stringify(report);
+  await writeFile(reportFile, reportRaw);
+  const releaseFile = resolve(root, 'data/dsh-market-release.json');
+  const release = JSON.parse(await readFile(releaseFile));
+  await writeFile(releaseFile, JSON.stringify({
+    ...release,
+    indexSha256: report.indexSha256,
+    auditSha256: createHash('sha256').update(reportRaw).digest('hex'),
+  }));
   const doc = { 'dist-tags': { latest: manifest.version }, versions: { [manifest.version]: manifest } };
   const next = await run(root, `return {ok:true,status:200,json:async()=>(${JSON.stringify(doc)})}`);
   assert.equal(next.status, 0, next.stderr);

@@ -11,12 +11,13 @@ const workflow = YAML.parse(readFileSync(new URL('../../.github/workflows/refres
 const step = workflow.jobs.publish.steps.at(-1).run
 const code = step.split("python3 - <<'PYCODE'\n")[1].split('\nPYCODE')[0]
 test('publisher accepts matching data and rejects tampered or unexpected artifacts before writing', () => {
-  for (const scenario of ['valid', 'hash', 'extra', 'overflow', 'failure']) {
+  for (const scenario of ['valid', 'hash', 'extra', 'overflow', 'failure', 'unverified-stars']) {
     const dir = mkdtempSync(join(tmpdir(), 'market-publication-'))
     try {
       mkdirSync(join(dir, 'release-data')); mkdirSync(join(dir, 'data'))
       const index = JSON.stringify({ plugins: Array.from({ length: scenario === 'overflow' ? MAX_PLUGINS + 1 : 1 }, () => ({ name: 'demo' })) })
       const report = { indexSha256: scenario === 'hash' ? '0'.repeat(64) : createHash('sha256').update(index).digest('hex'), included: JSON.parse(index).plugins.length, fetchFailures: scenario === 'failure' ? 1 : 0 }
+      if (scenario !== 'unverified-stars') report.starSource = 'repository'
       writeFileSync(join(dir, 'release-data/dsh-market-index.json'), index)
       writeFileSync(join(dir, 'release-data/dsh-market-index.report.json'), JSON.stringify(report))
       if (scenario === 'extra') writeFileSync(join(dir, 'release-data/run.sh'), 'untrusted')
@@ -61,7 +62,7 @@ test('atomic publication retries moved main with fresh generation, but not permi
       mkdirSync(join(repo, 'release-data')); mkdirSync(join(repo, 'data'))
       const index = JSON.stringify({ plugins: [{ name: 'demo' }] })
       writeFileSync(join(repo, 'release-data/dsh-market-index.json'), index)
-      writeFileSync(join(repo, 'release-data/dsh-market-index.report.json'), JSON.stringify({ indexSha256: createHash('sha256').update(index).digest('hex'), included: 1, fetchFailures: 0 }))
+      writeFileSync(join(repo, 'release-data/dsh-market-index.report.json'), JSON.stringify({ indexSha256: createHash('sha256').update(index).digest('hex'), included: 1, fetchFailures: 0, starSource: 'repository' }))
       // Windows ships a Store stub named python3 that exits 49; point the step at the real interpreter.
       if (process.platform === 'win32') writeFileSync(join(bin, 'python3'), '#!/bin/sh\nexec python "$@"\n', { mode: 0o755 })
       writeFileSync(join(bin, 'gh'), '#!/bin/sh\nif [ "$1" = auth ]; then exit 0; fi\nprintf "%s\\n" "$*" > "$DISPATCH_LOG"\nexit "$DISPATCH_STATUS"\n', { mode: 0o755 })

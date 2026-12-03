@@ -4,7 +4,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **630**
+- 本册收录 / Entries in this volume: **631**
 - 快照日期 / Snapshot date: **2026-12-02 UTC**
 - 最近人工复核 / Last review merge: **2026-12-03**
 
@@ -48,6 +48,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [cyijun/dsh-surfing-plugin](https://github.com/cyijun/dsh-surfing-plugin) | SearXNG search and Crawl4AI fetch providers for DeepSeek Harness | TypeScript | 19 | MIT | 2026-09-29 |
 | [drscrewdriver/dsh-union-search](https://github.com/drscrewdriver/dsh-union-search) | Union web search plugin for DeepSeek Harness: free keyless engines + paid search APIs, smart routing, SearXNG multi-instance, advance_fetch DOM-to-Markdown (npm: @drscrewdriver/dsh-union-search) | TypeScript | 19 | MIT | 2026-12-02 |
 | [firecrawl/dsh-firecrawl](https://github.com/firecrawl/dsh-firecrawl) | Firecrawl-backed web_search and web_fetch providers for the DeepSeek Harness web capability seam (ctx.web) | TypeScript | 18 | MIT | 2026-11-16 |
+| [JerryLiu369/agent-web-search](https://github.com/JerryLiu369/agent-web-search) | Agent Web Search: Multi-provider web search CLI, MCP server, and Hermes/DSH plugin for AI agents. Zero lock-in across 16 independent grounding (Responses, Messages, ARK, Gemini, Grok, DeepSeek) and search backends (Exa, Parallel, Brave, Tavily, Perplexity, DDGS). | Python | 18 | MIT | 2026-12-02 |
 | [liangdabiao/dsh-reddit-research](https://github.com/liangdabiao/dsh-reddit-research) | dsh 插件：Reddit 调研台 — Arctic Shift 抓取 ，从 subreddit 抓取真实用户讨论（Arctic Shift 免认证档案 API），输出痛点评分卡、商业信号（购买/付费/流失/退货）、竞品口碑与选品/进入决策报告 | JavaScript | 18 | NOASSERTION | 2026-11-30 |
 | [Clizo1209/dsh-playwright-browser](https://github.com/Clizo1209/dsh-playwright-browser) | Playwright browser automation for DeepSeek Harness｜面向 DeepSeek Harness 的 Playwright 浏览器自动化插件 | TypeScript | 17 | MIT | 2026-11-24 |
 | [morehao/dsh-github-trending](https://github.com/morehao/dsh-github-trending) | GitHub 趋势日报的 DeepSeek Harness 插件：按日/周/月周期抓取 Trending、生成中文简介与总结、订阅仓库 Release 摘要，自动提交到你的仓库并开 PR 合并。\| GitHub Trending digest plugin for DeepSeek Harness: daily/weekly/monthly Chinese summaries, release subscriptions, auto commit &amp; PR. | TypeScript | 16 | MIT | 2026-11-17 |

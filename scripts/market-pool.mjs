@@ -90,16 +90,17 @@ function overridesMapFor(overrides) {
   return map;
 }
 
-// Same category assignment as scripts/render.mjs: category_overrides first
+// Shared category assignment: category_overrides first
 // (keys matched case-insensitively, like update.mjs), then pattern matching
 // over name + description + topics, then the fallback category.
-export function categoryForRepo(curated, repo) {
+export function categoryForRepo(curated, repo, onUnknownOverride) {
   const overrides = curated.category_overrides;
   if (overrides && typeof overrides === 'object') {
     const override = overridesMapFor(overrides).get(String(repo.full_name).toLowerCase());
     if (override) {
       const match = categoryByKey.get(override);
       if (match) return match;
+      onUnknownOverride?.(repo, override);
     }
   }
   const name = repo.name || String(repo.full_name).split('/')[1];

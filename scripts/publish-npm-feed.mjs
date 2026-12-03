@@ -26,6 +26,7 @@ import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildCompactMarketCatalog, readSafeMarketCatalog } from './safe-market-catalog.mjs';
+import { marketInputStatus } from './host-market/source-inputs.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const PUBLISH = process.argv.includes('--publish');
@@ -33,6 +34,14 @@ const PKG_NAME = 'awesome-dsh-plugin-feed';
 const HOMEPAGE = 'https://dsh-market-pro.com/';
 const REGISTRY = 'https://registry.npmjs.org';
 const DIST = resolve(root, 'dist-npm');
+
+if (PUBLISH) {
+  const status = await marketInputStatus();
+  if (!status.matches) {
+    console.error(`Waiting for a validated subscription for the current input files: ${status.mismatchedInputs.join(', ') || 'release or Star evidence differs'}.`);
+    process.exit(1);
+  }
+}
 
 // Validate before reading or publishing: manual runs must obey the same gate as CI.
 for (const script of ['validate-packages.mjs', 'validate-market-catalog.mjs']) {
@@ -170,6 +179,8 @@ function writeDist(version) {
     files: ['data', 'README.md'],
     feedDigest: digest,
     feedGeneratedAt: generatedAt,
+    feedSourceFetchedAt: compactCatalog.source_fetched_at,
+    feedSubscriptionSha256: compactCatalog.subscription_sha256,
   };
   return writeFile(resolve(DIST, 'package.json'), `${JSON.stringify(packageJson, null, 2)}\n`);
 }

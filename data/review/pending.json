@@ -1,12 +1,8 @@
 {
-  "generated_at": "2026-12-03T01:51:18.656Z",
+  "generated_at": "2026-12-03T13:59:22.000Z",
   "snapshot_date": "2026-12-02",
   "pending": [],
-  "missing": [
-    "FuRongJun-1999/dsh-memory",
-    "JerryLiu369/agent-web-search",
-    "NakamuraIA/dsh-plugin-speech"
-  ],
+  "missing": [],
   "star_anomalies": {
     "snapshot_date": "2026-12-02",
     "previous_snapshot_date": "2026-12-01",

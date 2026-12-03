@@ -12,7 +12,7 @@ import { applyDownloadMetrics } from './metrics.mjs'
 import { verifyNpmPlugin } from './npm.mjs'
 import { retryOnce } from './retry.mjs'
 import { classifyTarget, readGitTarget } from './git.mjs'
-import { blockedPluginRepository } from './repository-policy.mjs'
+import { blockedPluginRepository, rankedRepository, repositorySlug } from './repository-policy.mjs'
 import { isBundle, isPrivate, dshRange } from './vendor/packages.ts'
 import { assertPublishable, MAX_PLUGINS, SELECTION_POLICY, PINNED_SELECTION_POLICY, SUBSCRIPTION_PICK, INDEX_TARGET_BYTES } from './policy.mjs'
 import { parseMarketIndex } from '@deepseek-ai/dsh-plugin-market-index'
@@ -308,7 +308,8 @@ export async function generateIndex(
           const key = JSON.stringify(classified)
           if (!gitTargets.has(key)) {
             gitTargets.set(key, { ...classified, target: target.install })
-            gitRanks.set(key, rank)
+            const sourceStars = feed.repositoryStars?.[repositorySlug(classified.url)]
+            gitRanks.set(key, feed.repositoryStars ? { ...rank, stars: sourceStars ?? -1 } : rank)
           }
         } else if (!diagnostics.some((d) => d.target === target.install))
           diagnostics.push({
@@ -471,7 +472,14 @@ export async function generateIndex(
         reason: `包或 Git 来源指向编辑推荐仓库 ${blocked.slug}，豁免包级仓库排除`,
       })
     }
-    ranks.set(plugin.name, rank)
+    let publishedRank = rank
+    if (feed.repositoryStars) {
+      const repository = rankedRepository(plugin)
+      const stars = feed.repositoryStars[repositorySlug(repository?.url)]
+      if (repository) plugin.repository = repository
+      publishedRank = { ...rank, stars: Number.isSafeInteger(stars) && stars >= 0 ? stars : -1 }
+    }
+    ranks.set(plugin.name, publishedRank)
     eligiblePlugins.push(plugin)
     bareBytesByName.set(plugin.name, Buffer.byteLength(JSON.stringify(plugin)) + 1)
   }
@@ -790,6 +798,7 @@ async function main() {
     generatedAt: new Date().toISOString(),
     ...(feed.subscriptionCandidates ? { candidateSelection: feed.subscriptionCandidates } : {}),
     feedSha256: createHash('sha256').update(raw).digest('hex'),
+    ...(feed.repositoryStars ? { starSource: 'repository' } : {}),
     candidates: result.candidates,
     verifiedCandidates: result.verifiedCandidates,
     included: result.index.plugins.length,

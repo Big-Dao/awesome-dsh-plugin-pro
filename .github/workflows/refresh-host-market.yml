@@ -1,4 +1,5 @@
 name: Refresh the official DSH market index
+run-name: ${{ inputs.repair_key && format('Repair {0}', inputs.repair_key) || 'Refresh the official DSH market index' }}
 
 on:
   schedule:
@@ -27,6 +28,9 @@ on:
         description: 'Automatic stale-source retries (maximum 2)'
         type: number
         default: 0
+      repair_key:
+        description: Source identity used by the freshness check
+        type: string
 
 permissions:
   contents: read
@@ -37,11 +41,12 @@ concurrency:
 
 jobs:
   refresh:
-    if: ${{ github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main') }}
+    if: ${{ !startsWith(inputs.repair_key, 'r2:') && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     outputs:
       source-sha: ${{ steps.source.outputs.sha }}
+      regenerate: ${{ steps.source.outputs.regenerate }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -51,16 +56,31 @@ jobs:
         with:
           node-version: 22
       - id: source
-        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          status="$(node scripts/host-market/source-inputs.mjs)"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          regenerate=true
+          if [ "$EVENT" = workflow_run ] && jq -e '.recent' <<< "$status" > /dev/null; then
+            regenerate=false
+          fi
+          echo "regenerate=$regenerate" >> "$GITHUB_OUTPUT"
       - run: npm ci --ignore-scripts --prefix scripts/host-market
+        if: steps.source.outputs.regenerate == 'true'
       - run: npm test --prefix scripts/host-market
+        if: steps.source.outputs.regenerate == 'true'
       - run: node scripts/validate-packages.mjs
+        if: steps.source.outputs.regenerate == 'true'
       - name: Generate and validate without write credentials
+        if: steps.source.outputs.regenerate == 'true'
         timeout-minutes: 50
         run: |
           node scripts/host-market/refresh.mjs
-          node scripts/host-market/validate-index.mjs
+          node scripts/host-market/validate-index.mjs --check-stars
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: steps.source.outputs.regenerate == 'true'
         with:
           name: validated-market
           path: |
@@ -79,6 +99,7 @@ jobs:
 
   publish:
     needs: refresh
+    if: needs.refresh.outputs.regenerate == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
@@ -124,7 +145,7 @@ jobs:
               payloads.append(path.read_bytes())
           index, report = map(json.loads, payloads)
           hashes = [hashlib.sha256(body).hexdigest() for body in payloads]
-          if report['indexSha256'] != hashes[0] or report['fetchFailures'] != 0 or not 0 < len(index['plugins']) <= 20000 or report['included'] != len(index['plugins']):
+          if report['indexSha256'] != hashes[0] or report['fetchFailures'] != 0 or report.get('starSource') != 'repository' or not 0 < len(index['plugins']) <= 20000 or report['included'] != len(index['plugins']):
               raise SystemExit('Artifact consistency check failed')
           for name, body in zip(names, payloads):
               (Path('data') / name).write_bytes(body)
@@ -161,22 +182,23 @@ jobs:
 
   publish-r2:
     needs: [refresh, publish]
-    if: ${{ needs.publish.outputs.published == 'true' }}
+    if: ${{ !cancelled() && (needs.publish.outputs.published == 'true' || startsWith(inputs.repair_key, 'r2:')) }}
     # main and market-release have already advanced when this job runs. The
     # gateway's GitHub path only promotes a release whose run concluded
     # `success`, so an R2 hiccup must not fail the run and strand the new
     # release; the gateway's freshness probe then serves it from GitHub until
     # the next successful upload. The failure stays visible as an ::error::
     # annotation on the job.
-    continue-on-error: true
+    continue-on-error: ${{ !startsWith(inputs.repair_key, 'r2:') }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
       contents: read
+      actions: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          ref: ${{ needs.publish.outputs.revision }}
+          ref: ${{ needs.publish.outputs.revision || 'market-release' }}
           persist-credentials: false
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with:
@@ -187,9 +209,22 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_R2_BUCKET: ${{ vars.CLOUDFLARE_R2_BUCKET || 'bruc3van-dsh-market' }}
           RELEASE_REVISION: ${{ needs.publish.outputs.revision }}
+          REPAIR_KEY: ${{ inputs.repair_key }}
+          GH_TOKEN: ${{ github.token }}
         run: |
+          set -euo pipefail
+          if [[ "$REPAIR_KEY" == r2:* ]]; then
+            RELEASE_REVISION="$(git rev-parse HEAD)"
+            if [ "$REPAIR_KEY" != "r2:$RELEASE_REVISION" ]; then
+              echo "::notice::The repair was superseded by a newer market-release."
+              exit 0
+            fi
+            run_id="$(jq -er '.runId' data/dsh-market-release.json)"
+            test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" --jq '.conclusion')" = success
+          fi
           if [ -z "$CLOUDFLARE_ACCOUNT_ID" ] || [ -z "$CLOUDFLARE_API_TOKEN" ]; then
             echo "::notice::CLOUDFLARE_ACCOUNT_ID / CLOUDFLARE_API_TOKEN not configured; skipping R2 mirror upload."
+            if [[ "$REPAIR_KEY" == r2:* ]]; then exit 1; fi
             exit 0
           fi
           if ! node scripts/host-market/publish-r2.mjs --revision "$RELEASE_REVISION"; then

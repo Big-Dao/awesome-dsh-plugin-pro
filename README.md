@@ -37,11 +37,11 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-02 共收录 **32644** 个经核实的仓库。它们长这样：
+截至 2026-12-02 共收录 **32647** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 32644))
+  root((DSH 插件生态 32647))
     界面与体验 · 8102
       用量与计费面板
       侧边栏工作台
@@ -58,11 +58,11 @@ mindmap
     实用工具与其他 · 3587
       文件与编码
       格式转换
-    知识与研究 · 2246
+    知识与研究 · 2247
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2221
+    设计媒体与视觉 · 2222
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
@@ -74,7 +74,7 @@ mindmap
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1120
+    网页与浏览器 · 1121
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
@@ -335,8 +335,8 @@ mindmap
 | 46 | [aureth-labs/dsh-aurabot-qq](https://github.com/aureth-labs/dsh-aurabot-qq) | Aurabot · 大肥鱼：让 DSH 里的 AI 以有人格、有心情、有记忆的「人」住进 QQ——聊天、看图、语音、表情、唱歌、写空间、刷 B… | 788 | MIT |
 | 47 | [Han-1413141/dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) | 会话成本仪表：会话/日成本、预算与各家余额查询、token 热力图与峰谷定价切换提醒。 | 786 | MIT |
 | 48 | [dream-num/dsh-univer-office](https://github.com/dream-num/dsh-univer-office) | 给 DSH 装上真正的 Office：Univer 运行时把表格、文档、幻灯片、画布与关系表带进对话。 | 773 | Apache-2.0 |
-| 49 | [kingcharleslzy-ai/DSH-Spicy](https://github.com/kingcharleslzy-ai/DSH-Spicy) | 自托管成人向（NSFW）媒体创作插件：Qwen Image 生图改图、参考图与 LoRA 风格控制，接 MiniMax H3 出有声镜头与多镜… | 772 | Apache-2.0 |
-| 50 | [Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) | 把 DeepSeek Harness 界面复刻成 Claude Code Desktop 风格与交互体验的主题插件。 | 763 | NOASSERTION |
+| 49 | [FuRongJun-1999/dsh-memory](https://github.com/FuRongJun-1999/dsh-memory) | 白箱 AGI 架构探索：元认知循环、知识飞轮与世界模型，附可审计信任护栏。 | 772 | MIT |
+| 50 | [kingcharleslzy-ai/DSH-Spicy](https://github.com/kingcharleslzy-ai/DSH-Spicy) | 自托管成人向（NSFW）媒体创作插件：Qwen Image 生图改图、参考图与 LoRA 风格控制，接 MiniMax H3 出有声镜头与多镜… | 772 | Apache-2.0 |
 <!-- dsh:leaderboard:end -->
 
 [查看完整 Star Top 200 →](./TOP200.md)
@@ -378,13 +378,13 @@ mindmap
 
 - **面向使用者，而不是爬虫：** 从「我想完成什么」出发组织首页，而不是让你阅读几百行仓库名称。
 - **精选推荐 + 全量索引分层：** 首页只放经过筛选的精选推荐与自荐预览；[CATALOG.md](./CATALOG.md) 及其分类分册收录全部经审核的仓库；新增仓库先进入[待审核队列](./data/review/pending.md)，审核后合并（约定见 [data/review/README.md](./data/review/README.md)）。
-- **数据自动、推荐受控：** 原始快照与待审核队列每天由脚本自动刷新；全量目录与 Top 200 热度榜只在审核合并后重新生成（生成逻辑见 [scripts/merge.mjs](./scripts/merge.mjs) 与 [scripts/top.mjs](./scripts/top.mjs)，可随时切回 Top 100）；首页精选推荐、自荐与最近加入独立维护，避免刷星、蹭 Topic 等被污染的接口数据直接改写推荐内容。
+- **数据自动、推荐受控：** 原始快照与待审核队列每天由脚本自动刷新；全量目录与 Top 200 热度榜在每日快照成功及审核合并后重新生成（生成逻辑见 [scripts/merge.mjs](./scripts/merge.mjs) 与 [scripts/top.mjs](./scripts/top.mjs)，可随时切回 Top 100）；首页精选推荐、自荐与最近加入独立维护，避免刷星、蹭 Topic 等被污染的接口数据直接改写推荐内容。
 - **剔除蹭热度条目：** 带 `dsh-plugin` Topic 但并非 DSH 插件的仓库（平台本体、其他 Agent 工具、同名目录站等）以及拉黑仓库不计入目录与榜单，理由逐条记录在 [data/curated.json](./data/curated.json)（榜单另有 `leaderboard_exclusions`：保留在目录中、但不参与榜单排序的仓库），可随时复查与质疑。
 - **审核留痕：** 每个收录决定都可回查——核准日期在 [data/approved.json](./data/approved.json)，剔除与榜单排除理由逐条记录在 [data/curated.json](./data/curated.json)；大批量审核另附存档记录（如 [2026-11-27 审核记录](./data/review/2026-11-27.md)），全流程约定见 [data/review/README.md](./data/review/README.md)。
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-02，全量目录收录 **32644** 个仓库、**42** 种主要语言；其中 **30040** 个声明了许可证，**32282** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-02，全量目录收录 **32647** 个仓库、**42** 种主要语言；其中 **30043** 个声明了许可证，**32285** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

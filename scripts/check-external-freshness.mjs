@@ -7,13 +7,13 @@
 // Pass --strict when the probe is used as a post-publish gate.
 
 import { createHash } from 'node:crypto';
+import { marketInputStatus } from './host-market/source-inputs.mjs';
 
 const strict = process.argv.includes('--strict');
 const timeoutMs = Number(process.env.FRESHNESS_TIMEOUT_MS ?? 30000);
-// jsDelivr may serve a resolved @latest file from a shared edge cache for up
-// to 12 hours (s-maxage=43200). A mismatch younger than that is propagation
-// lag to report, not yet an external-freshness incident.
-const propagationGraceMinutes = Number(process.env.FRESHNESS_PROPAGATION_GRACE_MINUTES ?? 720);
+const propagationGraceMinutes = 120;
+const propagationAlertMinutes = 360;
+const repositoryApi = 'https://api.github.com/repos/bruc3van/awesome-dsh-plugin-pro';
 const feedPackage = 'awesome-dsh-plugin-feed';
 const catalogPath = 'data/market-catalog-v4.json';
 const feedUrls = {
@@ -33,13 +33,71 @@ const ageMinutes = (iso) => {
   return Number.isFinite(time) ? Math.round((Date.now() - time) / 60000) : null;
 };
 
-async function fetchBuffer(url) {
-  const response = await fetch(url, {
+function fetchResponse(url, method = 'GET') {
+  const headers = { 'User-Agent': 'awesome-dsh-plugin-pro external-freshness-check' };
+  if (url.startsWith(`${repositoryApi}/`) && process.env.GITHUB_TOKEN)
+    headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  return fetch(url, {
+    method,
     signal: AbortSignal.timeout(timeoutMs),
-    headers: { 'User-Agent': 'awesome-dsh-plugin-pro external-freshness-check' },
+    headers,
   });
+}
+
+async function probeIndex(url) {
+  try {
+    const response = await fetchResponse(url, 'HEAD');
+    const etag = response.headers.get('etag');
+    const sha256 = /^(?:W\/)?"([a-f0-9]{64})"$/.exec(etag ?? '')?.[1] ?? null;
+    return {
+      ok: response.ok && sha256 !== null,
+      status: response.status,
+      etag,
+      sha256,
+      revision: response.headers.get('x-market-revision'),
+      fallback: response.headers.get('x-market-fallback'),
+      ...(!sha256 ? { error: 'missing validated index ETag' } : {}),
+    };
+  } catch (error) {
+    return { ok: false, error: error.message };
+  }
+}
+
+async function fetchBuffer(url) {
+  const response = await fetchResponse(url);
   const body = Buffer.from(await response.arrayBuffer());
   return { response, body };
+}
+
+// Schema 4 writes publication metadata before entries. The hourly probe
+// reads the envelope without transferring each mirror's full catalog.
+async function probeCatalog(url) {
+  try {
+    const response = await fetchResponse(url);
+    if (!response.ok || !response.body)
+      return { ok: false, status: response.status, url };
+    const reader = response.body.getReader();
+    const decoder = new TextDecoder();
+    let prefix = '';
+    try {
+      while (prefix.length < 64 * 1024) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        prefix += decoder.decode(value, { stream: true });
+        const entries = /,\s*"entries"\s*:\s*\[/.exec(prefix);
+        if (entries) {
+          const json = JSON.parse(prefix.slice(0, entries.index) + '}');
+          if (json.schema_version !== 4) break;
+          return { ok: true, status: response.status, json, url };
+        }
+      }
+      return { ok: false, error: 'missing schema-4 catalog envelope', url };
+    } finally {
+      await reader.cancel();
+    }
+  } catch (error) {
+    return { ok: false, error: error.message, url };
+  }
 }
 
 async function probeJson(url) {
@@ -76,11 +134,9 @@ function catalogSummary(probe) {
     publishedAt: catalog.published_at ?? null,
     publishedAgeMinutes: ageMinutes(catalog.published_at),
     sourceFetchedAt: catalog.source_fetched_at ?? null,
-      repositories: catalog.repository_count ?? catalog.entries?.length ?? null,
-      entries: catalog.entries?.length ?? null,
-      subscriptionPlugins: catalog.subscription?.plugins?.length ?? null,
-      subscriptionSha256: catalog.subscription_sha256 ?? null,
-      featured: catalog.featured?.entries?.length ?? null,
+    repositories: catalog.repository_count ?? null,
+    subscriptionSha256: catalog.subscription_sha256 ?? null,
+    subscriptionUpdatedAt: catalog.subscription_updated_at ?? null,
   };
 }
 
@@ -92,33 +148,35 @@ function packageSummary(probe) {
     publishedAt: version ? (packument.time?.[version] ?? null) : null,
     publishedAgeMinutes: version ? ageMinutes(packument.time?.[version]) : null,
     modifiedAt: packument.time?.modified ?? null,
+    sourceFetchedAt: packument.versions?.[version]?.feedSourceFetchedAt ?? null,
+    subscriptionSha256: packument.versions?.[version]?.feedSubscriptionSha256 ?? null,
   };
 }
 
-function indexSummary(probe) {
-  const index = probe.json ?? {};
-  return {
-    format: index.format ?? null,
-    plugins: index.plugins?.length ?? null,
-    sha256: probe.sha256 ?? null,
-    updatedAt: index.metadata?.updated_at ?? index.metadata?.generated_at ?? null,
-  };
-}
-
-const [npm, npmmirror] = await Promise.all([
+const [inputs, head, npm, npmmirror, feedEntries, indexEntries, websiteHtml] = await Promise.all([
+  marketInputStatus(),
+  probeJson(`${repositoryApi}/git/ref/heads/market-release`),
   probeJson(`https://registry.npmjs.org/${feedPackage}`),
   probeJson(`https://registry.npmmirror.com/${feedPackage}`),
+  Promise.all(Object.entries(feedUrls).map(async ([name, url]) => [name, await probeCatalog(url)])),
+  Promise.all(Object.entries(indexUrls).map(async ([name, url]) => [name, await probeIndex(url)])),
+  fetchBuffer('https://dsh-market-pro.com/').then(({ body, response }) => {
+    const html = body.toString('utf8');
+    return {
+      ok: response.ok,
+      status: response.status,
+      sourceFetchedAt: /"fetchedAt"\s*:\s*"([^"]+)"/.exec(html)?.[1] ?? null,
+      subscriptionUpdatedAt: /"subscriptionUpdatedAt"\s*:\s*"([^"]+)"/.exec(html)?.[1] ?? null,
+    };
+  }).catch((error) => ({ ok: false, error: error.message })),
 ]);
-const feedEntries = await Promise.all(
-  Object.entries(feedUrls).map(async ([name, url]) => [name, await probeJson(url)]),
-);
-const indexEntries = await Promise.all(
-  Object.entries(indexUrls).map(async ([name, url]) => [name, await probeJson(url)]),
-);
+const releaseRevision = head.json?.object?.sha ?? null;
 
 const report = {
   checked_at: new Date().toISOString(),
   strict,
+  upstream: { ...inputs, releaseRevision },
+  websiteHtml,
   registries: {
     npm: { ...packageSummary(npm), ok: npm.ok, status: npm.status, error: npm.error },
     npmmirror: { ...packageSummary(npmmirror), ok: npmmirror.ok, status: npmmirror.status, error: npmmirror.error },
@@ -130,49 +188,82 @@ const report = {
     error: probe.error,
     ...catalogSummary(probe),
   }])),
-  indexes: Object.fromEntries(indexEntries.map(([name, probe]) => [name, {
-    ok: probe.ok,
-    status: probe.status,
-    bytes: probe.bytes,
-    etag: probe.etag,
-    error: probe.error,
-    ...indexSummary(probe),
-  }])),
+  indexes: Object.fromEntries(indexEntries),
 };
 
 const failures = [];
 const mismatches = [];
 const propagationPending = [];
-const recordMirrorMismatch = (message, publishedAgeMinutes) => {
-  if (publishedAgeMinutes !== null && publishedAgeMinutes < propagationGraceMinutes) propagationPending.push(message);
-  else mismatches.push(message);
+const repairs = new Set();
+const recordLag = (message, age, repair) => {
+  if (age === null || age >= propagationAlertMinutes) mismatches.push(message);
+  else propagationPending.push(message);
+  if (repair && age !== null && age >= propagationGraceMinutes) repairs.add(repair);
 };
-for (const [name, probe] of [['npm', npm], ['npmmirror', npmmirror], ...feedEntries, ...indexEntries]) {
+for (const [name, probe] of [['market-release', head], ['npm', npm], ['npmmirror', npmmirror], ...feedEntries, ...indexEntries, ['website HTML', websiteHtml]]) {
   if (!probe.ok) failures.push(`${name}: ${probe.error ?? `HTTP ${probe.status}`}`);
 }
-const npmLatest = report.registries.npm.latest;
-if (npmLatest) {
-  for (const [name, catalog] of Object.entries(report.catalogs)) {
-    if (catalog.feedVersion && catalog.feedVersion !== npmLatest) {
-      recordMirrorMismatch(`${name} serves feed ${catalog.feedVersion}, npm latest is ${npmLatest}`, report.registries.npm.publishedAgeMinutes);
-    }
-  }
-  if (report.registries.npmmirror.latest && report.registries.npmmirror.latest !== npmLatest) {
-    mismatches.push(`npmmirror latest is ${report.registries.npmmirror.latest}, npm latest is ${npmLatest}`);
+const snapshotAge = ageMinutes(inputs.snapshotFetchedAt);
+if (snapshotAge === null || snapshotAge >= 36 * 60)
+  mismatches.push(`GitHub snapshot age is ${snapshotAge ?? 'unknown'} min`);
+if (snapshotAge !== null && snapshotAge >= 30 * 60)
+  repairs.add(`snapshot:${inputs.snapshotSha256}`);
+
+if (!inputs.matches) {
+  const changed = await Promise.all(inputs.mismatchedInputs.map(async (file) => {
+    const probe = await probeJson(`${repositoryApi}/commits?path=${encodeURIComponent(file)}&per_page=1`);
+    return Date.parse(probe.json?.[0]?.commit?.committer?.date);
+  }));
+  const dates = changed.filter(Number.isFinite);
+  const inputAge = dates.length ? ageMinutes(new Date(Math.max(...dates)).toISOString()) : snapshotAge;
+  recordLag(`subscription release is not current for the local source files (${inputs.mismatchedInputs.join(', ') || 'release evidence'})`,
+    inputAge, `index:${inputs.inputsDigest}`);
+} else if (releaseRevision) {
+  for (const [name, index] of Object.entries(report.indexes)) {
+    if (index.revision !== releaseRevision || index.sha256 !== inputs.indexSha256 || index.fallback === 'true')
+      recordLag(`${name} index is behind or falling back from ${releaseRevision}`,
+        ageMinutes(inputs.indexGeneratedAt), `r2:${releaseRevision}`);
   }
 }
-const indexHashes = [...new Set(Object.values(report.indexes).map((item) => item.sha256).filter(Boolean))];
-if (indexHashes.length > 1) mismatches.push(`official index aliases serve different SHA-256 values: ${indexHashes.join(', ')}`);
-const catalogSubscriptionHashes = [...new Set(Object.values(report.catalogs).map((item) => item.subscriptionSha256).filter(Boolean))];
-if (catalogSubscriptionHashes.length > 1) {
-  recordMirrorMismatch(`catalog mirrors report different subscription SHA-256 values: ${catalogSubscriptionHashes.join(', ')}`, report.registries.npm.publishedAgeMinutes);
-} else if (catalogSubscriptionHashes.length === 1 && indexHashes.length === 1 && catalogSubscriptionHashes[0] !== indexHashes[0]) {
-  recordMirrorMismatch(`catalog subscription SHA ${catalogSubscriptionHashes[0]} does not match official index SHA ${indexHashes[0]}`, report.registries.npm.publishedAgeMinutes);
+
+const npmLatest = report.registries.npm.latest;
+if (npmLatest) {
+  const published = report.registries.npm;
+  const feedIdentity = Object.values(report.catalogs).find((item) => item.feedVersion === npmLatest);
+  const feedSnapshot = published.sourceFetchedAt ?? feedIdentity?.sourceFetchedAt;
+  const subscriptionHash = published.subscriptionSha256 ?? feedIdentity?.subscriptionSha256;
+  const indexAge = ageMinutes(inputs.indexGeneratedAt);
+  const npmOutdated = inputs.matches && feedSnapshot &&
+    (feedSnapshot !== inputs.snapshotFetchedAt || subscriptionHash !== inputs.indexSha256);
+  if (npmOutdated) {
+    recordLag(`npm latest ${npmLatest} is not built from the current snapshot and subscription`,
+      indexAge, `feed:${inputs.inputsDigest}-${inputs.indexSha256}`);
+  }
+  const mirrorRepair = npmOutdated ? undefined : `mirrors:${npmLatest}`;
+  for (const [name, catalog] of Object.entries(report.catalogs)) {
+    if (catalog.feedVersion !== npmLatest)
+      recordLag(`${name} serves feed ${catalog.feedVersion ?? 'unknown'}, npm latest is ${npmLatest}`,
+        published.publishedAgeMinutes, mirrorRepair);
+    else if (feedSnapshot && (catalog.sourceFetchedAt !== feedSnapshot || catalog.subscriptionSha256 !== subscriptionHash))
+      recordLag(`${name} serves different data for feed ${npmLatest}`, published.publishedAgeMinutes, mirrorRepair);
+  }
+  if (report.registries.npmmirror.latest !== npmLatest) {
+    recordLag(`npmmirror latest is ${report.registries.npmmirror.latest}, npm latest is ${npmLatest}`,
+      published.publishedAgeMinutes, mirrorRepair);
+  }
+  if (feedSnapshot && websiteHtml.ok && websiteHtml.sourceFetchedAt !== feedSnapshot) {
+    recordLag(`website HTML snapshot is ${websiteHtml.sourceFetchedAt ?? 'unknown'}, npm snapshot is ${feedSnapshot}`,
+      published.publishedAgeMinutes);
+  } else if (websiteHtml.ok && feedIdentity?.subscriptionUpdatedAt && websiteHtml.subscriptionUpdatedAt !== feedIdentity.subscriptionUpdatedAt) {
+    recordLag('website HTML still embeds a different subscription version', published.publishedAgeMinutes);
+  }
 }
 
 report.failures = failures;
 report.mismatches = mismatches;
 report.propagation_pending = propagationPending;
 report.propagation_grace_minutes = propagationGraceMinutes;
+report.propagation_alert_minutes = propagationAlertMinutes;
+report.repairs = [...repairs];
 console.log(JSON.stringify(report, null, 2));
-if (failures.length || (strict && mismatches.length)) process.exit(1);
+if (strict && (failures.length || mismatches.length)) process.exit(1);

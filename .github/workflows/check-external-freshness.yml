@@ -3,27 +3,41 @@ name: Check external feed freshness
 # Independent consumer-side observability: the publish workflow can prove that
 # npm accepted a package, but only these probes prove what jsDelivr, unpkg,
 # npmmirror, the website proxy, and the official index aliases actually serve.
-# Runs after the normal nightly publication window and on demand. Strict mode
-# fails when the mirrors disagree with npm latest or the index aliases diverge.
+# Use published content and source identities to select bounded retries.
 
 on:
   schedule:
-    - cron: '17 3 * * *'
+    - cron: '23 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: read
 
+concurrency:
+  group: check-external-freshness
+  cancel-in-progress: false
+
 jobs:
   probe:
     runs-on: ubuntu-latest
+    outputs:
+      repairs: ${{ steps.probe.outputs.repairs }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with:
           node-version: 22
       - name: Probe registries, CDN mirrors, website proxy, and index aliases
-        run: node scripts/check-external-freshness.mjs --strict > freshness-report.json
+        id: probe
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          node scripts/check-external-freshness.mjs > freshness-report.json
+          echo "repairs=$(jq -c '.repairs' freshness-report.json)" >> "$GITHUB_OUTPUT"
+          jq -r '.propagation_pending[] | "::warning::" + .' freshness-report.json
+          jq -r '(.failures + .mismatches)[] | "::error::" + .' freshness-report.json
+          jq -e '(.failures + .mismatches | length) == 0' freshness-report.json
       - name: Upload the freshness report
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -31,3 +45,31 @@ jobs:
           name: external-freshness-report
           path: freshness-report.json
           if-no-files-found: ignore
+
+  repair:
+    needs: probe
+    if: ${{ !cancelled() && needs.probe.outputs.repairs != '' && needs.probe.outputs.repairs != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Retry each affected stage once for the target version
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPAIRS: ${{ needs.probe.outputs.repairs }}
+        run: |
+          set -euo pipefail
+          for key in $(jq -r '.[]' <<< "$REPAIRS"); do
+            case "${key%%:*}" in
+              snapshot) workflow=update-catalog.yml ;;
+              index|r2) workflow=refresh-host-market.yml ;;
+              feed|mirrors) workflow=publish-npm-feed.yml ;;
+              *) exit 1 ;;
+            esac
+            runs="$(gh run list -R "$GITHUB_REPOSITORY" -w "$workflow" -b main -L 100 --json displayTitle,status)"
+            if jq -e --arg title "Repair $key" 'any(.[]; .displayTitle == $title or .status != "completed")' <<< "$runs" > /dev/null; then
+              continue
+            fi
+            gh workflow run "$workflow" -R "$GITHUB_REPOSITORY" --ref main -f "repair_key=$key"
+          done

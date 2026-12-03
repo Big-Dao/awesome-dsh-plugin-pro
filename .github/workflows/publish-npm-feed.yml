@@ -1,4 +1,5 @@
 name: Publish the feed to npm (mirrored by npmmirror)
+run-name: ${{ inputs.repair_key && format('Repair {0}', inputs.repair_key) || 'Publish the feed to npm' }}
 
 # China-reachable distribution: registry.npmmirror.com mirrors
 # registry.npmjs.org, and raw.githubusercontent.com is unreliable from inside
@@ -6,9 +7,9 @@ name: Publish the feed to npm (mirrored by npmmirror)
 # awesome-dsh-plugin-feed npm package. Consumers fetch
 # https://registry.npmmirror.com/awesome-dsh-plugin-feed/latest/files/data/market-catalog-v4.json
 #
-# Runs after every completed official subscription refresh (success, or failure so
-# landed source changes are never held back) and
-# can be triggered manually. The publish script's feedDigest gate makes this
+# Runs after a successful subscription refresh or a feed-only change. The
+# release gate also covers no-op runs and regeneration that was merely queued.
+# The publish script's feedDigest gate makes this
 # idempotent: same data and homepage = no-op without burning a version. Publishing uses
 # npm Trusted Publishing (OIDC). After the first authenticated local release,
 # configure this repository and publish-npm-feed.yml as the package's trusted
@@ -21,10 +22,15 @@ on:
     types:
       - completed
   workflow_dispatch:
+    inputs:
+      repair_key:
+        description: Feed identity used by the freshness check
+        type: string
   push:
     branches: [main]
     paths:
       - 'data/catalog-mapping-skips.json'
+      - 'data/plugin-selection-meta.json'
       - 'scripts/safe-market-catalog.mjs'
       - 'scripts/publish-npm-feed.mjs'
       - 'scripts/validate-market-catalog.mjs'
@@ -45,12 +51,8 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    # A failed host refresh must not hold back packages/featured/curation changes
-    # that already landed on main: the feed then ships with the last published index
-    # (validate-market-catalog still checks index ↔ report), and the next successful
-    # refresh re-aligns entries[] and subscription. (A failed publish-r2 job does
-    # not fail the run: it is continue-on-error.) Cancelled/skipped runs are superseded by a newer run and stay ignored.
-    if: ${{ github.event_name != 'workflow_run' || ((github.event.workflow_run.conclusion == 'success' || github.event.workflow_run.conclusion == 'failure') && github.event.workflow_run.head_branch == 'main') }}
+      actions: read
+    if: ${{ github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && !startsWith(github.event.workflow_run.display_title, 'Repair r2:')) }}
     runs-on: ubuntu-latest
     # Only the fast data gates (validate-packages / validate-market-catalog,
     # spawned by publish-npm-feed.mjs) and the npm publish run here. The heavy
@@ -68,15 +70,38 @@ jobs:
         with:
           node-version: 22
           registry-url: 'https://registry.npmjs.org'
+      - name: Verify the subscription release for these inputs
+        id: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          status="$(node scripts/host-market/source-inputs.mjs)"
+          if ! jq -e '.matches' <<< "$status" > /dev/null; then
+            echo "::notice::Waiting for a subscription release built from the current source files."
+            exit 0
+          fi
+          git fetch --depth=1 origin market-release
+          if ! git diff --quiet FETCH_HEAD HEAD -- data/dsh-market-index.json data/dsh-market-index.report.json data/dsh-market-release.json; then
+            echo "::notice::The matching subscription has not reached the market-release branch."
+            exit 0
+          fi
+          run_id="$(jq -er '.runId' <<< "$status")"
+          if [ "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" --jq '.conclusion')" = success ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Install npm with Trusted Publishing support
+        if: steps.release.outputs.ready == 'true'
         run: npm install --global npm@11.15.0
       # The script validates the data first (validate-packages /
       # validate-market-catalog) and then decides whether anything needs
       # publishing: same feedDigest and homepage as latest → "nothing to do".
       - name: Build and publish the feed package
+        if: steps.release.outputs.ready == 'true'
         id: publish
         run: node scripts/publish-npm-feed.mjs --publish
       - name: Refresh jsDelivr feed aliases
+        if: steps.release.outputs.ready == 'true'
         timeout-minutes: 2
         run: |
           for feed_alias in awesome-dsh-plugin-feed@latest awesome-dsh-plugin-feed; do
@@ -91,5 +116,6 @@ jobs:
       # published version, re-firing the sync task — and fail loudly if the
       # budget runs out, because silent staleness strands China users on old data.
       - name: Verify npmmirror serves the published feed
+        if: steps.release.outputs.ready == 'true'
         timeout-minutes: 22
         run: node scripts/await-npm-mirror-sync.mjs "${{ steps.publish.outputs.feed_version }}"

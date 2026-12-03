@@ -7,22 +7,20 @@ import { createHash } from 'node:crypto'
 import { buildCandidates } from './candidates.mjs'
 import { assertPublishable, PINNED_SELECTION_POLICY, SUBSCRIPTION_PICK } from './policy.mjs'
 import { buildMarketShadow } from '../market-shadow.mjs'
+import { inputFiles } from './source-inputs.mjs'
 
 const root = fileURLToPath(new URL('../../', import.meta.url))
 const candidate = resolve(root, '.output/host-market/index.json')
 const target = resolve(root, 'data/dsh-market-index.json')
 // The index generator predates schema 3: build its schema-2-shaped input in
 // memory (the published market-v2 file was retired on 2026-11-18).
-const inputs = { snapshot: 'repositories', curated: 'curated', approved: 'approved', packages: 'packages' }
 const values = {}, hashes = {}
-for (const [key, name] of Object.entries(inputs)) {
-  const raw = await readFile(resolve(root, `data/${name}.json`))
+for (const [key, path] of Object.entries(inputFiles)) {
+  const raw = await readFile(resolve(root, path))
   values[key] = JSON.parse(raw)
-  hashes[`data/${name}.json`] = createHash('sha256').update(raw).digest('hex')
+  hashes[path] = createHash('sha256').update(raw).digest('hex')
 }
-const featuredRaw = await readFile(resolve(root, 'data/featured.json'))
-const featured = JSON.parse(featuredRaw)
-hashes['data/featured.json'] = createHash('sha256').update(featuredRaw).digest('hex')
+const { featured } = values
 const buildStartedAt = Date.now()
 values.market = buildMarketShadow({
   ...values,
@@ -33,6 +31,9 @@ values.market = buildMarketShadow({
   },
 })
 const feed = buildCandidates(values)
+feed.repositoryStars = Object.fromEntries(values.snapshot.repositories.map(
+  (repo) => [repo.full_name.toLowerCase(), repo.stargazers_count],
+))
 feed.subscriptionCandidates.sourceSha256 = hashes
 const input = resolve(root, '.output/host-market/candidates.json')
 await mkdir(resolve(root, '.output/host-market'), { recursive: true })

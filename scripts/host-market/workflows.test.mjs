@@ -47,18 +47,22 @@ test('reviewed source changes reach host index first, then cascade to npm feed a
     assert.ok(host.on.push.paths.includes(path), `${path} must regenerate the official host index`)
   }
   assert.ok(host.jobs['publish-r2'], 'Plan A R2 mirror job must exist on host publication')
-  assert.equal(host.jobs['publish-r2']['continue-on-error'], true, 'an R2 failure must not fail the run and strand an already-published release')
+  assert.match(host.jobs['publish-r2']['continue-on-error'], /!startsWith\(inputs\.repair_key, 'r2:'\)/)
   const publish = workflows.get('publish-npm-feed.yml')
   assert.ok(publish.on.workflow_run.workflows.includes(host.name))
-  assert.match(publish.jobs.publish.if, /conclusion == 'failure'/, 'a failed host refresh must not hold back landed feed changes')
-  assert.doesNotMatch(publish.jobs.publish.if, /cancelled|skipped/)
+  assert.match(publish.jobs.publish.if, /conclusion == 'success'/)
+  assert.doesNotMatch(publish.jobs.publish.if, /failure|cancelled|skipped/)
+  const gate = publish.jobs.publish.steps.find((step) => step.id === 'release')
+  assert.match(gate.run, /git diff --quiet FETCH_HEAD HEAD/)
+  assert.match(gate.run, /source-inputs\.mjs/)
+  assert.equal(publish.jobs.publish.steps.find((step) => step.id === 'publish').if, "steps.release.outputs.ready == 'true'")
   assert.ok(publish.on.push.paths.includes('scripts/safe-market-catalog.mjs'))
 })
 
 test('publishers follow main and npm publication is not cancelled midway', () => {
   for (const w of workflows.values()) {
     for (const job of Object.values(w.jobs)) {
-      if (w.on.workflow_run) assert.match(job.if ?? (job.needs ? 'head_branch' : ''), /head_branch|published/)
+      if (w.on.workflow_run && !job.needs) assert.match(job.if, /head_branch/)
     }
   }
   for (const name of ['fill-catalog-mappings', 'refresh-host-market', 'refresh-showcase', 'update-catalog', 'publish-npm-feed']) {
@@ -128,7 +132,7 @@ test('npmmirror sync verification polls the consumer-facing endpoint and fails l
   assert.doesNotMatch(runs, /npmmirror[^\n]*\|\| true/, 'mirror verification must never be silenced')
 })
 
-test('host index generation step times out before its job so downstream feed publish is not skipped as cancelled', () => {
+test('host index generation step times out before its job and leaves a failure report', () => {
   const refresh = workflows.get('refresh-host-market.yml').jobs.refresh
   const genStep = refresh.steps.find((step) => step.name === 'Generate and validate without write credentials')
   assert.ok(genStep, 'generation step must exist')

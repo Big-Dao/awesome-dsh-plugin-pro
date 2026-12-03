@@ -1,12 +1,9 @@
 #!/usr/bin/env node
 
-// Review merge: regenerates the human-facing pages (CATALOG.md, TOP200.md) and
-// the review queue after the maintainer has reviewed data/review/pending.* and
-// recorded decisions in data/approved.json and data/curated.json.
+// Regenerate human-facing pages and the review queue from the current snapshot
+// and the decisions recorded in data/approved.json and data/curated.json.
 //
-// This is the only place the user-facing pages are written. The daily
-// workflow (scripts/update.mjs) only refreshes the raw snapshot and the
-// review queue — nothing users see changes without this script running.
+// Both the daily snapshot workflow and maintainer review use this renderer.
 
 import { mkdir, readFile, readdir, unlink, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
@@ -40,6 +37,7 @@ const TOP_N = Number(process.env.TOP_N ?? 200);
 // refresh, reporting churn instead of drift. The set only moves when curation
 // moves, which is exactly the mistake worth catching.
 const checkOnly = process.argv.includes('--check');
+const checkStars = process.argv.includes('--check-stars');
 
 async function readPublishedVolumes() {
   let names;
@@ -49,6 +47,7 @@ async function readPublishedVolumes() {
     return null;
   }
   const published = new Map();
+  const stars = new Map();
   const volumeCounts = new Map();
   const duplicates = [];
   for (const name of names) {
@@ -56,14 +55,15 @@ async function readPublishedVolumes() {
     const key = name.slice(0, -'.md'.length);
     const text = await readFile(resolve(root, CATALOG_DIR, name), 'utf8');
     let count = 0;
-    for (const match of text.matchAll(/^\| \[([^\]]+)\]\(/gm)) {
+    for (const match of text.matchAll(/(?:^|\n)\| \[([^\]]+)\]\([^\r\n]*/g)) {
       count += 1;
       if (published.has(match[1])) duplicates.push(`${match[1]}: ${published.get(match[1])}, ${key}`);
       else published.set(match[1], key);
+      stars.set(match[1], match[0].trimEnd().split(' | ').at(-3)?.trim());
     }
     volumeCounts.set(key, count);
   }
-  return { published, volumeCounts, duplicates };
+  return { published, volumeCounts, duplicates, stars };
 }
 
 async function readPublishedIndex() {
@@ -87,23 +87,24 @@ async function readPublishedIndex() {
 // Board rows as published: `| rank | [owner/repo](url) | … | stars | …`. The
 // README islands are read between their markers only, so the hand-maintained
 // tables elsewhere on the home pages are never mistaken for the board.
+function boardRows(text, starColumn) {
+  return [...text.matchAll(/(?:^|\n)\| (\d+) \| \[([^\]]+)\]\([^\r\n]*/g)].map((match) => {
+    const cell = match[0].trimEnd().split(' | ').at(starColumn)?.trim();
+    return { fullName: match[2], stars: /^\d+$/.test(cell) ? Number(cell) : null };
+  });
+}
+
 async function readPublishedBoards() {
-  const rows = (text) =>
-    [...text.matchAll(/^\| (\d+) \| \[([^\]]+)\]\(/gm)].map((match) => {
-      const cells = match.input.slice(match.index).split('\n', 1)[0].split(' | ');
-      const stars = cells.map((cell) => cell.trim()).filter((cell) => /^\d+$/.test(cell)).map(Number);
-      return { fullName: match[2], stars: stars.at(-1) ?? null };
-    });
   const island = (text) => {
     const start = text.indexOf('<!-- dsh:leaderboard:start -->');
     const end = start === -1 ? -1 : text.indexOf('<!-- dsh:leaderboard:end -->', start);
     return start === -1 || end === -1 ? null : text.slice(start, end);
   };
   const boards = [];
-  for (const [label, path, size, extract] of [
-    ['TOP200.md', 'TOP200.md', TOP_N, (text) => text],
-    ['README.md leaderboard', 'README.md', LEADERBOARD_PREVIEW, island],
-    ['README_EN.md leaderboard', 'README_EN.md', LEADERBOARD_PREVIEW, island],
+  for (const [label, path, size, column, extract] of [
+    ['TOP200.md', 'TOP200.md', TOP_N, -3, (text) => text],
+    ['README.md leaderboard', 'README.md', LEADERBOARD_PREVIEW, -2, island],
+    ['README_EN.md leaderboard', 'README_EN.md', LEADERBOARD_PREVIEW, -2, island],
   ]) {
     let text;
     try {
@@ -113,7 +114,7 @@ async function readPublishedBoards() {
       continue;
     }
     const body = extract(text);
-    boards.push({ label, size, rows: body === null ? null : rows(body) });
+    boards.push({ label, size, rows: body === null ? null : boardRows(body, column) });
   }
   return boards;
 }
@@ -145,7 +146,7 @@ if (checkOnly) {
     console.error(`No catalog volumes found under ${CATALOG_DIR}/ — run "node scripts/merge.mjs".`);
     process.exit(1);
   }
-  const { published, volumeCounts, duplicates } = volumeState;
+  const { published, volumeCounts, duplicates, stars } = volumeState;
   const index = await readPublishedIndex();
   const expected = new Map();
   for (const page of pages) {
@@ -212,6 +213,14 @@ if (checkOnly) {
   else if (publishedStats.repositories !== stats.repositories) {
     indexErrors.push(`data/stats.json reports ${publishedStats.repositories} repositories, but the curation data yields ${stats.repositories}`);
   }
+  if (checkStars) {
+    const snapshotStars = new Map(state.snapshot.repositories.map((repo) => [repo.full_name, repo.stargazers_count]));
+    const mismatches = [...expected.keys()].filter((name) => stars.get(name) !== String(snapshotStars.get(name)));
+    if (mismatches.length) indexErrors.push(`Catalog Star counts differ from the snapshot:\n${sample(mismatches)}`);
+    if (publishedStats?.snapshot_date !== state.date)
+      indexErrors.push('data/stats.json has a different snapshot date');
+  }
+
   // Boards. A published row for a repository that is no longer board-eligible
   // (board-excluded, excluded, unapproved, description dropped) is stale
   // output and fails, exactly like a catalog row curation removed. Eligible
@@ -222,12 +231,15 @@ if (checkOnly) {
   const eligible = new Set(boardEligibleRepos.map((repo) => repo.full_name.toLowerCase()));
   const boardErrors = [];
   const boardWarnings = [];
+  const expectedBoard = checkStars ? boardRows(buildBoard(state, Math.max(TOP_N, LEADERBOARD_PREVIEW)), -3) : [];
   for (const board of await readPublishedBoards()) {
     if (!board.rows) {
       indexErrors.push(`${board.label}: board table not found`);
       continue;
     }
     const listed = new Set(board.rows.map((row) => row.fullName.toLowerCase()));
+    if (checkStars && JSON.stringify(board.rows) !== JSON.stringify(expectedBoard.slice(0, board.size)))
+      boardErrors.push(`${board.label}: Star numbers or row order differ from the snapshot`);
     for (const { fullName } of board.rows) {
       const lower = fullName.toLowerCase();
       if (eligible.has(lower)) continue;

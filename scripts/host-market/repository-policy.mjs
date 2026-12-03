@@ -33,3 +33,12 @@ export function blockedPluginRepository(plugin, blockedRepositories) {
   }
   return null
 }
+
+// A curated row can nominate a package hosted in a different repository.
+export function rankedRepository(plugin) {
+  const source = plugin.versions[0]?.source
+  if (source?.type === 'git' && repositorySlug(source.url)) {
+    return { url: source.url.replace(/\.git$/i, ''), ...(source.path ? { directory: source.path } : {}) }
+  }
+  return plugin.repository
+}

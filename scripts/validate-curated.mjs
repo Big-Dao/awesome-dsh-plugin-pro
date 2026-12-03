@@ -54,6 +54,15 @@ try {
 
 // fullName -> where it is referenced from; drives the API check below.
 const referenced = new Map();
+const retainedIds = new Map();
+for (const [fullName, id] of Object.entries(curated.retained_without_topic || {})) {
+  if (!ownerRepoPattern.test(fullName) || !Number.isSafeInteger(id) || id <= 0) {
+    errors.push(`retained_without_topic["${fullName}"]: expected owner/repo and a positive GitHub repository ID`);
+    continue;
+  }
+  retainedIds.set(fullName.toLowerCase(), id);
+  referenced.set(fullName, 'approved retention without topic');
+}
 
 for (const [fullName, category] of Object.entries(curated.category_overrides || {})) {
   if (!ownerRepoPattern.test(fullName)) {
@@ -130,6 +139,9 @@ try {
 const approvedNames = Object.keys(approved);
 const excludedNames = new Set(Object.keys(curated.excluded_repos || {}).map((fullName) => fullName.toLowerCase()));
 const approvedLower = new Set(approvedNames.map((fullName) => fullName.toLowerCase()));
+for (const fullName of retainedIds.keys()) {
+  if (!approvedLower.has(fullName)) errors.push(`retained_without_topic entry "${fullName}" must be approved`);
+}
 for (const [fullName, date] of Object.entries(approved)) {
   if (!ownerRepoPattern.test(fullName)) {
     errors.push(`approved.json key "${fullName}" is not a valid owner/repo reference`);
@@ -302,7 +314,7 @@ if (fromSnapshot) {
       );
       continue;
     }
-    if (!(repo.topics || []).includes('dsh-plugin')) {
+    if (!(repo.topics || []).includes('dsh-plugin') && retainedIds.get(fullName.toLowerCase()) !== repo.id) {
       errors.push(`${fullName}: missing the "dsh-plugin" topic in the stored snapshot (${label(fullName)})`);
     }
     if (repo.archived || repo.disabled) {
@@ -334,7 +346,7 @@ if (fromSnapshot) {
   for (const fullName of snapshotVouched) {
     const repo = snapshotNames.get(fullName.toLowerCase());
     const label = referenced.get(fullName);
-    if (!(repo.topics || []).includes('dsh-plugin')) {
+    if (!(repo.topics || []).includes('dsh-plugin') && retainedIds.get(fullName.toLowerCase()) !== repo.id) {
       errors.push(`${fullName}: missing the "dsh-plugin" topic in the stored snapshot (${label})`);
     }
     if (repo.archived || repo.disabled) {
@@ -368,7 +380,7 @@ if (fromSnapshot) {
     }
     const repo = await response.json();
     if (repo.private) errors.push(`${fullName}: repository is private`);
-    if (!(repo.topics || []).includes('dsh-plugin')) {
+    if (!(repo.topics || []).includes('dsh-plugin') && retainedIds.get(fullName.toLowerCase()) !== repo.id) {
       errors.push(`${fullName}: missing the "dsh-plugin" topic (${label})`);
     }
     if (repo.full_name.toLowerCase() !== fullName.toLowerCase()) {

@@ -4,7 +4,7 @@ DSH 插件全量目录的「设计、媒体与视觉」分册 / The "Design, Med
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2221**
+- 本册收录 / Entries in this volume: **2222**
 - 快照日期 / Snapshot date: **2026-12-02 UTC**
 - 最近人工复核 / Last review merge: **2026-12-03**
 
@@ -286,6 +286,7 @@ DSH 插件全量目录的「设计、媒体与视觉」分册 / The "Design, Med
 | [llafztq/dsh-video-tool](https://github.com/llafztq/dsh-video-tool) | Video editing toolset for DeepSeek Harness - trim, concat, audio, subtitles, transform, transcode and frame grabbing, powered by ffmpeg. | JavaScript | 5 | NOASSERTION | 2026-11-27 |
 | [molanxuan-del/DSH-MOTU](https://github.com/molanxuan-del/DSH-MOTU) | 墨图 MoTu — 把对话里的代码块渲染成真正的图。DSH 可视化套件：Mermaid / Graphviz / nomnoml / ECharts（含交互）/ Vega-Lite / 手写 SVG，六引擎本地伺服、离线可用、完整性校验。 | JavaScript | 5 | NOASSERTION | 2026-11-11 |
 | [molanxuan-del/DSH-VoxPolish](https://github.com/molanxuan-del/DSH-VoxPolish) | 「声琢」VoxPolish —— 把说出来的话打磨成清晰表达：原话/整理后双通道，先说、先改、再发送，全程不碰输入框。本地 SenseVoice 识别，无需额外下载模型。 | JavaScript | 5 | MIT | 2026-11-02 |
+| [NakamuraIA/dsh-plugin-speech](https://github.com/NakamuraIA/dsh-plugin-speech) | Read assistant replies aloud in DeepSeek Harness: text-to-speech providers with streaming playback. | TypeScript | 5 | MIT | 2026-12-01 |
 | [PetCT/dsh-Bio-image-dup-check](https://github.com/PetCT/dsh-Bio-image-dup-check) | 科研图片查重 DSH 插件 · 本地离线检测整图重复/翻转/旋转/缩放、copy-move、跨图区域复用与 PDF 稿件图片。A local-offline integrity checker for life-science figures (DeepSeek Harness plugin). | JavaScript | 5 | MIT | 2026-11-16 |
 | [PixLunaLab/dsh-pixluna](https://github.com/PixLunaLab/dsh-pixluna) | dsh-plugin-pixluna \| 让 DSH 自己看涩图！ | TypeScript | 5 | MPL-2.0 | 2026-11-17 |
 | [QinLuza/dsh-aisketch](https://github.com/QinLuza/dsh-aisketch) | AISketch for DSH: semantic conversation cards (table, flowchart, draw, teaching figures) + expression-driven function plots. MIT, zero base changes. | TypeScript | 5 | MIT | 2026-12-01 |

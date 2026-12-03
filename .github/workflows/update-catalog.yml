@@ -1,9 +1,14 @@
 name: Refresh snapshot and review queue
+run-name: ${{ inputs.repair_key && format('Repair {0}', inputs.repair_key) || 'Refresh snapshot and review queue' }}
 
 on:
   schedule:
     - cron: '17 14 * * *'
   workflow_dispatch:
+    inputs:
+      repair_key:
+        description: Snapshot identity used by the freshness check
+        type: string
 
 permissions:
   contents: write
@@ -29,33 +34,42 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with:
           node-version: 22
+      - id: repair
+        env:
+          REPAIR_KEY: ${{ inputs.repair_key }}
+        run: |
+          set -euo pipefail
+          digest="$(sha256sum data/repositories.json | cut -d ' ' -f 1)"
+          if [ -z "$REPAIR_KEY" ] || [ "$REPAIR_KEY" = "snapshot:$digest" ]; then
+            echo "refresh=true" >> "$GITHUB_OUTPUT"
+          fi
       # Fetch the topic snapshot and refresh the review queue (including
       # star-growth alerts vs the previous snapshot, written into
       # data/review/pending.* and this job's step summary).
-      # CATALOG.md, its catalog/ volumes, and TOP200.md are intentionally NOT
-      # regenerated here — they only change via scripts/merge.mjs after the
-      # maintainer has reviewed data/review/pending.md and recorded decisions
-      # in data/approved.json / data/curated.json. See data/review/README.md.
+      # Render the approved pages from the same completed crawl. New listings
+      # still require a recorded approval.
       # update.mjs aborts without writing anything if the fetched snapshot
       # collapses below 80% of the previous one, so a half-failed crawl keeps
-      # yesterday's data instead of publishing a truncated one; a crawl
-      # identical to yesterday's is flagged as a warning by update.mjs.
+      # yesterday's data instead of publishing a truncated or replayed crawl.
       # Non-blocking probe: warns as a CI annotation when the npm `@deepseek-ai/dsh`
       # latest has moved past the tail of DISCOVERY_HOST_VERSIONS, so the
       # compatibility baseline can never again silently lag the host for days
       # (rc.3 vs rc.5, 2026-11). Exit code is always zero — drift is a review
       # decision, never a pipeline failure.
       - name: Probe host-baseline drift
+        if: steps.repair.outputs.refresh == 'true'
         run: |
           npm ci --ignore-scripts --prefix scripts/host-market
           node scripts/host-market/check-host-drift.mjs
       - name: Refresh snapshot and review queue
+        if: steps.repair.outputs.refresh == 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/update.mjs
       # The successful snapshot run triggers refresh-host-market.yml, which
       # republishes the official index and in turn triggers the npm feed build.
       - name: Commit changes
+        if: steps.repair.outputs.refresh == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -65,12 +79,8 @@ jobs:
           mkdir -p "$crawl"
           cp data/repositories.json data/review/pending.json "$crawl/"
           stage() {
-            # If same-owner renames moved keys in approved.json or curated.json,
-            # rebuild the generated catalog pages so merge.mjs --check never drifts
-            # on the next PR or curation push.
-            if ! git diff --quiet -- data/approved.json data/curated.json; then
-              node scripts/merge.mjs
-            fi
+            node scripts/merge.mjs
+            node scripts/merge.mjs --check --check-stars
             git add data/repositories.json data/review
             # Same-owner renames are synced automatically into the curation
             # files (scripts/rename-sync.mjs); stage whatever moved today.
@@ -99,6 +109,10 @@ jobs:
             echo "Push rejected (attempt $attempt) — regenerating on top of origin/main."
             git fetch --depth=1 origin main
             git reset --hard FETCH_HEAD
+            if node -e 'const fs = require("node:fs"); const date = p => Date.parse(JSON.parse(fs.readFileSync(p)).fetched_at); process.exit(date("data/repositories.json") >= date(process.argv[1]) ? 0 : 1)' "$crawl/repositories.json"; then
+              echo "A snapshot from this crawl or a newer one is already on main."
+              exit 0
+            fi
             cp "$crawl/repositories.json" data/repositories.json
             cp "$crawl/pending.json" data/review/pending.json
             node scripts/update.mjs --from-snapshot

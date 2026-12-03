@@ -6,12 +6,15 @@ import { fileURLToPath } from 'node:url'
 import { parseMarketIndex } from '@deepseek-ai/dsh-plugin-market-index'
 import { SELF_EXCLUDED_REPOS } from '../market-pool.mjs'
 import { assertPublishable, MAX_PLUGINS, PINNED_SELECTION_POLICY, SUBSCRIPTION_PICK } from './policy.mjs'
-import { repositorySlug } from './repository-policy.mjs'
+import { rankedRepository, repositorySlug } from './repository-policy.mjs'
 
 const root = fileURLToPath(new URL('../..', import.meta.url))
-const indexPath = resolve(process.argv[2] ?? resolve(root, 'data/dsh-market-index.json'))
+const args = process.argv.slice(2)
+const checkStars = args.includes('--check-stars')
+const [indexArg, reportArg] = args.filter((arg) => arg !== '--check-stars')
+const indexPath = resolve(indexArg ?? resolve(root, 'data/dsh-market-index.json'))
 const reportPath = resolve(
-  process.argv[3] ?? indexPath.replace(/\.json$/, '.report.json'),
+  reportArg ?? indexPath.replace(/\.json$/, '.report.json'),
 )
 
 const indexText = await readFile(indexPath, 'utf8')
@@ -47,6 +50,14 @@ if (report.included !== index.plugins.length)
   fail(`report included=${report.included}, index plugins=${index.plugins.length}`)
 if (report.indexSha256 !== createHash('sha256').update(indexText).digest('hex'))
   fail('report indexSha256 does not match the index bytes')
+let snapshotStars
+if (checkStars) {
+  const raw = await readFile(resolve(root, 'data/repositories.json'))
+  if (report.starSource !== 'repository' ||
+      report.candidateSelection?.sourceSha256?.['data/repositories.json'] !== createHash('sha256').update(raw).digest('hex'))
+    fail('report did not use this repository snapshot for Star attribution')
+  snapshotStars = new Map(JSON.parse(raw).repositories.map((repo) => [repo.full_name.toLowerCase(), repo.stargazers_count]))
+}
 if (report.selection) {
   if (report.selection.included !== index.plugins.length)
     fail(
@@ -79,6 +90,12 @@ for (const [position, plugin] of index.plugins.entries()) {
     fail(`duplicate plugin name in index: ${plugin.name}`)
   names.add(plugin.name)
   const stars = plugin.metadata?.sortKeys?.stars ?? -1
+  if (snapshotStars) {
+    const displayed = repositorySlug(plugin.repository?.url)
+    const ranked = repositorySlug(rankedRepository(plugin)?.url)
+    if (displayed !== ranked || stars !== (snapshotStars.get(ranked) ?? -1))
+      fail(`Star attribution for ${plugin.name} does not match its published repository`)
+  }
   if (!hasPinnedPick || position > 0) {
     if (stars > previousStars)
       fail(`index is not sorted by stars: ${plugin.name}`)

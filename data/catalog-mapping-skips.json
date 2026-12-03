@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -413,6 +413,42 @@
     "aenotr/local-imagegen-skill": {
       "reason": "DSH Skill 包（技能说明 + 本地脚本，前端仅此仓库）：复制进 skill 目录使用，配合本机 ComfyUI 后端；无 dsh plugin 安装目标",
       "date": "2026-12-02"
+    },
+    "perrylink/dsh-plugin-ci": {
+      "reason": "跨版本 CI 矩阵与 manifest 校验工具（CLI `npx dsh-plugin-ci` 与 GitHub Action `PerryLink/dsh-plugin-ci@v1`），用于检测其他 DSH 插件的 bundle 契约与多版本兼容性，本身无 `dsh` bundle 清单，不是可安装的 DSH 插件",
+      "date": "2026-12-03"
+    },
+    "asuramaya/osiris": {
+      "reason": "自托管 Python + PostgreSQL + Redis 多智能体记忆图谱 MCP 服务端（按 `uv sync` / `alembic upgrade head` / `src.mcp_server` 独立部署并通过 Streamable HTTP `:8790/mcp` 接入）；仓内 `dsh-plugin/osiris-bridge/` 为声明 `workspace:^` 内部依赖且 `repository` 指向 `deepseek-ai/deepseek-harness` 的源码桥接包，无 `dsh.bundle` 清单与面向用户的 DSH 插件安装路径",
+      "date": "2026-12-03"
+    },
+    "chenyinrusi/dsh-repo-health": {
+      "reason": "独立 Python 代码库健康扫描 CLI 与 MCP 服务（`pip install dsh-repo-health` / `pip install \"dsh-repo-health[mcp]\"` 后运行 `python -m repo_health.mcp_server` 并在 MCP 设置中注册），仓库为纯 Python `pyproject.toml` 项目，无 `package.json`、Cordis 插件或 DSH bundle 清单",
+      "date": "2026-12-03"
+    },
+    "cjz-wr/agent-engineering-workflow": {
+      "reason": "纯 AI Coding Agent 工作流 Skills 与提示词合集（`skills/*/SKILL.md` 与 `simplePrompt/*.md`），安装方式为克隆后复制 Skill 目录到目标 Agent 的 Skills 目录或运行 `./scripts/install-local.sh codex|claude|cursor`，无 `package.json` 或 DSH 插件/bundle",
+      "date": "2026-12-03"
+    },
+    "darker2016/dsh-feedetail": {
+      "reason": "面向 `@deepseek-ai/dsh@0.1.1-rc.2` 的运行时文件覆写补丁（`node install.mjs` / `install.ps1` / `install.sh` 直接覆盖全局 npm/npx 缓存中 `node_modules/@deepseek-ai/*` 的 4 个官方编译文件），仓库无 `package.json`、Cordis 插件或 `dsh` bundle 清单，不是可安装的 DSH 插件",
+      "date": "2026-12-03"
+    },
+    "dpwgc/dsh-coding-workflow": {
+      "reason": "纯 DSH Agent 预设与技能文件包（仅含 `agent.cordis.yml`、`preset.yml`、`skills/coding-workflow/SKILL.md`），安装方式为手工复制到 `~/Library/Application Support/dsh-desktop/harness/.agent-presets/coding-workflow/`，无 `package.json`、Cordis 插件或 `dsh plugin` 安装路径",
+      "date": "2026-12-03"
+    },
+    "dyingwallet/dsh-pet-configurable-llm": {
+      "reason": "面向 `dsh-pet` 的本地 OpenAI 兼容 HTTP 代理服务（`node src/index.mjs` 监听 `127.0.0.1:8790/v1`）加预设注入脚本（`scripts/apply-preset.ps1`）与 `dsh-pet` 补丁脚本，依赖同级目录 `../qq-bridge` 与 `qq-agent-presets` 插件；根 `package.json` 无 `dsh` 清单，本身不是可安装的 DSH 插件/bundle",
+      "date": "2026-12-03"
+    },
+    "eleysia111/agy-video-reader": {
+      "reason": "Python 视频读取 MCP 服务端与 Antigravity 插件（`pyproject.toml`、`plugin.json`、`install.bat`/`install.sh` 安装到 `~/.gemini/config/plugins/agy-video-reader`、`skills/video-reader/SKILL.md`）；DSH 侧仅提供 `examples/dsh-mcp-client.yml` 片段供手动配置 `@deepseek-ai/dsh-mcp-client` 启动本地 `uv run` stdio MCP，无 `package.json` 或 DSH 插件/bundle",
+      "date": "2026-12-03"
+    },
+    "elinpf/dsh-plugin-forge": {
+      "reason": "纯 Agent Skill 包（`SKILL.md` + `references/`，面向 DSH 插件开发六阶段指南），README「Install」要求复制或软链目录到 `.agents/skills/dsh-plugin-forge/` 或 `.claude/skills/`，无 `package.json`、Cordis 插件或 `dsh plugin` 安装路径",
+      "date": "2026-12-03"
     }
   }
 }

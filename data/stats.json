@@ -1,9 +1,9 @@
 {
-  "snapshot_date": "2026-12-01",
-  "last_review_merge": "2026-12-02",
-  "repositories": 32366,
+  "snapshot_date": "2026-12-02",
+  "last_review_merge": "2026-12-03",
+  "repositories": 32644,
   "languages": 42,
-  "licenses": 29781,
-  "active": 32005,
+  "licenses": 30040,
+  "active": 32282,
   "volumes": 20
 }

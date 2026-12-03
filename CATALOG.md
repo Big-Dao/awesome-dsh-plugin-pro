@@ -10,36 +10,36 @@ This page automatically lists public repositories under GitHub's [`dsh-plugin` t
 
 The catalog is split into one volume per category — the full list outgrew GitHub's single-page Markdown rendering limit. Each row below is a complete volume.
 
-- Repositories: **32647**
+- Repositories: **32605**
 - Primary languages: **42**
-- Declared licenses: **30043**
-- Refreshed: **2026-12-02 UTC**
+- Declared licenses: **30006**
+- Refreshed: **2026-12-03 UTC**
 - 最近人工复核 / Last review merge: **2026-12-03**
 
 ## 分册 / Volumes
 
 | 类目 / Category | 条目 / Entries |
 | --- | ---: |
-| [生态与资源 / Ecosystem & Resources](./catalog/ecosystem-resources.md) | 1786 |
-| [界面与体验（A–F） / UI & Experience (A–F)](./catalog/ui-experience.md) | 2263 |
-| [界面与体验（G–L） / UI & Experience (G–L)](./catalog/ui-experience-g-l.md) | 1921 |
-| [界面与体验（M–S） / UI & Experience (M–S)](./catalog/ui-experience-m-s.md) | 1983 |
-| [界面与体验（T–Z） / UI & Experience (T–Z)](./catalog/ui-experience-t-z.md) | 1935 |
-| [设计、媒体与视觉 / Design, Media & Vision](./catalog/media-vision.md) | 2222 |
-| [网页与浏览器（A–M） / Web & Browser (A–M)](./catalog/web-browser.md) | 631 |
+| [生态与资源 / Ecosystem & Resources](./catalog/ecosystem-resources.md) | 1781 |
+| [界面与体验（A–F） / UI & Experience (A–F)](./catalog/ui-experience.md) | 2257 |
+| [界面与体验（G–L） / UI & Experience (G–L)](./catalog/ui-experience-g-l.md) | 1920 |
+| [界面与体验（M–S） / UI & Experience (M–S)](./catalog/ui-experience-m-s.md) | 1982 |
+| [界面与体验（T–Z） / UI & Experience (T–Z)](./catalog/ui-experience-t-z.md) | 1934 |
+| [设计、媒体与视觉 / Design, Media & Vision](./catalog/media-vision.md) | 2221 |
+| [网页与浏览器（A–M） / Web & Browser (A–M)](./catalog/web-browser.md) | 630 |
 | [网页与浏览器（N–Z） / Web & Browser (N–Z)](./catalog/web-browser-n-z.md) | 490 |
-| [集成与分享 / Integrations & Sharing](./catalog/integrations-sharing.md) | 1914 |
-| [知识与研究 / Knowledge & Research](./catalog/knowledge-research.md) | 2247 |
-| [开发者工具（A–F） / Developer Tools (A–F)](./catalog/developer-tools.md) | 1477 |
-| [开发者工具（G–M） / Developer Tools (G–M)](./catalog/developer-tools-g-m.md) | 1514 |
-| [开发者工具（N–S） / Developer Tools (N–S)](./catalog/developer-tools-n-s.md) | 919 |
-| [开发者工具（T–Z） / Developer Tools (T–Z)](./catalog/developer-tools-t-z.md) | 1264 |
-| [多 Agent 编排与协作 / Multi-Agent Orchestration & Teams](./catalog/multi-agents.md) | 1036 |
-| [Agent、自动化与工作流（A–F） / Agents, Automation & Workflows (A–F)](./catalog/agents-workflows.md) | 1489 |
-| [Agent、自动化与工作流（G–M） / Agents, Automation & Workflows (G–M)](./catalog/agents-workflows-g-m.md) | 1692 |
+| [集成与分享 / Integrations & Sharing](./catalog/integrations-sharing.md) | 1909 |
+| [知识与研究 / Knowledge & Research](./catalog/knowledge-research.md) | 2239 |
+| [开发者工具（A–F） / Developer Tools (A–F)](./catalog/developer-tools.md) | 1476 |
+| [开发者工具（G–M） / Developer Tools (G–M)](./catalog/developer-tools-g-m.md) | 1511 |
+| [开发者工具（N–S） / Developer Tools (N–S)](./catalog/developer-tools-n-s.md) | 918 |
+| [开发者工具（T–Z） / Developer Tools (T–Z)](./catalog/developer-tools-t-z.md) | 1262 |
+| [多 Agent 编排与协作 / Multi-Agent Orchestration & Teams](./catalog/multi-agents.md) | 1035 |
+| [Agent、自动化与工作流（A–F） / Agents, Automation & Workflows (A–F)](./catalog/agents-workflows.md) | 1488 |
+| [Agent、自动化与工作流（G–M） / Agents, Automation & Workflows (G–M)](./catalog/agents-workflows-g-m.md) | 1689 |
 | [Agent、自动化与工作流（N–T） / Agents, Automation & Workflows (N–T)](./catalog/agents-workflows-n-t.md) | 1239 |
 | [Agent、自动化与工作流（U–Z） / Agents, Automation & Workflows (U–Z)](./catalog/agents-workflows-u-z.md) | 1038 |
-| [实用工具与其他 / Utilities & Other](./catalog/utilities.md) | 3587 |
+| [实用工具与其他 / Utilities & Other](./catalog/utilities.md) | 3586 |
 
 ## Data source
 

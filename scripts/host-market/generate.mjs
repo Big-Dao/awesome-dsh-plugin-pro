@@ -5,6 +5,7 @@ import { dirname, resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { createHash } from 'node:crypto'
 import semver from 'semver'
+import { githubHeaders } from '../github.mjs'
 import { applyDiscovery } from './discovery.mjs'
 import { applyPresentation } from './presentation.mjs'
 import { presentationQuality, DISCOVERY_HOST_VERSION, DISCOVERY_HOST_VERSIONS } from './quality.mjs'
@@ -410,7 +411,18 @@ export async function generateIndex(
           console.warn(`retrying git ${target.target} after: ${error.message}`),
       })
     } catch (error) {
-      const failure = classifyGitFailure(error)
+      let failure = classifyGitFailure(error)
+      const slug = repositorySlug(target.url)
+      // GitHub can ask anonymous Git clients for credentials when a public
+      // repository disappears. Confirm that status before omitting a source.
+      if (!failure.permanent && slug && /could not read Username.*terminal prompts disabled/i.test(error.message)) {
+        const status = await fetch(`https://api.github.com/repos/${slug}`, {
+          method: 'HEAD',
+          headers: githubHeaders(),
+          signal: AbortSignal.timeout(10000),
+        }).then((response) => response.status, () => null)
+        if (status === 404 || status === 410) failure = { permanent: true, code: 'git_repository_not_found' }
+      }
       return {
         plugins: [],
         evidence: [],

@@ -130,6 +130,29 @@ test('a package uses the Star count of its displayed repository', async () => {
   assert.equal(result.index.plugins[1].metadata.sortKeys.stars, undefined)
 })
 
+test('an anonymous Git auth prompt is treated as a missing repository only after a GitHub 404', async (t) => {
+  const url = 'https://github.com/owner/disappeared'
+  const readGit = async () => {
+    throw Error("fatal: could not read Username for 'https://github.com': terminal prompts disabled")
+  }
+  const input = { schema_version: 2, entries: [{
+    full_name: 'owner/disappeared', stargazers_count: 10,
+    packages: { mode: 'command', targets: [{ install: url }] },
+  }] }
+  let status = 404
+  t.mock.method(globalThis, 'fetch', async (probeUrl) => {
+    assert.equal(probeUrl, 'https://api.github.com/repos/owner/disappeared')
+    return new Response(null, { status })
+  })
+  const missing = await generateIndex(input, undefined, readGit)
+  assert.equal(missing.fetchFailures, 0)
+  assert.equal(missing.diagnostics[0].code, 'git_repository_not_found')
+  status = 503
+  const unavailable = await generateIndex(input, undefined, readGit)
+  assert.equal(unavailable.fetchFailures, 1)
+  assert.equal(unavailable.diagnostics[0].code, 'git_fetch_failed')
+})
+
 test('latest feeds keep verified host fallbacks while excluding private and deprecated versions', () => {
   const name = 'host-fallback'
   const registry = { 'dist-tags': { latest: '3.0.0' }, versions: {}, time: {} }

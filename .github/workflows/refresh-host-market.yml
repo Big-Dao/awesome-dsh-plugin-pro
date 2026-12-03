@@ -76,6 +76,8 @@ jobs:
       - name: Generate and validate without write credentials
         if: steps.source.outputs.regenerate == 'true'
         timeout-minutes: 50
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           node scripts/host-market/refresh.mjs
           node scripts/host-market/validate-index.mjs --check-stars

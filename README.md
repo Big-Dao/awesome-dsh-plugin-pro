@@ -6,7 +6,7 @@
 [![Refreshed](https://img.shields.io/github/last-commit/bruc3van/awesome-dsh-plugin-pro?label=refreshed&color=10b981)](./CATALOG.md)
 ![License](https://img.shields.io/badge/license-MIT-f59e0b)
 
-[English](./README_EN.md) · [全量目录](./CATALOG.md) · [Star Top 200](./TOP200.md) · [作者自荐](./SHOWCASE.md) · [推荐一个插件](./CONTRIBUTING.md) · [机器可读数据](./data/repositories.json)
+[English](./README_EN.md) · [全量目录](./CATALOG.md) · [Star Top 200](./TOP200.md) · [作者自荐](./SHOWCASE.md) · [推荐一个插件](./CONTRIBUTING.md) · [机器可读数据](./data/repositories.json) · [生态月报](./reports/README.md)
 
 经过审核的 DeepSeek Harness（DSH）插件目录与订阅源：剔除蹭标签与非插件仓库，提供按场景整理的精选推荐、全量分类目录，以及经核验安装目标的插件市场与官方「发现」页订阅数据。
 
@@ -87,6 +87,8 @@ mindmap
 
 按分类浏览每个分类下的全部项目，见 [CATALOG.md](./CATALOG.md)——目录按类目分册，索引页列出每一册。
 
+📊 **生态月报**：阅读最新一期 [《2026 年 11 月 DSH 插件生态月报》（中文 PDF 版）](./reports/2026-11-dsh-ecosystem-report-zh.pdf) · [在线网页版](https://dsh-market-pro.com/reports/2026-11/) · [历期归档](./reports/README.md)。
+
 ## 🧭 用户索引
 
 | 我想要…… | 直接去哪里 |
@@ -96,6 +98,7 @@ mindmap
 | 按热度翻完整榜单 | [社区热度榜](#-社区热度榜)（首页 Top 50）· [TOP200.md](./TOP200.md)（完整 Top 200） |
 | 用程序消费插件数据 | npm 数据包 [`awesome-dsh-plugin-feed`](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 的 [market-catalog-v4.json](https://cdn.jsdelivr.net/npm/awesome-dsh-plugin-feed/data/market-catalog-v4.json)——schema 4 紧凑目录，含安装状态与映射、官方订阅及编辑精选，字段见[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)；[data/repositories.json](./data/repositories.json)——每日自动快照，含星数、许可证、活跃度等元数据 |
 | 按分类浏览全部项目 | [CATALOG.md](./CATALOG.md)（全量目录）· [生态全景](#-生态全景)（分类概览） |
+| 查看月度生态趋势报告 | [2026 年 11 月生态月报（PDF）](./reports/2026-11-dsh-ecosystem-report-zh.pdf) · [在线网页版](https://dsh-market-pro.com/reports/2026-11/) · [历期归档](./reports/README.md) |
 | 看看作者们自己提交的新插件 | [作者自荐](#-作者自荐)（首页最近 10 条）· [SHOWCASE.md](./SHOWCASE.md)（全部） |
 | 收录或推荐你自己的插件 | [推荐或修正插件](#-推荐或修正插件) / [CONTRIBUTING](./CONTRIBUTING.md) |
 

@@ -6,7 +6,7 @@
 [![Refreshed](https://img.shields.io/github/last-commit/bruc3van/awesome-dsh-plugin-pro?label=refreshed&color=10b981)](./CATALOG.md)
 ![License](https://img.shields.io/badge/license-MIT-f59e0b)
 
-[中文](./README.md) · [Full catalog](./CATALOG.md) · [Star Top 200](./TOP200.md) · [Author showcase](./SHOWCASE.md) · [Recommend a plugin](./CONTRIBUTING.md) · [Machine-readable data](./data/repositories.json)
+[中文](./README.md) · [Full catalog](./CATALOG.md) · [Star Top 200](./TOP200.md) · [Author showcase](./SHOWCASE.md) · [Recommend a plugin](./CONTRIBUTING.md) · [Machine-readable data](./data/repositories.json) · [Monthly reports](./reports/README.md)
 
 A reviewed DeepSeek Harness (DSH) plugin market directory and subscription feed: unrelated and topic-spam repositories are filtered out, with practical category picks, a full catalog, and verified install targets for both the DSH plugin market and the official Discover subscription.
 
@@ -87,6 +87,8 @@ mindmap
 
 To browse every project in a category, see [CATALOG.md](./CATALOG.md) — the catalog is split into one volume per category, and the index lists them all.
 
+📊 **Monthly ecosystem report**: Read the latest [November 2026 State of DSH Plugins (Web, EN)](https://dsh-market-pro.com/en/reports/2026-11/) · [Chinese PDF edition](./reports/2026-11-dsh-ecosystem-report-zh.pdf) · [Report archive](./reports/README.md).
+
 ## 🧭 Quick index
 
 | You want to… | Go to |
@@ -96,6 +98,7 @@ To browse every project in a category, see [CATALOG.md](./CATALOG.md) — the ca
 | Consume plugin data programmatically | npm data package [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed): [market-catalog-v4.json](https://cdn.jsdelivr.net/npm/awesome-dsh-plugin-feed/data/market-catalog-v4.json), the schema 4 compact catalog with install status and mappings, the subscription, and editorial picks; see the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md). [data/repositories.json](./data/repositories.json) provides daily repository metadata snapshots. |
 | Browse the full ranking by stars | [Community leaderboard](#-community-leaderboard) (home Top 50) · [TOP200.md](./TOP200.md) (full Top 200) |
 | Browse everything by category | [CATALOG.md](./CATALOG.md) (full catalog) · [Ecosystem at a glance](#-ecosystem-at-a-glance) |
+| Read monthly ecosystem reports | [State of DSH Plugins · Nov 2026 (Web)](https://dsh-market-pro.com/en/reports/2026-11/) · [Chinese PDF](./reports/2026-11-dsh-ecosystem-report-zh.pdf) · [Archive](./reports/README.md) |
 | See what authors are submitting themselves | [Author showcase](#-author-showcase) (10 most recent on the home page) · [SHOWCASE.md](./SHOWCASE.md) (all entries) |
 | List or recommend your own plugin | [Recommend or correct an entry](#-recommend-or-correct-an-entry) / [CONTRIBUTING](./CONTRIBUTING.md) |
 

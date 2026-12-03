@@ -8,17 +8,17 @@
 
 [中文](./README.md) · [Full catalog](./CATALOG.md) · [Star Top 200](./TOP200.md) · [Author showcase](./SHOWCASE.md) · [Recommend a plugin](./CONTRIBUTING.md) · [Machine-readable data](./data/repositories.json)
 
-A reviewed DeepSeek Harness (DSH) plugin directory and subscription feed: unrelated and topic-spam repositories are filtered out, with practical category picks, a full catalog, and verified install targets for both the plugin marketplace and the official Discover subscription.
+A reviewed DeepSeek Harness (DSH) plugin market directory and subscription feed: unrelated and topic-spam repositories are filtered out, with practical category picks, a full catalog, and verified install targets for both the DSH plugin market and the official Discover subscription.
 
-**Website: [DSH Market Pro](https://dsh-market-pro.com/)**. This third-party community project is maintained by Bruce Van and is not affiliated with DeepSeek. The website provides directory browsing, curated Skills and MCP servers, and subscription instructions; [`dsh-market-pro`](https://www.npmjs.com/package/dsh-market-pro) is the marketplace plugin used inside DSH; [`awesome-dsh-plugin-feed`](https://www.npmjs.com/package/awesome-dsh-plugin-feed) distributes catalog data for programmatic use. This repository maintains the catalog data, review records, and generation scripts.
+**Website: [DSH Market Pro](https://dsh-market-pro.com/en/)** ([DSH Plugin Market Guide](https://dsh-market-pro.com/en/guide/dsh-plugin-market/) · [vs dsh-market](https://dsh-market-pro.com/en/compare/)). This third-party community project is maintained by Bruce Van and is not affiliated with DeepSeek. The website provides directory browsing, curated Skills and MCP servers, and subscription instructions; [`dsh-market-pro`](https://www.npmjs.com/package/dsh-market-pro) is the DSH plugin market used inside DSH; [`awesome-dsh-plugin-feed`](https://www.npmjs.com/package/awesome-dsh-plugin-feed) distributes catalog data for programmatic use. This repository maintains the catalog data, review records, and generation scripts.
 
-## 🏪 Plugin Marketplace & DSH Discover Subscription
+## 🏪 DSH Plugin Market & Discover Subscription
 
 Two ways to browse and install plugins from this catalog inside DSH (both install through the official host plugin manager):
 
-### Option 1: Install `dsh-market-pro` Marketplace (Recommended)
+### Option 1: Install `dsh-market-pro` DSH Plugin Market (Recommended)
 
-**[DSH Market Pro](https://github.com/bruc3van/dsh-market-pro)** (npm: [`dsh-market-pro`](https://www.npmjs.com/package/dsh-market-pro)) is a third-party plugin marketplace powered by this catalog — discover plugins (editor's picks + full catalog), install in one click or with AI-assisted verification, manage and update installed plugins, browse session skills, and run post-install AI security reviews in one place.
+**[DSH Market Pro](https://github.com/bruc3van/dsh-market-pro)** (npm: [`dsh-market-pro`](https://www.npmjs.com/package/dsh-market-pro)) is a third-party DSH plugin market powered by this catalog — discover plugins (editor's picks + full catalog), install in one click or with AI-assisted verification, batch-update installed plugins, zero-CLI direct-install 100 curated Agent Skills, manage & probe 200 curated MCP servers, ask `/market-pro` in chat, and run post-install AI security reviews in one place.
 
 1. Open the **Plugins** page from the left navigation bar in DSH.
 2. Enter **`dsh-market-pro`** in the official plugin installation interface to install and enable it.

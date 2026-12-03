@@ -10,7 +10,7 @@
 
 经过审核的 DeepSeek Harness（DSH）插件目录与订阅源：剔除蹭标签与非插件仓库，提供按场景整理的精选推荐、全量分类目录，以及经核验安装目标的插件市场与官方「发现」页订阅数据。
 
-**官网：[DSH Market Pro](https://dsh-market-pro.com/)**。本项目由 Bruce Van 维护，是第三方社区项目，非 DeepSeek 官方。网站提供目录浏览、精选 Skills、MCP 与订阅说明；[`dsh-market-pro`](https://www.npmjs.com/package/dsh-market-pro) 是 DSH 内使用的市场插件；[`awesome-dsh-plugin-feed`](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 是供程序消费的目录数据分发包。本仓库维护目录数据、审核记录与生成脚本。
+**官网：[DSH Market Pro](https://dsh-market-pro.com/)**（[DSH 插件市场指南](https://dsh-market-pro.com/guide/dsh-plugin-market/) · [dsh-market 对比](https://dsh-market-pro.com/compare/)）。本项目由 Bruce Van 维护，是第三方社区项目，非 DeepSeek 官方。网站提供目录浏览、精选 Skills、MCP 与订阅说明；[`dsh-market-pro`](https://www.npmjs.com/package/dsh-market-pro) 是 DSH 内使用的市场插件；[`awesome-dsh-plugin-feed`](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 是供程序消费的目录数据分发包。本仓库维护目录数据、审核记录与生成脚本。
 
 ## 🏪 插件市场与官方「发现」页订阅
 
@@ -18,7 +18,7 @@
 
 ### 方式一：安装 `dsh-market-pro` 插件市场（推荐）
 
-**[DSH Market Pro](https://github.com/bruc3van/dsh-market-pro)**（npm：[`dsh-market-pro`](https://www.npmjs.com/package/dsh-market-pro)）是基于本目录的第三方插件市场，在同一界面内完成插件发现（编辑精选 + 全量目录）、一键安装/AI 辅助核实安装、已安装启用/停用与检查更新、技能浏览，以及安装后 AI 安全审查。
+**[DSH Market Pro](https://github.com/bruc3van/dsh-market-pro)**（npm：[`dsh-market-pro`](https://www.npmjs.com/package/dsh-market-pro)）是基于本目录的第三方 DSH 插件市场，在同一界面内完成插件发现（编辑精选 + 全量目录）、一键安装/AI 辅助核实安装、已安装启用/停用与批量更新、100 个精选技能零依赖直装、200 个精选 MCP 托管与诊断、`/market-pro` 对话内 AI 选型，以及安装后只读 AI 安全审查。
 
 1. 打开 DSH 左侧导航栏的 **插件** 页面。
 2. 在官方插件安装界面中输入 **`dsh-market-pro`** 进行安装并启用。

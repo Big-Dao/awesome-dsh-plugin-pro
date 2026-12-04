@@ -20,6 +20,15 @@
 
 **[DSH Market Pro](https://github.com/bruc3van/dsh-market-pro)**（npm：[`dsh-market-pro`](https://www.npmjs.com/package/dsh-market-pro)）是基于本目录的第三方 DSH 插件市场，在同一界面内完成插件发现（编辑精选 + 全量目录）、一键安装/AI 辅助核实安装、已安装启用/停用与批量更新、100 个精选技能零依赖直装、200 个精选 MCP 托管与诊断、`/market-pro` 对话内 AI 选型，以及安装后只读 AI 安全审查。
 
+**给 Agent（对话内一键安装）**：在任意 DSH 对话中粘贴下方提示词（安装后同会话即可使用 `/market-pro`，刷新 DSH 界面可见左侧 **插件市场Pro**）：
+
+```text
+请直接调用 `plugin_manager` 的 `install_bundle`（`target: "dsh-market-pro"`）安装并启用该第三方 npm 插件。
+注意：不需要加载 `dsh-doc`、联网查 npm、运行终端命令或读取本地配置文件；看到返回 `application: applied` 且已启用后直接结束并告知结果即可，不要再检查文件或打开浏览器验收。如果当前会话没有 `plugin_manager` 工具，请直接告诉我去左侧「插件」页输入 `dsh-market-pro` 安装。
+```
+
+**给人类（3 步手动安装）**：
+
 1. 打开 DSH 左侧导航栏的 **插件** 页面。
 2. 在官方插件安装界面中输入 **`dsh-market-pro`** 进行安装并启用。
 3. 安装完成后，即可从左侧导航栏的 **插件市场Pro**、插件页顶部标签或会话右侧边栏打开市场。

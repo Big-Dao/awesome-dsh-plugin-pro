@@ -1,129 +1,148 @@
 {
-  "generated_at": "2026-12-03T17:32:58.381Z",
+  "generated_at": "2026-12-04T22:43:52.291Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
-  "carried_forward": 17,
+  "carried_forward": 20,
   "applied": [],
   "review": [
     {
-      "slug": "RegeneratusLabs/minicpm-cook",
+      "slug": "THUjry/HarnessAMS",
+      "stars": 7,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile web add --save-exact @linxin666/dsh-ssh@0.4.22",
+      "candidates": []
+    },
+    {
+      "slug": "lsr911/diagram-kit",
+      "stars": 3,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "TAsteroid/DSH-Email-Automation",
       "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "robeson1010/dsh-wow-bridge",
-      "stars": 2,
       "reason": "no install command extracted; no package.json",
-      "hint": "",
+      "hint": "dsh plugin --profile desktop add file:<下载位置>/dsh-mail-plugin-0.4.0.tgz",
       "candidates": []
     },
     {
-      "slug": "SuperMate-Ai/SuperMate-Harness-System",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Elegy17/dsh-root-bridge",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile web add ~/.dsh/dsh-go/plugins/local-root-bridge 。",
-      "candidates": []
-    },
-    {
-      "slug": "Eric-GoodBoy-Tech/dsh-agsh-context",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin add <目录> 是 link: 语义(profile 里的 dsh-agsh-context 是指向 checkout 的符号链接),ESM 加载器按链接真实路径解析,所以裸名 import 时依赖从 checkout 的 node_modules 命中",
-      "candidates": []
-    },
-    {
-      "slug": "Excapesx/dsh-plugins",
+      "slug": "Asxy040608/dsh-paper-shelf",
       "stars": 1,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "EXhypr-hub/dsh-know",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Fanlr1/dsh-plugins",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "pnpm dsh plugin --profile desktop add dsh-plugin-<插件>",
-      "candidates": []
-    },
-    {
-      "slug": "fanyingnie2163663/dsh-whalebuddy",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "fanyingnie2163663/weave-observatory",
-      "stars": 1,
-      "reason": "npm dsh-client-ui-weave declares no repository (authorship unproven); no package.json",
-      "hint": "dsh plugin add dsh-client-ui-weave",
-      "candidates": [
-        "npm:dsh-client-ui-weave"
-      ]
-    },
-    {
-      "slug": "fatihtoprakk/scaefy-video-production",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "FaTionWu/dsh-fish-soul-patches",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "fengshaoA/dsh-skills-fengshaoA",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "flumpfox/dsh-knowledge-base",
+      "slug": "dshfast/dshfast",
       "stars": 1,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "Fridheim1/Awesome-DSH-Plugins",
+      "slug": "GaryLi24/agent-teams-workbench",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile desktop add ./gary-dsh-agent-teams-1.0.0.tgz",
+      "candidates": []
+    },
+    {
+      "slug": "GuTianshuo/qianghua-wenjian-xiezuo",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile web add file:… ），并从 base preset 复制出 ~/.dsh/.agent-presets/qianghua-wenjian-xiezuo/ 新 preset，在其 agent.cordis.yml 末尾追加插件行，不改动 shipped preset。随后在 DSH GUI 新开会话时选择「强化文件协作」preset 即生效。",
+      "candidates": []
+    },
+    {
+      "slug": "hany-php/dsh-arabic-english-ui-switcher",
       "stars": 1,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "FYZB2020/dsh-autodidact",
+      "slug": "HappytheAlf/dsh-task-progress",
       "stars": 1,
       "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile <你的 profile> add $p",
+      "hint": "",
       "candidates": []
     },
     {
-      "slug": "gjy1992/dsh-diagram",
+      "slug": "HeIIoAgain/dsh-wechat-notify",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "hh719509125/deepseek_harness_plugin",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "HiBer2007/DSH-Document-Writer",
       "stars": 1,
       "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "hlwzm/memory-star",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Hoshino910/REMI",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "hrhgit/deepseek-harness-plugin-manager",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "hy-sde/dsh-graph",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile web add @hy-sde-org/dsh-graph-host",
+      "candidates": []
+    },
+    {
+      "slug": "hy-sde/dsh-orchestration-policy",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin add is not an install path —",
+      "candidates": []
+    },
+    {
+      "slug": "hZsFN/dsh-qq-bot",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Jaffe2718/s1cap",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Jensen-Yao/dsh-plus-plus",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     }

@@ -37,48 +37,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-03 共收录 **32605** 个经核实的仓库。它们长这样：
+截至 2026-12-03 共收录 **32928** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 32605))
-    界面与体验 · 8093
+  root((DSH 插件生态 32928))
+    界面与体验 · 8187
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 5454
+    Agent 自动化与工作流 · 5500
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 5167
+    开发者工具 · 5225
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 3586
+    实用工具与其他 · 3625
       文件与编码
       格式转换
-    知识与研究 · 2239
+    知识与研究 · 2268
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2221
+    设计媒体与视觉 · 2237
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 1909
+    集成与分享 · 1926
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1781
+    生态与资源 · 1792
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1120
+    网页与浏览器 · 1127
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
-    多 Agent 编排协作 · 1035
+    多 Agent 编排协作 · 1041
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
@@ -346,14 +346,14 @@ mindmap
 近期筛选收录的新项目，不定期更新：
 
 | 项目 | 简介 | 创建日期 |
-| [wm-1688/dsh-workbench](https://github.com/wm-1688/dsh-workbench) | 公众号创作工作台插件：热榜选题、写稿审稿排版配图到入草稿箱全流程，数据存本机。 | 2026-11-12 |
-| [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) | 本地长期记忆服务：记忆逐字引用锚定原文，更新保留旧版可追溯，遗忘留墓碑防回流，DSH 经专用 profile 插件接入。 | 2026-11-19 |
-| [china-cdw/dsh-soul-memory](https://github.com/china-cdw/dsh-soul-memory) | 五层长期记忆：核心记忆每轮注入、归档笔记与会话图谱检索、踩坑与编码规范沉淀，并桥接 billion-context。 | 2026-11-11 |
-| [JasonYZzz/ppt-master-dsh](https://github.com/JasonYZzz/ppt-master-dsh) | 从简报生成可编辑 PPT：选模板、逐页对话改稿、存草稿续作，导出原生 pptx。 | 2026-12-01 |
-| [eljcf/docx-lab-plugin](https://github.com/eljcf/docx-lab-plugin) | 原位填充 .docx 模板并保留版式：WPS 兼容清洗与免 Word 导出 PDF，Rust 引擎本地完成。 | 2026-12-01 |
-| [GamePlayer-1001/DSH-Mobile](https://github.com/GamePlayer-1001/DSH-Mobile) | 手机远程控制台：派活看进度收通知与审批，令牌保护的局域网服务加可选加密中继。 | 2026-11-28 |
-| [OmegaLab2026/dsh-superagent](https://github.com/OmegaLab2026/dsh-superagent) | 侧栏多智能体工作台：需求变工单，Router 决策、Worker 开真实会话执行，高风险结果人工审批。 | 2026-12-01 |
-| [Fish-under-sea/dshpet-dshwe](https://github.com/Fish-under-sea/dshpet-dshwe) | dsh-pet 快照改编的桌面宠物：与壁纸引擎联动拉侧边栏演出，与官方插件命名隔离共存。 | 2026-10-30 |
+| [HITM-L/dsh-embedded-browser-next](https://github.com/HITM-L/dsh-embedded-browser-next) | 住在 DSH 里的浏览器：每个会话独立标签页，26 个页面工具，侧栏、浮窗与真实窗口随时人工接管。 | 2026-12-02 |
+| [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) | 一句话生成分镜脚本并在本机渲染成口播视频：离线配音配乐、多风格模板，可导出 MP4 与剪映工程。 | 2026-11-25 |
+| [oxmumu3/dot-memory](https://github.com/oxmumu3/dot-memory) | 跨 DSH、Claude Code、Codex 等客户端的本地共享记忆总线：Stop Hook 自动沉淀进展，MCP 按需检索。 | 2026-11-25 |
+| [AiLunSin/dsh-swarm](https://github.com/AiLunSin/dsh-swarm) | 受控多智能体蜂群：任务市场、worktree 隔离、评审门与三级 token 预算，开完收得住。 | 2026-11-13 |
+| [Tong-yu-ha/dsh-phone-host](https://github.com/Tong-yu-ha/dsh-phone-host) | 安卓 WebView 壳加桌面反向代理桥：把桌面级 DSH 原样装进口袋，Tailscale 与局域网自动发现。 | 2026-12-02 |
+| [Cyberbolt/dsh-iphone-mirroring](https://github.com/Cyberbolt/dsh-iphone-mirroring) | 让 DSH 通过 iPhone 镜像直接操控手机：截图、点击、输入，健康检查引导授权。 | 2026-11-30 |
+| [jamesZrc/dsh-mobile-wechat](https://github.com/jamesZrc/dsh-mobile-wechat) | 手机窄屏专属原生界面：聊天列表、任务组、技能与用量五页签，桌面端保持原样。 | 2026-12-02 |
+| [Kyf-eng/dsh-cacheline](https://github.com/Kyf-eng/dsh-cacheline) | 提示词缓存编译器：定位破坏 KV 缓存的前缀元凶，附防丢失静默心跳引擎。 | 2026-12-03 |
 
 ## 📣 作者自荐
 
@@ -384,7 +384,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-03，全量目录收录 **32605** 个仓库、**42** 种主要语言；其中 **30006** 个声明了许可证，**32239** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-03，全量目录收录 **32928** 个仓库、**42** 种主要语言；其中 **30306** 个声明了许可证，**32561** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

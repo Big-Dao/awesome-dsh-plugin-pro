@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -449,6 +449,14 @@
     "elinpf/dsh-plugin-forge": {
       "reason": "纯 Agent Skill 包（`SKILL.md` + `references/`，面向 DSH 插件开发六阶段指南），README「Install」要求复制或软链目录到 `.agents/skills/dsh-plugin-forge/` 或 `.claude/skills/`，无 `package.json`、Cordis 插件或 `dsh plugin` 安装路径",
       "date": "2026-12-03"
+    },
+    "fanyingnie2163663/weave-observatory": {
+      "reason": "视觉/交互原型仓：npm 包 dsh-client-ui-weave 未声明 repository（同名异主风险），仓库根无 bundle 清单，无可证明安装路径",
+      "date": "2026-12-04"
+    },
+    "fengshaoa/dsh-skills-fengshaoa": {
+      "reason": "纯技能包：skills.sh 分发（npx skills add fengshaoA/dsh-skills-fengshaoA），无 dsh bundle 安装路径",
+      "date": "2026-12-04"
     }
   }
 }

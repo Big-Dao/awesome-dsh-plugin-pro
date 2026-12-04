@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **630**
+- 本册收录 / Entries in this volume: **633**
 - 快照日期 / Snapshot date: **2026-12-03 UTC**
-- 最近人工复核 / Last review merge: **2026-12-03**
+- 最近人工复核 / Last review merge: **2026-12-04**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -357,6 +357,8 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [alamsir/dsh-iab](https://github.com/alamsir/dsh-iab) | Persistent-login in-app browser for DeepSeek Harness: seven agent tools, page-JavaScript evaluation, and a Feishu document reader, mirrored live in a right-sidebar panel. | JavaScript | 0 | MIT | 2026-10-30 |
 | [Alancere/dsh-web-search-yuanbao](https://github.com/Alancere/dsh-web-search-yuanbao) | Tencent Yuanbao Search (SearchPro) for DeepSeek Harness: ctx.web search provider + model-facing yuanbao_search tool | JavaScript | 0 | MIT | 2026-10-23 |
 | [AlbertZJ/dsh-web-search-pro-plus](https://github.com/AlbertZJ/dsh-web-search-pro-plus) | Enhanced persistent web search plugin for DeepSeek Harness, adapted to dsh 0.2.1-rc.2 (fork of anweat/dsh-web-search-pro) | TypeScript | 0 | MIT | 2026-10-27 |
+| [AliceSync/dsh_reader_by_obscura](https://github.com/AliceSync/dsh_reader_by_obscura) | dsh 读取插件，基于浏览器实现绕过js渲染 | HTML | 0 | MIT | 2026-12-03 |
+| [AliceSync/dsh_search_by_obscura](https://github.com/AliceSync/dsh_search_by_obscura) | dsh 搜索插件，基于浏览器实现无需任何api | HTML | 0 | MIT | 2026-12-03 |
 | [AllenCoderBug/dsh-web-search-zerokey](https://github.com/AllenCoderBug/dsh-web-search-zerokey) | 零 key 联网搜索：不填任何 API key、不启任何本地服务、不消耗模型积分。多源聚合（Bing/HN/GitHub/arXiv/npm/掘金/CSDN），中英文自动路由。 | JavaScript | 0 | MIT | 2026-09-30 |
 | [Andy294753951/dsh-plugin-qwen-web-bridge](https://github.com/Andy294753951/dsh-plugin-qwen-web-bridge) | DeepSeek Harness plugin: drive a logged-in Qwen web session (Qwen3.8 on qianwen.com / qwen.ai) through a local browser bridge | JavaScript | 0 | MIT | 2026-08-14 |
 | [Anixuil/dsh-custom-search](https://github.com/Anixuil/dsh-custom-search) | Replace DSH's built-in DeepSeek search with SearXNG / Tavily / Exa / Brave / Serper / Bing / Google CSE. web_search keeps its name and schema. | JavaScript | 0 | MIT | 2026-10-16 |
@@ -487,6 +489,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [hexiaowu/dsh-web-search-zai](https://github.com/hexiaowu/dsh-web-search-zai) | Z.ai / Zhipu GLM web-search provider for DeepSeek Harness (ctx.web) | JavaScript | 0 | MIT | 2026-11-15 |
 | [hezheyihuan/dsh-open-deepseek-web](https://github.com/hezheyihuan/dsh-open-deepseek-web) | Open chat.deepseek.com in a standalone Chrome app window from a DSH sidebar button. | JavaScript | 0 | MIT | 2026-11-09 |
 | [hisence999/dsh-browser](https://github.com/hisence999/dsh-browser) | Chrome 浏览器扩展 + DeepSeek Harness 插件：让 AI Agent 通过 CDP 直接操控你的真实浏览器（继承登录态，无需重登）。 | JavaScript | 0 | AGPL-3.0 | 2026-11-06 |
+| [HITM-L/dsh-embedded-browser-next](https://github.com/HITM-L/dsh-embedded-browser-next) | A browser living inside DeepSeek Harness (DSH): one tab per session, 26 AI tools, plus Sidebar / Float / Real Window human takeover — AI-maintained fork of imroc/dsh-embedded-browser. | JavaScript | 0 | MIT | 2026-12-03 |
 | [hjnvv00v/dsh-web-search-tavily-relay](https://github.com/hjnvv00v/dsh-web-search-tavily-relay) | Tavily-compatible web search provider for the DeepSeek Harness web seam (ctx.web): the official Tavily API, a Tavily-shaped relay, or an OpenAI-compatible gateway, all from configuration | JavaScript | 0 | MIT | 2026-10-09 |
 | [Hornjin/Microsoft-rewards-dsh](https://github.com/Hornjin/Microsoft-rewards-dsh) | 微软奖励 DeepSeek Harness 自动化插件 \| Microsoft Rewards automation as a DSH plugin. Upstream: TheNetsky/Microsoft-Rewards-Script (GPL-3.0) | JavaScript | 0 | GPL-3.0 | 2026-11-25 |
 | [horrorguitarmutsumi/dsh-github-first-search](https://github.com/horrorguitarmutsumi/dsh-github-first-search) | GitHub-first search for DeepSeek Harness (DSH) — the agent searches GitHub before any web search, news included. Rust engine + thin JS shell. | Rust | 0 | MIT | 2026-11-22 |

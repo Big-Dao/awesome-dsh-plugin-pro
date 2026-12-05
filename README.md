@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-04 共收录 **32904** 个经核实的仓库。它们长这样：
+截至 2026-12-04 共收录 **33146** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 32904))
-    界面与体验 · 8182
+  root((DSH 插件生态 33146))
+    界面与体验 · 8248
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 5499
+    Agent 自动化与工作流 · 5535
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 5222
+    开发者工具 · 5253
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 3619
+    实用工具与其他 · 3641
       文件与编码
       格式转换
-    知识与研究 · 2265
+    知识与研究 · 2284
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2236
+    设计媒体与视觉 · 2255
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 1924
+    集成与分享 · 1949
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1790
+    生态与资源 · 1797
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1127
+    网页与浏览器 · 1132
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
-    多 Agent 编排协作 · 1040
+    多 Agent 编排协作 · 1052
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
@@ -355,14 +355,14 @@ mindmap
 近期筛选收录的新项目，不定期更新：
 
 | 项目 | 简介 | 创建日期 |
-| [HITM-L/dsh-embedded-browser-next](https://github.com/HITM-L/dsh-embedded-browser-next) | 住在 DSH 里的浏览器：每个会话独立标签页，26 个页面工具，侧栏、浮窗与真实窗口随时人工接管。 | 2026-12-02 |
-| [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) | 一句话生成分镜脚本并在本机渲染成口播视频：离线配音配乐、多风格模板，可导出 MP4 与剪映工程。 | 2026-11-25 |
-| [oxmumu3/dot-memory](https://github.com/oxmumu3/dot-memory) | 跨 DSH、Claude Code、Codex 等客户端的本地共享记忆总线：Stop Hook 自动沉淀进展，MCP 按需检索。 | 2026-11-25 |
-| [AiLunSin/dsh-swarm](https://github.com/AiLunSin/dsh-swarm) | 受控多智能体蜂群：任务市场、worktree 隔离、评审门与三级 token 预算，开完收得住。 | 2026-11-13 |
-| [Tong-yu-ha/dsh-phone-host](https://github.com/Tong-yu-ha/dsh-phone-host) | 安卓 WebView 壳加桌面反向代理桥：把桌面级 DSH 原样装进口袋，Tailscale 与局域网自动发现。 | 2026-12-02 |
-| [Cyberbolt/dsh-iphone-mirroring](https://github.com/Cyberbolt/dsh-iphone-mirroring) | 让 DSH 通过 iPhone 镜像直接操控手机：截图、点击、输入，健康检查引导授权。 | 2026-11-30 |
-| [jamesZrc/dsh-mobile-wechat](https://github.com/jamesZrc/dsh-mobile-wechat) | 手机窄屏专属原生界面：聊天列表、任务组、技能与用量五页签，桌面端保持原样。 | 2026-12-02 |
-| [Kyf-eng/dsh-cacheline](https://github.com/Kyf-eng/dsh-cacheline) | 提示词缓存编译器：定位破坏 KV 缓存的前缀元凶，附防丢失静默心跳引擎。 | 2026-12-03 |
+| [charlie-captain/dsh-feishu-bot](https://github.com/charlie-captain/dsh-feishu-bot) | 飞书 / Lark 远程控制 DSH：会话管理、动态状态卡片、审批与提问交互、文件收发，WebSocket 长连接免公网回调。 | 2026-12-04 |
+| [PaysNatal/dsh-paddleOCR-local](https://github.com/PaysNatal/dsh-paddleOCR-local) | 本地隐私 OCR：PaddleOCR-VL GGUF 一键下载模型，工具加设置页，离线识别不出本机。 | 2026-12-04 |
+| [Potato-AI0815/dsh-living-memory-mcp](https://github.com/Potato-AI0815/dsh-living-memory-mcp) | 零依赖 SQLite 记忆 MCP 桥：DSH、Claude Code、Codex、Cursor 共享一份会话记忆。 | 2026-12-04 |
+| [jiaosenvip/dsh-im](https://github.com/jiaosenvip/dsh-im) | 把微信和企业微信接进 DSH：在聊天里直接与 agent 对话，配置页支持扫码登录与默认模型。 | 2026-12-04 |
+| [pilot1992/dsh-ascii-art](https://github.com/pilot1992/dsh-ascii-art) | ASCII 艺术工作室：图像/视频转字符画，GUI 字符网格编辑器，附可模仿的素材库。 | 2026-12-04 |
+| [Morpho0610/dsh-bilibili](https://github.com/Morpho0610/dsh-bilibili) | 扫码登录 B 站后由 agent 代理操作：点赞、评论、关注，会话内一句话完成。 | 2026-12-02 |
+| [feiwenyu07/knowledge-network](https://github.com/feiwenyu07/knowledge-network) | 把 DSH 会话画成可缩放的对话知识网络：右栏面板插件，话题与追问一目了然。 | 2026-12-04 |
+| [TheoiNabiy/godot-docs-dsh-plugin](https://github.com/TheoiNabiy/godot-docs-dsh-plugin) | 本地 Godot 官方文档离线工具链：排序搜索、类/成员/枚举查询，按项目真实引擎版本做 API 校验。 | 2026-10-16 |
 
 ## 📣 作者自荐
 
@@ -393,7 +393,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-04，全量目录收录 **32904** 个仓库、**42** 种主要语言；其中 **30288** 个声明了许可证，**32532** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-04，全量目录收录 **33146** 个仓库、**42** 种主要语言；其中 **30519** 个声明了许可证，**32772** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

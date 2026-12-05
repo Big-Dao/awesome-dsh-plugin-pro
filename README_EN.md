@@ -46,48 +46,48 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-04 the catalog lists **32,904** verified repositories. Here is the shape of it:
+As of 2026-12-04 the catalog lists **33,146** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 32904))
-    UI and experience · 8182
+  root((DSH ecosystem 33146))
+    UI and experience · 8248
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 5499
+    Agents automation workflows · 5535
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 5222
+    Developer tools · 5253
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 3619
+    Utilities and more · 3641
       Files and encodings
       Format conversion
-    Knowledge and research · 2265
+    Knowledge and research · 2284
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2236
+    Design media and vision · 2255
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
-    Integrations and sharing · 1924
+    Integrations and sharing · 1949
       Chat import and sharing
       Remote access
       IM and external integrations
-    Ecosystem and resources · 1790
+    Ecosystem and resources · 1797
       Plugin markets and registries
       Skill libraries and plugin managers
       Templates and scaffolds
-    Web and browser · 1127
+    Web and browser · 1132
       Browser bridge and page control
       Web search with citations
       Archiving and web forensics
-    Multi-agent orchestration · 1040
+    Multi-agent orchestration · 1052
       Subagents and orchestration boards
       Fleets and agent teams
       Role division and acceptance checks
@@ -355,14 +355,14 @@ Community popularity by stars, from the 2026-12-04 snapshot. Repositories riding
 Screened recent projects, updated from time to time:
 
 | Project | Description | Created |
-| [HITM-L/dsh-embedded-browser-next](https://github.com/HITM-L/dsh-embedded-browser-next) | A browser living inside DSH: one tab per session, 26 page tools, with sidebar, floating-window and real-window human takeover. | 2026-12-02 |
-| [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) | Turn one sentence into a narrated video rendered on your own machine: storyboard-first direction, offline voice-over and music, MP4 and Jianying export. | 2026-11-25 |
-| [oxmumu3/dot-memory](https://github.com/oxmumu3/dot-memory) | A local shared memory bus across DSH, Claude Code, Codex and more: Stop Hooks capture progress automatically, MCP retrieves on demand. | 2026-11-25 |
-| [AiLunSin/dsh-swarm](https://github.com/AiLunSin/dsh-swarm) | A controlled agent swarm: task market, worktree isolation, review gates and a three-level token budget. | 2026-11-13 |
-| [Tong-yu-ha/dsh-phone-host](https://github.com/Tong-yu-ha/dsh-phone-host) | A native Android WebView shell plus a desktop reverse-proxy bridge: desktop-grade DSH in your pocket, discovered over Tailscale or LAN. | 2026-12-02 |
-| [Cyberbolt/dsh-iphone-mirroring](https://github.com/Cyberbolt/dsh-iphone-mirroring) | Let DSH drive your iPhone through iPhone Mirroring: screenshots, taps and typing, guided by in-app health checks. | 2026-11-30 |
-| [jamesZrc/dsh-mobile-wechat](https://github.com/jamesZrc/dsh-mobile-wechat) | A native layout for narrow phone screens: chat list, tasks, skills and usage tabs — the desktop UI stays untouched. | 2026-12-02 |
-| [Kyf-eng/dsh-cacheline](https://github.com/Kyf-eng/dsh-cacheline) | A prompt-cache compiler: X-ray the prefix that busts your KV cache, with an anti-loss silent keepalive engine. | 2026-12-03 |
+| [charlie-captain/dsh-feishu-bot](https://github.com/charlie-captain/dsh-feishu-bot) | Drive DSH from Feishu / Lark: session management, live status cards, approvals and Q&A, file exchange — a WebSocket long connection, no public callback service. | 2026-12-04 |
+| [PaysNatal/dsh-paddleOCR-local](https://github.com/PaysNatal/dsh-paddleOCR-local) | Local, private OCR: one-click PaddleOCR-VL GGUF model download, agent tools plus a settings page — nothing leaves your machine. | 2026-12-04 |
+| [Potato-AI0815/dsh-living-memory-mcp](https://github.com/Potato-AI0815/dsh-living-memory-mcp) | A zero-dependency SQLite memory MCP bridge: DSH, Claude Code, Codex and Cursor share one session memory. | 2026-12-04 |
+| [jiaosenvip/dsh-im](https://github.com/jiaosenvip/dsh-im) | Bring WeChat and WeCom into DSH: talk to the agent right in the chat, with QR login and default model in a settings page. | 2026-12-04 |
+| [pilot1992/dsh-ascii-art](https://github.com/pilot1992/dsh-ascii-art) | An ASCII art studio: image/video to character art, an in-GUI character-grid editor, and a material library the agent can imitate. | 2026-12-04 |
+| [Morpho0610/dsh-bilibili](https://github.com/Morpho0610/dsh-bilibili) | Scan to log into Bilibili, then let the agent act for you: like, comment and follow from one sentence in the session. | 2026-12-02 |
+| [feiwenyu07/knowledge-network](https://github.com/feiwenyu07/knowledge-network) | Render DSH sessions as a zoomable conversation knowledge network: a right-sidebar panel where topics and follow-ups stay visible. | 2026-12-04 |
+| [TheoiNabiy/godot-docs-dsh-plugin](https://github.com/TheoiNabiy/godot-docs-dsh-plugin) | Offline official Godot documentation as agent tools: ranked search, class/member/enum lookup, and API checks against the engine version your project really uses. | 2026-10-16 |
 
 ## 📣 Author showcase
 
@@ -393,7 +393,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-04, the catalog lists **32,904** repositories across **42** primary languages; **30,288** declare a license and **32,532** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-04, the catalog lists **33,146** repositories across **42** primary languages; **30,519** declare a license and **32,772** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

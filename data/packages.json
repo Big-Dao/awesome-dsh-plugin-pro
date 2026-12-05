@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "entries": {
     "00080000/dsh-project-memory": {
       "packages": [
@@ -95002,19 +95002,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "aembers/dsh-first-party": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/AEmbers/dsh-first-party",
-          "source": "github:AEmbers/dsh-first-party",
-          "command": "dsh plugin --profile desktop add \"github:AEmbers/dsh-first-party\""
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
     "iimaguest/dsh-sandbox-escalation-guard": {
       "packages": [
         {
@@ -117874,19 +117861,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "ilovecnxx/dsh-camera": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/ilovecnxx/dsh-camera",
-          "source": "github:ilovecnxx/dsh-camera",
-          "command": "dsh plugin --profile web add 'github:ilovecnxx/dsh-camera'"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
     "yuanming-11/more-than-7s": {
       "packages": [
         {
@@ -139890,19 +139864,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "shattradingle/dsh-mobile-ui": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/shattradingle/dsh-mobile-ui",
-          "source": "github:shattradingle/dsh-mobile-ui",
-          "command": "dsh plugin --profile web add github:shattradingle/dsh-mobile-ui"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
     "yanmoren/dsh-whale-letter": {
       "packages": [
         {
@@ -159595,20 +159556,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "having5548/dsh-backup": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "@having5548/dsh-backup",
-          "source": "npm:@having5548/dsh-backup",
-          "command": "dsh plugin --profile web add @having5548/dsh-backup"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
     "weibaohui/dsh-fireworks": {
       "packages": [
         {
@@ -163041,20 +162988,6 @@
           "install": "dsh-tavily-cxykyw",
           "source": "npm:dsh-tavily-cxykyw",
           "command": "dsh plugin --profile web add dsh-tavily-cxykyw"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
-    "j62268781-alt/dsh-hindsight-bank-router": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "@j62268781-alt/dsh-hindsight-bank-router",
-          "source": "npm:@j62268781-alt/dsh-hindsight-bank-router",
-          "command": "dsh plugin --profile desktop add @j62268781-alt/dsh-hindsight-bank-router"
         }
       ],
       "status": "readme-verified",
@@ -182058,20 +181991,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "psyduck25/dsh-session-manager": {
-      "packages": [
-        {
-          "profile": "default",
-          "install": "@psyduck25/dsh-session-manager",
-          "source": "npm:@psyduck25/dsh-session-manager",
-          "command": "dsh plugin add @psyduck25/dsh-session-manager"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
     "a961282799-crypto/dsh-island-go": {
       "packages": [
         {
@@ -197511,15 +197430,6 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "README 文档化 npm 名 @meteor-system/dsh-codegraph，registry 404（corpus sweep 2026-11-21 核验）；发布后可恢复 npm 映射。"
-    },
-    "hldz-top/dsh_story_weaver": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "README 文档化 npm 名 dsh-story-weaver，registry 404（corpus sweep 2026-11-21 核验）；发布后可恢复 npm 映射。"
     },
     "yunxiyang/dsh-loop-continue": {
       "packages": [],
@@ -227846,20 +227756,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "littlechenliya/dsh-superagent": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "@xiangyixie/dsh-superagent",
-          "source": "npm:@xiangyixie/dsh-superagent",
-          "command": "dsh plugin --profile web add @xiangyixie/dsh-superagent@0.24.0"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
     "gcs-zhn/mol4agent": {
       "packages": [
         {
@@ -239705,20 +239601,6 @@
       "status": "repo-fallback",
       "verified_date": "2026-11-22",
       "verified_via": "manifest@package.json (npm repository match) @main",
-      "verified_by": "ci-auto"
-    },
-    "jimliu/open-artifact": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-open-artifact",
-          "command": "dsh plugin --profile web add dsh-open-artifact",
-          "install": "dsh-open-artifact"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-22",
-      "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
     "theplannerivan/planners-form": {
@@ -261913,20 +261795,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "aembers/dsh-adjudication": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:aembers/dsh-adjudication",
-          "command": "dsh plugin --profile web add github:aembers/dsh-adjudication",
-          "install": "https://github.com/aembers/dsh-adjudication"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-11-29",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "aeolusjack/d01-suite": {
       "packages": [
         {
@@ -281563,20 +281431,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "chenxy-dev/dsh-web-remote": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:ChenXY-dev/dsh-web-remote",
-          "install": "https://github.com/ChenXY-dev/dsh-web-remote",
-          "command": "dsh plugin --profile web add github:ChenXY-dev/dsh-web-remote"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-17",
-      "verified_via": "README + Git commit",
-      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
-    },
     "rinmoe404/dsh-cot-translation-reader": {
       "packages": [
         {
@@ -286791,6 +286645,265 @@
       "status": "readme-verified",
       "verified_date": "2026-12-04",
       "verified_via": "README + npm registry"
+    },
+    "chenxy-dev/dsh-palm-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ChenXY-dev/dsh-palm-plugin",
+          "install": "https://github.com/ChenXY-dev/dsh-palm-plugin",
+          "command": "dsh plugin --profile web add github:ChenXY-dev/dsh-palm-plugin"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-17",
+      "verified_via": "README + Git commit",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "rushxai/dsh-camera": {
+      "packages": [
+        {
+          "profile": "web",
+          "install": "https://github.com/rushxai/dsh-camera",
+          "source": "github:rushxai/dsh-camera",
+          "command": "dsh plugin --profile web add 'github:rushxai/dsh-camera'"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "README@main"
+    },
+    "ceruleancode/dsh-backup": {
+      "packages": [
+        {
+          "profile": "web",
+          "install": "@having5548/dsh-backup",
+          "source": "npm:@having5548/dsh-backup",
+          "command": "dsh plugin --profile web add @having5548/dsh-backup"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "miopsyduck/dsh-session-manager": {
+      "packages": [
+        {
+          "profile": "default",
+          "install": "@psyduck25/dsh-session-manager",
+          "source": "npm:@psyduck25/dsh-session-manager",
+          "command": "dsh plugin add @psyduck25/dsh-session-manager"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "openartifactsai/open-artifacts": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-open-artifact",
+          "command": "dsh plugin --profile web add dsh-open-artifact",
+          "install": "dsh-open-artifact"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-22",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "littlechenliya/teamlead": {
+      "packages": [
+        {
+          "profile": "web",
+          "install": "@xiangyixie/teamlead",
+          "source": "npm:@xiangyixie/teamlead",
+          "command": "dsh plugin --profile web add @xiangyixie/teamlead"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "review",
+      "verified_by": "review",
+      "note": "上游更名 dsh-superagent → teamlead，npm 包 @xiangyixie/dsh-superagent 已 deprecated 并指向 @xiangyixie/teamlead；按无版本钉口径记录。"
+    },
+    "hldz-top/dsh-story-weaver": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "install": "dsh-story-weaver",
+          "source": "npm:dsh-story-weaver",
+          "command": "dsh plugin --profile desktop add dsh-story-weaver"
+        },
+        {
+          "profile": "web",
+          "install": "dsh-story-weaver",
+          "source": "npm:dsh-story-weaver",
+          "command": "dsh plugin --profile web add dsh-story-weaver"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "README@main + npm registry (0.8.5)",
+      "verified_by": "review",
+      "note": "原 manual 备注所记 npm 名 dsh-story-weaver 已于上游发布（此前 registry 404），恢复 npm 映射。"
+    },
+    "thujry/harnessams": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "README 文档化 npm 套件（dsh-harnessams 等）但声明 v0.1.0 尚未发布，安装暂走 dev-mount；发布后可恢复 npm 映射。"
+    },
+    "lsr911/diagram-kit": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "README 仅文档化本地目录安装：dsh plugin install ./diagram-kit/plugin（先 git clone）。"
+    },
+    "tasteroid/dsh-email-automation": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "从 Release 手动下载 tgz 后：dsh plugin --profile desktop add file:<下载位置>/dsh-mail-plugin-0.4.0.tgz"
+    },
+    "asxy040608/dsh-paper-shelf": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "Plugins → Add plugin 选 plugin/ 目录，或 plugin_manager install_bundle 指向 plugin/ 绝对路径；另需 pip install pypdf。"
+    },
+    "garyli24/agent-teams-workbench": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "从 Release 下载 tgz 后本地路径安装：dsh plugin --profile desktop add ./gary-dsh-agent-teams-1.0.0.tgz"
+    },
+    "gutianshuo/qianghua-wenjian-xiezuo": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "pwsh preset/install.ps1 基于 standard preset 复制出新 preset 并追加插件行，本地安装流程。"
+    },
+    "hany-php/dsh-arabic-english-ui-switcher": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "在 DSH 内逐包 plugin_manager install_bundle 本地目录：packages/dsh-arabic-locale、packages/dsh-rtl-layout，然后 Ctrl+R 重载。"
+    },
+    "happythealf/dsh-task-progress": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "plugin_manager install_bundle，target 指向本地 plugin/ 目录（含 cordis.patch.yml Host 行）。"
+    },
+    "heiioagain/dsh-wechat-notify": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "git clone 后运行 install.ps1 / install.sh，装入 $DSH_HOME/skills/wechat-notify（作为 DSH 技能）。"
+    },
+    "hh719509125/deepseek_harness_plugin": {
+      "packages": [
+        {
+          "profile": "default",
+          "source": "github:hh719509125/deepseek_harness_plugin#path:/github-connector",
+          "command": "dsh plugin add github:hh719509125/deepseek_harness_plugin#path:/github-connector",
+          "install": "https://github.com/hh719509125/deepseek_harness_plugin#path:/github-connector"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "hiber2007/dsh-document-writer": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "本地源码安装：npm install 后 node bin/docwrite.mjs mode install --profile dsh-tui（Desktop 走 bundle）。"
+    },
+    "hlwzm/memory-star": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "右键 install.ps1 一键安装（零依赖 Python 3.9+）；DSH 插件形态见 docs/DSH.md 本地挂载。"
+    },
+    "hoshino910/remi": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "源码构建：pnpm install 后本地挂载，未发布 npm/github 安装目标。"
+    },
+    "hy-sde/dsh-graph": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@hy-sde-org/dsh-graph-host",
+          "command": "dsh plugin --profile web add @hy-sde-org/dsh-graph-host",
+          "install": "@hy-sde-org/dsh-graph-host"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "hy-sde/dsh-orchestration-policy": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "npm 依赖形态（无 bundle 行）：pnpm add @hy-sde-org/dsh-orchestration-policy；README 明示 dsh plugin add 不适用。"
+    },
+    "hzsfn/dsh-qq-bot": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "把仓库放进 profile 目录（如 ~/.dsh/profiles/desktop/qq-bot-plugin/），在 cordis.patch.yml 注册（模板见 cordis.patch.example.yml）后重启。"
     }
   }
 }

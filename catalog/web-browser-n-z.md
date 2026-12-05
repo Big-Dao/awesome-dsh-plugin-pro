@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **493**
+- 本册收录 / Entries in this volume: **495**
 - 快照日期 / Snapshot date: **2026-12-04 UTC**
-- 最近人工复核 / Last review merge: **2026-12-04**
+- 最近人工复核 / Last review merge: **2026-12-05**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -392,6 +392,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [VinciBeans/dsh-web-search-anysearch](https://github.com/VinciBeans/dsh-web-search-anysearch) | AnySearch-backed WebSearchProvider for DeepSeek Harness (dsh): switch web_search between the official DeepSeek search endpoint and AnySearch from a Plugins settings card. | TypeScript | 0 | MIT | 2026-10-30 |
 | [vmaoserver/dsh-html-host-panel](https://github.com/vmaoserver/dsh-html-host-panel) | DeepSeek Harness plugin: browse HTML pages hosted on pages.vmao.top from a left sidebar panel; new pages are published through the html_host_publish agent tool. | JavaScript | 0 | MIT | 2026-11-25 |
 | [w384/clinkai-dsh-web-search-fallback](https://github.com/w384/clinkai-dsh-web-search-fallback) | DeepSeek Harness plugin: SearXNG-first web search with automatic fallback to the built-in DeepSeek search | JavaScript | 0 | MIT | 2026-10-01 |
+| [w3c0929/dsh-web-search-tavily](https://github.com/w3c0929/dsh-web-search-tavily) | Tavily web search provider for DeepSeek Harness: registers the "tavily" backend for web_search — one REST call per search, no model turn and no DeepSeek balance — plus a Plugins page to store the API key. | JavaScript | 0 | MIT | 2026-12-04 |
 | [WA2124184/dsh-ai-trends-digest](https://github.com/WA2124184/dsh-ai-trends-digest) | DSH 插件：具身智能与 AI 大模型趋势日报（零依赖多源聚合，输出 Markdown/HTML） | JavaScript | 0 | MIT | 2026-11-12 |
 | [WalterYOO/dsh-web-search-yuanbao](https://github.com/WalterYOO/dsh-web-search-yuanbao) | Tencent Yuanbao Search provider plugin for the DeepSeek Harness web capability seam (ctx.web) | TypeScript | 0 | MIT | 2026-11-12 |
 | [Wandering233/dsh-keyless-search](https://github.com/Wandering233/dsh-keyless-search) | 免 API key 的多引擎搜索 provider for DeepSeek Harness (ctx.web)：真实浏览器 Google + 国际版 Bing + 中文 Bing，带代理自动探测、语言感知与浏览器空闲回收 | JavaScript | 0 | MIT | 2026-09-14 |
@@ -448,6 +449,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [xinstart-1/dsh-search-fusion](https://github.com/xinstart-1/dsh-search-fusion) | Multi-engine search fusion for DeepSeek Harness: lazy fusion, fallback, query cache, custom JSON/MCP engines (Tavily preset). | JavaScript | 0 | MIT | 2026-11-12 |
 | [XIXI-Got/web-visual-editor](https://github.com/XIXI-Got/web-visual-editor) | Edit the page you already have: tweak text, styles, spacing and layout in place, let AI change only what you select, and write changes back to source. DSH plugin + standalone workbench. MIT. | JavaScript | 0 | MIT | 2026-11-12 |
 | [xkzm123/dsh-browser-bridge](https://github.com/xkzm123/dsh-browser-bridge) | Drive your already-running Edge/Chrome from a DeepSeek Harness session — no restart, no CDP. UIA + SendInput + userscript bridge. | PowerShell | 0 | MIT | 2026-11-03 |
+| [xliang834/suno-compose-skill](https://github.com/xliang834/suno-compose-skill) | Suno 实操经验技能（DSH 插件 + 普通 skill）：文生歌 / cover / remix / Extend / Replace Section 与常见坑；附 AGENTS 协作契约与能力台账，供多人、多 agent 共同补全。 \| Suno operation know-how as a DSH bundle &amp; plain skill, with an AGENTS collaboration contract and a capability ledger for multi-agent completion. | JavaScript | 0 | MIT | 2026-12-04 |
 | [XPQHyue/dsh-web-split](https://github.com/XPQHyue/dsh-web-split) | DeepSeek 免费网页版分屏插件：本地反向代理 + DSH 内 iframe 面板，不打断当前任务。\| DeepSeek web split: local reverse proxy + in-DSH iframe panel. | JavaScript | 0 | MIT | 2026-08-17 |
 | [xuanyinmu/DshWebSearch](https://github.com/xuanyinmu/DshWebSearch) | use tavily for web_search | JavaScript | 0 | MIT | 2026-08-14 |
 | [Xumi0920/dsh-browser-harness](https://github.com/Xumi0920/dsh-browser-harness) | Native DSH browser_* tools in TypeScript on a zero-dependency CDP core; drives any logged-in Chromium-based browser and groups harness-created tabs per task. | TypeScript | 0 | MIT | 2026-11-04 |

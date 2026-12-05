@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -457,6 +457,14 @@
     "fengshaoa/dsh-skills-fengshaoa": {
       "reason": "纯技能包：skills.sh 分发（npx skills add fengshaoA/dsh-skills-fengshaoA），无 dsh bundle 安装路径",
       "date": "2026-12-04"
+    },
+    "dshfast/dshfast": {
+      "reason": "SaaS boilerplate/scaffold built on DSH — not an installable plugin, no install target",
+      "date": "2026-12-05"
+    },
+    "jaffe2718/s1cap": {
+      "reason": "research prototype (M1 observation mode), no published install path",
+      "date": "2026-12-05"
     }
   }
 }

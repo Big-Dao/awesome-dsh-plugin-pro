@@ -12,6 +12,13 @@ import { buildEntry, categoryForRepo, cleanText, marketBlockedRepoNames, TEXT_LI
 import { packagesBlockFor } from './market-wire.mjs'
 
 const localized = (value) => (typeof value === 'string' ? value : '')
+const ADDED_DAY_PATTERN = /^\d{4}-\d{2}-\d{2}$/
+
+function approvedDayOf(value) {
+  if (typeof value !== 'string') return ''
+  const day = value.trim().slice(0, 10)
+  return ADDED_DAY_PATTERN.test(day) ? day : ''
+}
 
 // The wire status of one row's install target: a paste-ready command target,
 // a hand-written manual note, or nothing at all (catalog-only).
@@ -80,12 +87,18 @@ export function buildSafeMarketCatalog(state, packages, index, report, indexRaw,
     }
   }
   const marketBlocked = marketBlockedRepoNames(state.curated)
+  const approvedAtByRepo = new Map()
+  for (const [slug, value] of Object.entries(state.approved ?? {})) {
+    const day = approvedDayOf(value)
+    if (day !== '') approvedAtByRepo.set(slug.toLowerCase(), day)
+  }
   const entries = []
   for (const repo of catalogRepositories(state)) {
     const key = repo.full_name.toLowerCase()
     if (marketBlocked.has(key)) continue
     const record = mappings.get(key)
     const plugin = pluginsByRepo.get(key)
+    const addedAt = approvedAtByRepo.get(key) ?? ''
     const row = buildEntry(repo, categoryForRepo(state.curated, repo))
     const categoryTitle = index.metadata?.categories?.[row.category]?.title
     const titleZh = plugin?.titleZh || plugin?.titleEn || ''
@@ -104,6 +117,7 @@ export function buildSafeMarketCatalog(state, packages, index, report, indexRaw,
       ...(titleZh ? { title_zh: titleZh } : {}),
       ...(titleEn ? { title_en: titleEn } : {}),
       ...(plugin?.descriptionEn ? { description_en: cleanText(plugin.descriptionEn, TEXT_LIMITS.description) } : {}),
+      ...(addedAt !== '' ? { added_at: addedAt } : {}),
       install_status: installStatusOf(record),
       category_zh: categoryTitle?.zh || row.category_zh,
       category_en: categoryTitle?.en || row.category_en,
@@ -156,6 +170,8 @@ export function buildCompactMarketCatalog(catalog) {
       c: idx,
     }
     if (row.pushed_at) compact.p = row.pushed_at.slice(0, 10)
+    const addedAt = approvedDayOf(row.added_at)
+    if (addedAt !== '') compact.a = addedAt
     if (row.language) compact.l = row.language
     if (row.license) compact.lic = row.license
     if (row.default_branch && row.default_branch !== 'main') compact.b = row.default_branch

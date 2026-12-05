@@ -60,12 +60,19 @@ test('delivery applies every market exclusion and preserves subscription order',
   assert.ok(catalog.entries.some(row => row.icon), 'repository cards borrow their published plugin icon when available')
   assert.ok(catalog.entries.every(row => Number.isInteger(row.id)), 'schema-3 rows keep their repository id')
 
+  const approvedByLower = new Map(
+    Object.entries(state.approved).map(([slug, date]) => [slug.toLowerCase(), String(date).trim().slice(0, 10)]),
+  )
+  assert.ok(catalog.entries.every(row => /^\d{4}-\d{2}-\d{2}$/.test(row.added_at ?? '') && row.added_at === approvedByLower.get(row.full_name.toLowerCase())),
+    'schema 3 carries validated added_at matching data/approved.json')
+
   // Verify schema-4 compact projection stays lossless and dramatically smaller.
   const compact = buildCompactMarketCatalog(catalog)
   assert.equal(compact.schema_version, 4)
   assert.equal(compact.entries.length, catalog.entries.length)
   assert.ok(compact.category_table.length > 0)
   assert.equal(compact.entries[0].n, catalog.entries[0].full_name)
+  assert.ok(compact.entries.every((row, i) => row.a === catalog.entries[i].added_at), 'schema 4 preserves added_at as compact key a')
   assert.ok(compact.entries.every(row => row.icon === undefined && row.keywords === undefined), 'schema 4 leaves icons/keywords on subscription.plugins only')
   assert.ok(Buffer.byteLength(JSON.stringify(compact)) < Buffer.byteLength(JSON.stringify(catalog)) * 0.8)
 })

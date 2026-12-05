@@ -22,6 +22,9 @@ const [catalog, state, indexBytes] = await Promise.all([
   readFile(new URL('../data/dsh-market-index.json', import.meta.url)).then((buffer) => buffer.byteLength).catch(() => 0),
 ]);
 const approved = new Set(Object.keys(state.approved).map((key) => key.toLowerCase()));
+const approvedDates = new Map(
+  Object.entries(state.approved).map(([key, value]) => [key.toLowerCase(), typeof value === 'string' ? value.trim().slice(0, 10) : '']),
+);
 const blocked = marketBlockedRepoNames(state.curated);
 const excluded = new Set(Object.keys(state.curated.excluded_repos || {}).map((key) => key.toLowerCase()));
 const excludedIds = new Set(
@@ -88,6 +91,12 @@ for (const [index, row] of catalog.entries.entries()) {
   if (seen.has(lower)) errors.push(`${where}: duplicate repository ${row.full_name}`);
   seen.add(lower);
   if (!approved.has(lower)) errors.push(`${where}: "${row.full_name}" is not in data/approved.json — the market is review-gated`);
+  else {
+    const expectedAddedAt = approvedDates.get(lower) ?? '';
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(row.added_at ?? '')) || row.added_at !== expectedAddedAt) {
+      errors.push(`${where}: added_at ${JSON.stringify(row.added_at)} disagrees with data/approved.json (${JSON.stringify(expectedAddedAt)})`);
+    }
+  }
   if (excluded.has(lower)) errors.push(`${where}: "${row.full_name}" is in curated.json excluded_repos`);
   if (blocked.has(lower)) errors.push(`${where}: "${row.full_name}" is on a market exclusion list (market_exclusions / self)`);
   const repoId = row.id ?? snapshotIdsBySlug.get(lower);
@@ -140,6 +149,13 @@ if (!Array.isArray(compactCatalog.category_table) || compactCatalog.category_tab
 }
 if (compactCatalog.entries.length !== catalog.entries.length) {
   errors.push(`compact catalog entries (${compactCatalog.entries.length}) disagree with schema-3 entries (${catalog.entries.length})`);
+} else {
+  for (let i = 0; i < catalog.entries.length; i += 1) {
+    if (compactCatalog.entries[i].a !== catalog.entries[i].added_at) {
+      errors.push(`compact entries[${i}].a (${JSON.stringify(compactCatalog.entries[i].a)}) disagrees with schema-3 added_at (${JSON.stringify(catalog.entries[i].added_at)})`);
+      break;
+    }
+  }
 }
 
 // The CDN serves each file uncompressed to its per-file cap (jsDelivr is

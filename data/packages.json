@@ -11682,26 +11682,6 @@
         "移动到工作区"
       ]
     },
-    "stijnus/dsh-prompt-optimizer": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "dsh-prompt-rewrite",
-          "source": "npm:dsh-prompt-rewrite",
-          "command": "dsh plugin --profile web add dsh-prompt-rewrite"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-10-26",
-      "verified_via": "README@main + npm registry (npm name dsh-prompt-rewrite@0.2.3, repo dsh-prompt-optimizer)",
-      "tasks": [
-        "prompt optimizer",
-        "rewrite prompt",
-        "prompt engineering",
-        "提示词优化",
-        "提示词改写"
-      ]
-    },
     "stijnus/dsh-workspace-status": {
       "packages": [
         {
@@ -259193,15 +259173,6 @@
       "verified_date": "2026-11-29",
       "verified_via": "README@HEAD"
     },
-    "morning-start/dsh-code-toolkit": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-12-02",
-      "verified_via": "README.md",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "克隆仓库后，按 README 在目标 DSH profile 的插件管理中安装仓库本地目录，随后重启宿主。"
-    },
     "morning-start/dsh-magpie-creator": {
       "packages": [],
       "status": "readme-verified",
@@ -284876,20 +284847,6 @@
       "verified_via": "README + Git commit",
       "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
     },
-    "qwqbig/dsh-chaoxing": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:QwQBiG/dsh-chaoxing",
-          "install": "https://github.com/QwQBiG/dsh-chaoxing",
-          "command": "dsh plugin --profile web add github:QwQBiG/dsh-chaoxing"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-04",
-      "verified_via": "manifest@fa733169fd44",
-      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
-    },
     "shi6-k/dsh-qq-song": {
       "packages": [
         {
@@ -286904,6 +286861,49 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "把仓库放进 profile 目录（如 ~/.dsh/profiles/desktop/qq-bot-plugin/），在 cordis.patch.yml 注册（模板见 cordis.patch.example.yml）后重启。"
+    },
+    "stijnus/dsh-prompt-rewrite": {
+      "packages": [
+        {
+          "profile": "web",
+          "install": "dsh-prompt-rewrite",
+          "source": "npm:dsh-prompt-rewrite",
+          "command": "dsh plugin --profile web add dsh-prompt-rewrite"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-10-26",
+      "verified_via": "README@main + npm registry (npm name dsh-prompt-rewrite@0.2.3, repo dsh-prompt-optimizer)",
+      "tasks": [
+        "prompt optimizer",
+        "rewrite prompt",
+        "prompt engineering",
+        "提示词优化",
+        "提示词改写"
+      ]
+    },
+    "qwqbig/dsh-quiz": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:QwQBiG/dsh-quiz",
+          "install": "https://github.com/QwQBiG/dsh-quiz",
+          "command": "dsh plugin --profile web add github:QwQBiG/dsh-quiz"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-04",
+      "verified_via": "manifest@fa733169fd44",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "morning-start/sonata": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-02",
+      "verified_via": "README.md",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后，按 README 在目标 DSH profile 的插件管理中安装仓库本地目录，随后重启宿主。"
     }
   }
 }

@@ -13955,7 +13955,6 @@
     "Sth32/dsh-vscode-workspace-launcher": "developer-tools",
     "Stijnus/dsh-ds-ponytail": "agents-workflows",
     "Stijnus/dsh-mcp-overview": "developer-tools",
-    "Stijnus/dsh-prompt-optimizer": "agents-workflows",
     "StillQuery/hgdb_monitor": "developer-tools",
     "stimQQ/dshplugins": "ecosystem-resources",
     "StockMCP-net/dsh-stockmcp": "utilities",
@@ -19988,7 +19987,6 @@
     "zhilincom/dsh-plugin-bulk-update": "ecosystem-resources",
     "zj6511235/dsh-model-usage": "ui-experience",
     "TengJiao33/skillnet-dsh": "ecosystem-resources",
-    "halcyon6669/dsh-offline-market": "ecosystem-resources",
     "sweetpoints/dsh-blender-plugin": "media-vision",
     "xingcha-lab/dsh-market-next": "ecosystem-resources",
     "yidasanqian/dsh-mac-intel-desktop": "ecosystem-resources",
@@ -20078,7 +20076,6 @@
     "qxingyshu/dsh-client-ui-sidebrowser": "web-browser",
     "qxingyshu/dsh-draft-attachments-persist": "ui-experience",
     "qxingyshu/dsh-mcskin-artist": "media-vision",
-    "qwqbig/dsh-chaoxing": "web-browser",
     "rsln-creator/dsh-focus-island": "ui-experience",
     "rabbitwakuwaku/dsh-session-actively": "ui-experience",
     "rickt34/dsh-session-palette": "ui-experience",
@@ -20186,7 +20183,6 @@
     "monta-6969/dsh-composite-preset": "multi-agents",
     "monta-6969/dsh-freecad-draft": "media-vision",
     "monta-6969/dsh-session-path-export": "utilities",
-    "morning-start/dsh-code-toolkit": "developer-tools",
     "morning-start/dsh-magpie-creator": "ecosystem-resources",
     "morning-start/dsh-myteam": "multi-agents",
     "niuniu-869/no-longer-formatting-more": "utilities",
@@ -21264,7 +21260,6 @@
     "Coldwings/dsh-quire": "ui-experience",
     "crrvx/dsh-transcript-zoom": "ui-experience",
     "cuoduidui/capability-guard": "agents-workflows",
-    "cuoduidui/dsh-plugin-capability-manager": "agents-workflows",
     "danielwf8726/dsh-bili-vix": "utilities",
     "dingzy53/dsh-plugin-chat-mode": "ui-experience",
     "doubleLLL3/dsh-awesome-workspace-ux": "ui-experience",
@@ -21575,7 +21570,6 @@
     "codeloki15/deepseek_SCP": "integrations-sharing",
     "comoror/dsh-lights": "ui-experience",
     "crg64st5y6-beep/dsh-chajian-ch": "utilities",
-    "cyc-uxt/dsh-ghost-completion-modular": "ui-experience",
     "danlinyu/MantaMeter": "ui-experience",
     "dcoupe/dsh-weknora-kb": "knowledge-research",
     "dong-victor/dsh-better-sidebar-starter": "developer-tools",
@@ -21696,7 +21690,13 @@
     "zjx3494346061/fish-economy": "utilities",
     "zjy365/dsh-douyin-open-cli": "integrations-sharing",
     "zy12342/usage-widget": "ui-experience",
-    "zzAbel/dsh-lighthouse-expert": "integrations-sharing"
+    "zzAbel/dsh-lighthouse-expert": "integrations-sharing",
+    "Stijnus/dsh-prompt-rewrite": "agents-workflows",
+    "halcyon6669/dsh-plugin-manager": "ecosystem-resources",
+    "QwQBiG/dsh-quiz": "web-browser",
+    "morning-start/sonata": "developer-tools",
+    "cuoduidui/dsh-capability-trimmer": "agents-workflows",
+    "cyc-uxt/super-vibe-bot": "ui-experience"
   },
   "description_overrides": {
     "43456-awa/dsh-notepad": "钉在 DeepSeek Harness Web GUI 的常驻记事本插件，可拖动、可固定。",
@@ -22707,7 +22707,6 @@
     "dake6767/dsh-phalanx": "Kept out of the star board: a desktop shell/standalone app, not an installable DSH plugin. Stays in the catalog.",
     "zj6511235/dsh-skill-manager": "Kept out of the star board: a plugin market/store — the market cannot include another market. Stays in the catalog.",
     "TengJiao33/skillnet-dsh": "the market cannot include another market — 内置「发现与安装」面板检索 SkillNet 目录并安装/更新技能（宿主内技能商城）",
-    "halcyon6669/dsh-offline-market": "the market cannot include another market — 离线插件市场：本地 tgz 安装/更新/卸载与来源管理",
     "sweetpoints/dsh-blender-plugin": "the market cannot include another market — Blender 工具束之外同仓发布插件市场索引 market.json 供 Discover 加源安装（内置插件市场的插件）",
     "xingcha-lab/dsh-market-next": "the market cannot include another market — 插件市场面板：浏览/搜索/装卸 dsh.so 约 3.3 万条索引并向官方 Discover 写入自定义索引源",
     "yidasanqian/dsh-mac-intel-desktop": "桌面分发信封：非官方 Intel Mac（x86_64）DMG 构建分发 + curl 自更新脚本 + LaunchAgent，应用本体无 dsh plugin 安装路径（仓内 plugin/ 仅为更新渠道 UI 小插件）",
@@ -22747,7 +22746,8 @@
     "Alexliwenhao/ai-shell-desktop": "Kept out of the star board: an independent Electron desktop shell hosting the DSH agent with a built-in plugin market; stays in the catalog.",
     "lfchen2017/dsh-github-market": "Kept out of the star board: a plugin market / store / directory — the market cannot include another market. Stays in the catalog.",
     "lanshi17/dsh-pi": "Kept out of the star board: an independent terminal launcher/frontend hosting the DSH agent (port of the former official terminal), not an in-host plugin; stays in the catalog.",
-    "vibeinging/dsh-neigong": "Kept out of the star board: an enterprise private AI platform — Go server + Electron desktop client with a bundled neigong-market plugin store; no installable DSH plugin form. Stays in the catalog."
+    "vibeinging/dsh-neigong": "Kept out of the star board: an enterprise private AI platform — Go server + Electron desktop client with a bundled neigong-market plugin store; no installable DSH plugin form. Stays in the catalog.",
+    "halcyon6669/dsh-plugin-manager": "the market cannot include another market — 离线插件市场：本地 tgz 安装/更新/卸载与来源管理"
   },
   "excluded_repos": {
     "01men/CDPP": "Not a DSH plugin — a cross-border document-processing platform repo (no README, no DSH install path).",
@@ -25446,7 +25446,6 @@
     "dake6767/dsh-phalanx": "desktop client/standalone app, not an installable DSH plugin",
     "zj6511235/dsh-skill-manager": "the market cannot include another market",
     "TengJiao33/skillnet-dsh": "the market cannot include another market — 内置「发现与安装」面板检索 SkillNet 目录并安装/更新技能（宿主内技能商城）",
-    "halcyon6669/dsh-offline-market": "the market cannot include another market — 离线插件市场：本地 tgz 安装/更新/卸载与来源管理",
     "sweetpoints/dsh-blender-plugin": "the market cannot include another market — Blender 工具束之外同仓发布插件市场索引 market.json 供 Discover 加源安装（内置插件市场的插件）",
     "xingcha-lab/dsh-market-next": "the market cannot include another market — 插件市场面板：浏览/搜索/装卸 dsh.so 约 3.3 万条索引并向官方 Discover 写入自定义索引源",
     "yidasanqian/dsh-mac-intel-desktop": "桌面分发信封：非官方 Intel Mac（x86_64）DMG 构建分发 + curl 自更新脚本 + LaunchAgent，应用本体无 dsh plugin 安装路径（仓内 plugin/ 仅为更新渠道 UI 小插件）",
@@ -25491,9 +25490,21 @@
     "Alexliwenhao/ai-shell-desktop": "A desktop shell hosting the agent with a built-in plugin market — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
     "lfchen2017/dsh-github-market": "A DSH plugin market browsing GitHub topic dsh-plugin with one-click install — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
     "lanshi17/dsh-pi": "Not an in-host plugin — an independent terminal launcher/frontend hosting the DSH agent; stays in the catalog and leaderboard, excluded from the downstream market.",
-    "vibeinging/dsh-neigong": "An enterprise private AI platform (Go server + Electron desktop client) with a bundled plugin market — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market."
+    "vibeinging/dsh-neigong": "An enterprise private AI platform (Go server + Electron desktop client) with a bundled plugin market — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
+    "halcyon6669/dsh-plugin-manager": "the market cannot include another market — 离线插件市场：本地 tgz 安装/更新/卸载与来源管理"
   },
-  "updated_at": "2026-12-05",
+  "updated_at": {
+    "0": "2",
+    "1": "0",
+    "2": "2",
+    "3": "6",
+    "4": "-",
+    "5": "1",
+    "6": "2",
+    "7": "-",
+    "8": "0",
+    "9": "5"
+  },
   "selection_metadata": {
     "01float01/dsh-remote": {
       "s": "在局域网内起一个带密码与 TLS 的网关，让手机平板浏览器直接访问本机 DSH Web 界面并自动切换手机版布局",
@@ -31666,16 +31677,6 @@
         "lint"
       ]
     },
-    "qwqbig/dsh-chaoxing": {
-      "s": "读取学习通作业整页题目，用当前会话模型作答并真实点击填空，回读校验后停在提交前，绝不代点提交",
-      "k": [
-        "学习通",
-        "超星",
-        "答题",
-        "浏览器自动化",
-        "chaoxing"
-      ]
-    },
     "rsln-creator/dsh-focus-island": {
       "s": "右上角灵动岛计时面板：被动停留计时、到点暖色提醒与严格模式遮罩，附 CPU/GPU/内存/温度读数",
       "k": [
@@ -32815,17 +32816,6 @@
         "Markdown",
         "剪贴板",
         "export"
-      ]
-    },
-    "morning-start/dsh-code-toolkit": {
-      "s": "五条代码质量命令：审查并修复、保功能简化、隐私清理、caption 循环台账与 PUA 纪律注入",
-      "k": [
-        "代码审查",
-        "code review",
-        "简化",
-        "脱敏",
-        "PUA",
-        "命令"
       ]
     },
     "morning-start/dsh-magpie-creator": {
@@ -43268,15 +43258,6 @@
         "跨 harness"
       ]
     },
-    "cuoduidui/dsh-plugin-capability-manager": {
-      "s": "能力管理面板：审计并裁剪模型可见的技能与 MCP 工具，随时恢复",
-      "k": [
-        "能力管理",
-        "技能裁剪",
-        "mcp 工具",
-        "面板"
-      ]
-    },
     "danielwf8726/dsh-bili-vix": {
       "s": "聚合 B 站财经 UP 视频计算散户恐贪情绪指数，本地 SQLite 存储曲线",
       "k": [
@@ -46211,17 +46192,6 @@
         "annotated"
       ]
     },
-    "cyc-uxt/dsh-ghost-completion-modular": {
-      "s": "输入框 Copilot 式幽灵补全：本地词库即时命中、模型整句预测与回合后三条下一步建议，TAB 接受，隐私范围明示",
-      "k": [
-        "补全",
-        "ghost text",
-        "自动完成",
-        "输入增强",
-        "Copilot",
-        "词库"
-      ]
-    },
     "danlinyu/mantameter": {
       "s": "用量浮坞：显示今日估算花费与各 provider 余额额度，展开看一轮里各模型花费明细，含子代理调用与 30 天趋势",
       "k": [
@@ -47625,6 +47595,47 @@
         "白板",
         "导出",
         "Open Artifact"
+      ]
+    },
+    "QwQBiG/dsh-quiz": {
+      "s": "读取学习通作业整页题目，用当前会话模型作答并真实点击填空，回读校验后停在提交前，绝不代点提交",
+      "k": [
+        "学习通",
+        "超星",
+        "答题",
+        "浏览器自动化",
+        "chaoxing"
+      ]
+    },
+    "morning-start/sonata": {
+      "s": "五条代码质量命令：审查并修复、保功能简化、隐私清理、caption 循环台账与 PUA 纪律注入",
+      "k": [
+        "代码审查",
+        "code review",
+        "简化",
+        "脱敏",
+        "PUA",
+        "命令"
+      ]
+    },
+    "cuoduidui/dsh-capability-trimmer": {
+      "s": "能力管理面板：审计并裁剪模型可见的技能与 MCP 工具，随时恢复",
+      "k": [
+        "能力管理",
+        "技能裁剪",
+        "mcp 工具",
+        "面板"
+      ]
+    },
+    "cyc-uxt/super-vibe-bot": {
+      "s": "输入框 Copilot 式幽灵补全：本地词库即时命中、模型整句预测与回合后三条下一步建议，TAB 接受，隐私范围明示",
+      "k": [
+        "补全",
+        "ghost text",
+        "自动完成",
+        "输入增强",
+        "Copilot",
+        "词库"
       ]
     }
   }

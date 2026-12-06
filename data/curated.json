@@ -1,5 +1,6 @@
 {
   "retained_without_topic": {
+    "58catmiao/dsh-sciwork": 1416950630,
     "FuRongJun-1999/dsh-memory": 1334211162,
     "JerryLiu369/agent-web-search": 1340504349,
     "NakamuraIA/dsh-plugin-speech": 1368599887
@@ -18383,7 +18384,6 @@
     "lovexbanshee/dsh-fleet": "integrations-sharing",
     "yangbobo2021/relay-dsh-plugin-monitor-process": "utilities",
     "ijry/deepseek-harness-desktop-ultra": "ui-experience",
-    "echan684/dsh-web-verify-panel": "web-browser",
     "zhm20001/dsh-diary": "utilities",
     "catheadowl/dsh-extras": "ecosystem-resources",
     "kaerf15/dsh-plus": "ui-experience",

@@ -369,7 +369,6 @@ mindmap
 插件作者按 [CONTRIBUTING](./CONTRIBUTING.md#作者自荐--self-promotion) 规范自行提交的推荐位：**不经编辑部审核，也不代表质量或安全背书**，安装前请自行评估（见下方「使用与安全」）。本区最多保留 30 条，区满后先进先出；条目若被上方[精选推荐](#-精选推荐)收录，会从本区移除、不占名额。首页只展示**最近 10 条**，完整列表见 [SHOWCASE.md](./SHOWCASE.md)。
 
 <!-- dsh:showcase:start -->
-- **[AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare)**（[@lijiaqi-AI-Product-Manager](https://github.com/lijiaqi-AI-Product-Manager) · 2026-11-04）— 鲸挑细选 AgentCompare：在 DSH Desktop/Web 主对话中比较 2–4 版回答、文件或网页；中英双语，同步主对话上下文，保留选择理由并审查采用。 [界面与演示](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/blob/main/docs/storefront-gallery.md)
 - **[BloomTutor](https://github.com/Li-Evan/BloomTutor)**（[@Li-Evan](https://github.com/Li-Evan) · 2026-11-16）— 一对一 AI 导师 Skill 包：bloom-tutor 先写学习大纲，再在工作区每次写一篇 Markdown 课文，下一篇按你标的 ??? 和反馈来调整；另带六个 learn-* 学习方法 Skill。
 - **[dsh-isolation-gate](https://github.com/huanlin-labs/dsh-isolation-gate)**（[@huanlin-labs](https://github.com/huanlin-labs) · 2026-11-19）— 给 DSH 加一层目录门禁：把盘符和目录按「禁 / 只读 / 可读写删」分级，AI 每次读取、写入或删除前先过闸，越权操作直接被拒，每个决定都留审计日志。
 - **[dsh-xiaomi-tts](https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts)**（[@ppy-web](https://github.com/ppy-web) · 2026-11-20）— 音色工坊：为 DSH 添加小米 MiMo、豆包 Seed、BreezeBlue、DeepSeek 与浏览器语音，支持接入外部供应商与本地语音模型；提供文本过滤、实时流式朗读、音频历史试听与下载、可选 UI 音效及宿主事件播报，并开放客户端、宿主、Agent 与 HTTP 联动接口，已对接桌宠、QQ Bot、AI Passport 与小说听书。npm 包：`dsh-xiaomi-tts`。
@@ -379,6 +378,7 @@ mindmap
 - **[dsh-agent-roster](https://github.com/dsh-agent-roster/dsh-agent-roster)**（[@dsh-agent-roster](https://github.com/dsh-agent-roster) · 2026-11-27）— 把多 Agent 团队写成可评审、可版本化的档案文件：每个成员的人设、模型与工具边界定义在 `roster.yaml` 里，建团前后都能核对真正跑起来的团队（逐字段比 `team.json`，「漂移 / 被覆盖 / 无证据」三档分开报）；跑偏了可以把运行值回写档案或整队换代，队长人设是活文件、每步重读。适合团队一多就没人记得清「谁用什么模型、边界是什么」的场景；npm 包 `@stofone/dsh-agent-roster`。
 - **[dsh-plugin-vibefather](https://github.com/liyupi/vibefather)**（[@liyupi](https://github.com/liyupi) · 2026-11-26）— 为 DSH 接入 VibeFather 网站模板库：同时挂载远程 MCP 服务（6 个只读工具：search_templates / get_template / get_prompt / get_design_md / list_tags / get_source，无需 API Key）与内置 Agent Skill，直接检索并按原版提示词和 DESIGN.md 构建 320+ 原创网站模板；npm：`dsh-plugin-vibefather`。
 - **[dsh-deepcanary](https://github.com/Oscar-Williams/dsh-deepcanary)**（[@Oscar-Williams](https://github.com/Oscar-Williams) · 2026-12-01）— 面向 DeepSeek Harness 的原生任务收件箱、实时 SSE 通知与离席 Webhook 提醒插件：按 C0–C3 区分阻塞审批/提问、连续工具失败与常规动态，接入原生主面板、底栏快速预览抽屉、侧边栏会话状态点与右键菜单，支持 IANA 时区免打扰、每小时打断预算，以及向飞书/钉钉/企业微信/Bark/ntfy/通用 JSON 延迟推送脱敏元数据；全本地隐私边界，npm 包：dsh-deepcanary。
+- **[dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote)**（[@KyoMio](https://github.com/KyoMio) · 2026-12-06）— 面向 DeepSeek Harness 的免公网 IP 手机远程控制 PWA 与多机加密互联插件（支持官方托管网关、Docker 自建开源网关 `gateway-server` 及自建反代直连）：触控打磨的手机 PWA 支持 Web Push 提醒与 7 天免重登，Peer 模式通过 `zr-net://` 邀请链实现局域网直连、UDP STUN 打洞与 X25519 + AES-256-GCM 盲转发兜底，桌面侧边栏可接管最多 8 台主机与 `dsh-better-sidebar` 等插件面板，MIT 开源，npm 包：`dsh-zen-remote`，文档：[zen-remote.com](https://zen-remote.com/)。
 <!-- dsh:showcase:end -->
 
 [查看全部 30 条自荐 →](./SHOWCASE.md)

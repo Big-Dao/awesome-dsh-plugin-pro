@@ -1,200 +1,215 @@
 {
-  "generated_at": "2026-12-05T22:29:41.668Z",
+  "generated_at": "2026-12-06T22:29:04.709Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
-  "carried_forward": 27,
+  "carried_forward": 29,
   "applied": [],
   "review": [
     {
-      "slug": "499596849-jpg/arcdream-hub",
-      "stars": 15,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "astrakhantseva/skills",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "jmctsh/dsh-ui-desktop-pet",
+      "slug": "d3m3nk0/dsh-pet-ru",
       "stars": 1,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "jonah791/dsh-agent-evolve",
+      "slug": "liyangyu001-hue/dsh-work",
       "stars": 1,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "jonah791/dsh-agent-llm-retry",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "jonah791/dsh-agent-skill-forge",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "jonah791/dsh-agent-telegram",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "jonah791/dsh-agent-webops",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "jonah791/dsh-anima-tags",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "jonah791/dsh-clyan",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "jonah791/dsh-comfyui",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "jonah791/dsh-freelance-radar",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "jonah791/dsh-life-core",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "jonah791/dsh-prompt-defense",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add link:<工作区>/self-plugins/dsh-prompt-defense",
-      "candidates": []
-    },
-    {
-      "slug": "jonah791/dsh-red-team",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "jonah791/dsh-session-eject",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "jonah791/dsh-tool-wsl",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "joshua05100413-cmd/dsh-AcidCore-plugins",
+      "slug": "lnuxe/dsh-plugins",
       "stars": 1,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "JUST-MX/claude-dsh-bridge",
+      "slug": "lo2589/knowledge_database",
       "stars": 1,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "Kcx520/dsh-plugins",
+      "slug": "Loner1024/deepseek-harness-sdk-rs",
       "stars": 1,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "kinglhy2006/dsh-crt-theme",
-      "stars": 1,
-      "reason": "README unreachable on main",
-      "hint": ""
-    },
-    {
-      "slug": "kolezka/claude-performance-analyzer",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin add file:/absolute/path/to/claude-performance-analyzer/dsh . To see what it registers without touching a profile, run bun x claude-plugin-dsh@0.2.0 inspect /absolute/path/to/claude-performa",
-      "candidates": []
-    },
-    {
-      "slug": "kolezka/self-improvement-loop",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "l-da-da/credit-board",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile web add \"$env:LOCALAPPDATA\\credit-board\\plugin\"",
-      "candidates": []
-    },
-    {
-      "slug": "LeeX852/dsh-plugins",
+      "slug": "Luislariosss/PLUGIN-DSH-WORKER",
       "stars": 1,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "linxsy-code/dsh-plugin-window-input",
+      "slug": "lwx071001/dsh-account-meter",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "lwx071001/dsh-mobile-console",
       "stars": 1,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "littlemosquito123/reportgem-global-research",
+      "slug": "m-f-vip/ugi-font",
       "stars": 1,
-      "reason": "unsupported source url:git+https://github.com/littlemosquito123/reportgem-global-research.git#path:/dsh-plugin; no package.json",
-      "hint": "dsh plugin --profile web add \"git+https://github.com/littlemosquito123/reportgem-global-research.git#path:/dsh-plugin\"",
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "MajidAsghariTabrizi/credence",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "MakerFlyFly/DSH-better-activity",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile web add /path/to/dsh-better-activity-0.2.0.tgz",
+      "candidates": []
+    },
+    {
+      "slug": "maskshell/solidforge-dsh",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "matrix1001/dsh-application-harness",
+      "stars": 1,
+      "reason": "unsupported source url:https://github.com/matrix1001/dsh-application-harness/releases/download/v0.1.3/matrix1001-dsh-application-harness-0.1.3.tgz; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile application-harness add https://github.com/matrix1001/dsh-application-harness/releases/download/v0.1.3/matrix1001-dsh-application-harness-0.1.3.tgz",
       "candidates": [
-        "url:git+https://github.com/littlemosquito123/reportgem-global-research.git#path:/dsh-plugin"
+        "url:https://github.com/matrix1001/dsh-application-harness/releases/download/v0.1.3/matrix1001-dsh-application-harness-0.1.3.tgz"
       ]
+    },
+    {
+      "slug": "mbj733/dsh-subagent-mcp",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Meqjn-Ousapva/pyforai-dsh-plugin",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile web add /absolute/path/to/<repo>/dsh-plugin ，",
+      "candidates": []
+    },
+    {
+      "slug": "mikuniemo/dsh-skill-router",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Miles22ui/dsh-prompt-hone",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "mingger77/project-learning-helper",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Mizumic/driftmon",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "MmMmaru/dsh-vscode-sidebar",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Momojie-S/deepseek-harness-101",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile web add <目录> ）。",
+      "candidates": []
+    },
+    {
+      "slug": "Mooling0602/awesome-mooling-dsh-plugins",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Myng-i/dsh-trae-agent-team",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "nanbujiwanfeng/deepseek-harness-translation",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "niushuanan/dsh-whale-girl",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "NokorinNishikino/kidai-plugin-remote",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Ol1iv3r/ps5-recorder",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "ORIOW/xparse-bridge",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "phoenixlucky/chrome-mcp-bridge-2026-skill",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
     }
   ]
 }

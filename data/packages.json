@@ -291431,6 +291431,4571 @@
       "verified_date": "2026-11-19",
       "verified_via": "manifest@d60429f6e61c",
       "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "fanqi89/dsh-safe-anything": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:Fanqi89/dsh-safe-anything",
+          "command": "dsh plugin --profile desktop add github:Fanqi89/dsh-safe-anything",
+          "install": "https://github.com/Fanqi89/dsh-safe-anything"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "zjzmisaka/dsh-meeting": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:zjzmisaka/dsh-meeting",
+          "command": "dsh plugin --profile web add github:zjzmisaka/dsh-meeting",
+          "install": "https://github.com/zjzmisaka/dsh-meeting"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "laurent928/dsh-thinking-guard": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:laurent928/dsh-thinking-guard",
+          "command": "dsh plugin --profile web add github:laurent928/dsh-thinking-guard",
+          "install": "https://github.com/laurent928/dsh-thinking-guard"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @master",
+      "verified_by": "ci-auto"
+    },
+    "hdsddd/dsh-finance-media-desk": {
+      "packages": [
+        {
+          "profile": "default",
+          "source": "npm:dsh-finance-media-desk",
+          "command": "dsh plugin add dsh-finance-media-desk",
+          "install": "dsh-finance-media-desk"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "jclikegoodtea/dsh-agent-preset-codex": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:dsh-agent-preset-codex",
+          "command": "dsh plugin --profile desktop add dsh-agent-preset-codex",
+          "install": "dsh-agent-preset-codex"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "souvc/dsh-privacy": {
+      "packages": [
+        {
+          "profile": "default",
+          "source": "github:souvc/dsh-privacy",
+          "command": "dsh plugin add github:souvc/dsh-privacy",
+          "install": "https://github.com/souvc/dsh-privacy"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "wz0xx/dsh-subagent-cleanup": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:wz0xx/dsh-subagent-cleanup",
+          "command": "dsh plugin --profile web add github:wz0xx/dsh-subagent-cleanup",
+          "install": "https://github.com/wz0xx/dsh-subagent-cleanup"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "fatfish6657/dsh-plugin-auto-trade": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:fatfish6657/dsh-plugin-auto-trade",
+          "command": "dsh plugin --profile web add github:fatfish6657/dsh-plugin-auto-trade",
+          "install": "https://github.com/fatfish6657/dsh-plugin-auto-trade"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "herdeny/dsh-quickfind": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:herdeny/dsh-quickfind",
+          "command": "dsh plugin --profile web add github:herdeny/dsh-quickfind",
+          "install": "https://github.com/herdeny/dsh-quickfind"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "hgrh6268-lgtm/dsh-native-video": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:hgrh6268-lgtm/dsh-native-video",
+          "command": "dsh plugin --profile web add github:hgrh6268-lgtm/dsh-native-video",
+          "install": "https://github.com/hgrh6268-lgtm/dsh-native-video"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "railgun20001/dsh-persona-modes": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-persona-modes",
+          "command": "dsh plugin --profile web add dsh-persona-modes",
+          "install": "dsh-persona-modes"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @master",
+      "verified_by": "ci-auto"
+    },
+    "tianmengsky/dsh-desktop-watchdog": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:tianmengsky/dsh-desktop-watchdog",
+          "command": "dsh plugin --profile desktop add github:tianmengsky/dsh-desktop-watchdog",
+          "install": "https://github.com/tianmengsky/dsh-desktop-watchdog"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "toushou-114514/dsh-duckai-free": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:toushou-114514/dsh-duckai-free",
+          "command": "dsh plugin --profile web add github:toushou-114514/dsh-duckai-free",
+          "install": "https://github.com/toushou-114514/dsh-duckai-free"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "wangshouyong/dsh-taskbearing": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-taskbearing",
+          "command": "dsh plugin --profile web add dsh-taskbearing",
+          "install": "dsh-taskbearing"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "xiaobaga281/dsh-ink-splash": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-ink-splash",
+          "command": "dsh plugin --profile web add dsh-ink-splash",
+          "install": "dsh-ink-splash"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "xiaomol444/ugc-asset-search-dsh-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:xiaomol444/ugc-asset-search-dsh-plugin",
+          "command": "dsh plugin --profile web add github:xiaomol444/ugc-asset-search-dsh-plugin",
+          "install": "https://github.com/xiaomol444/ugc-asset-search-dsh-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "yukre/dsh-session-api": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:yukre/dsh-session-api",
+          "command": "dsh plugin --profile web add github:yukre/dsh-session-api",
+          "install": "https://github.com/yukre/dsh-session-api"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "1225455808/dsh-ctf-preset": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:1225455808/dsh-ctf-preset",
+          "command": "dsh plugin --profile desktop add github:1225455808/dsh-ctf-preset",
+          "install": "https://github.com/1225455808/dsh-ctf-preset"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "199084/dsh-overclock-preset": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:199084/dsh-overclock-preset",
+          "command": "dsh plugin --profile web add github:199084/dsh-overclock-preset",
+          "install": "https://github.com/199084/dsh-overclock-preset"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "9host-bot/dsh-qianfan": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:9host-bot/dsh-qianfan",
+          "command": "dsh plugin --profile web add github:9host-bot/dsh-qianfan",
+          "install": "https://github.com/9host-bot/dsh-qianfan"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "alvenstar/dsh-voice": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alvenstar/dsh-voice",
+          "command": "dsh plugin --profile web add github:alvenstar/dsh-voice",
+          "install": "https://github.com/alvenstar/dsh-voice"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "awaker-ote/readingspace-dsh": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:awaker-ote/readingspace-dsh",
+          "command": "dsh plugin --profile web add github:awaker-ote/readingspace-dsh",
+          "install": "https://github.com/awaker-ote/readingspace-dsh"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "chener0121/dsh-cad-export": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:chener0121/dsh-cad-export",
+          "command": "dsh plugin --profile web add github:chener0121/dsh-cad-export",
+          "install": "https://github.com/chener0121/dsh-cad-export"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "cocop1l0t/dsh-resource-monitor": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:cocop1l0t/dsh-resource-monitor",
+          "command": "dsh plugin --profile web add github:cocop1l0t/dsh-resource-monitor",
+          "install": "https://github.com/cocop1l0t/dsh-resource-monitor"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "dake6767/dsh-excalidraw-canvas": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-excalidraw-canvas",
+          "command": "dsh plugin --profile web add dsh-excalidraw-canvas",
+          "install": "dsh-excalidraw-canvas"
+        },
+        {
+          "profile": "web",
+          "source": "github:dake6767/dsh-excalidraw-canvas",
+          "command": "dsh plugin --profile web add github:dake6767/dsh-excalidraw-canvas",
+          "install": "https://github.com/dake6767/dsh-excalidraw-canvas"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "debug-zhang/dsh-ethos": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:debug-zhang/dsh-ethos",
+          "command": "dsh plugin --profile web add github:debug-zhang/dsh-ethos",
+          "install": "https://github.com/debug-zhang/dsh-ethos"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "etc-yekong/dsh-shared-sessions": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:etc-yekong/dsh-shared-sessions",
+          "command": "dsh plugin --profile web add github:etc-yekong/dsh-shared-sessions",
+          "install": "https://github.com/etc-yekong/dsh-shared-sessions"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "feely0208/dsh-image-gallery": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@deepwhale-cn/dsh-image-gallery",
+          "command": "dsh plugin --profile web add @deepwhale-cn/dsh-image-gallery",
+          "install": "@deepwhale-cn/dsh-image-gallery"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "frederico-kluser/dsh-plugin-btw": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-btw-sidecar",
+          "command": "dsh plugin --profile web add dsh-btw-sidecar",
+          "install": "dsh-btw-sidecar"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "hzaeonai/dsh-prompt-polish": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:hzaeonai/dsh-prompt-polish",
+          "command": "dsh plugin --profile web add github:hzaeonai/dsh-prompt-polish",
+          "install": "https://github.com/hzaeonai/dsh-prompt-polish"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "icrefin/dsh-remote-access": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:icrefin/dsh-remote-access",
+          "command": "dsh plugin --profile web add github:icrefin/dsh-remote-access",
+          "install": "https://github.com/icrefin/dsh-remote-access"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "ikauann/dsh-opentunnel": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ikauann/dsh-opentunnel",
+          "command": "dsh plugin --profile web add github:ikauann/dsh-opentunnel",
+          "install": "https://github.com/ikauann/dsh-opentunnel"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "itanzhao/dsh-d365-agent": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-d365-agent",
+          "command": "dsh plugin --profile web add dsh-d365-agent",
+          "install": "dsh-d365-agent"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "jackrblack/dsh-xiaomi-air-purifier": {
+      "packages": [
+        {
+          "profile": "default",
+          "source": "github:JackRBlack/dsh-xiaomi-air-purifier",
+          "command": "dsh plugin add github:JackRBlack/dsh-xiaomi-air-purifier",
+          "install": "https://github.com/JackRBlack/dsh-xiaomi-air-purifier"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "kamisangk/dsh-sync": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:kamisangk/dsh-sync",
+          "command": "dsh plugin --profile web add github:kamisangk/dsh-sync",
+          "install": "https://github.com/kamisangk/dsh-sync"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "kunchiang/dsh-kit-forecast": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:kunchiang/dsh-kit-forecast",
+          "command": "dsh plugin --profile web add github:kunchiang/dsh-kit-forecast",
+          "install": "https://github.com/kunchiang/dsh-kit-forecast"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "l0li0n/dsh-tool-video-watermark": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:l0li0n/dsh-tool-video-watermark",
+          "command": "dsh plugin --profile web add github:l0li0n/dsh-tool-video-watermark",
+          "install": "https://github.com/l0li0n/dsh-tool-video-watermark"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "lanbr-dg/dsh-peak-price": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:LanBR-DG/dsh-peak-price",
+          "command": "dsh plugin --profile desktop add github:LanBR-DG/dsh-peak-price",
+          "install": "https://github.com/LanBR-DG/dsh-peak-price"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "liuhange789/dsh-patient-education": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@liuhange/dsh-patient-education",
+          "command": "dsh plugin --profile web add @liuhange/dsh-patient-education",
+          "install": "@liuhange/dsh-patient-education"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "liuhongxumaritime/dsh-hifleet-mcp": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:liuhongxumaritime/dsh-hifleet-mcp",
+          "command": "dsh plugin --profile web add github:liuhongxumaritime/dsh-hifleet-mcp",
+          "install": "https://github.com/liuhongxumaritime/dsh-hifleet-mcp"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "liuhuishang/dsh-five-session-evolution": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:liuhuishang/dsh-five-session-evolution",
+          "command": "dsh plugin --profile web add github:liuhuishang/dsh-five-session-evolution",
+          "install": "https://github.com/liuhuishang/dsh-five-session-evolution"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "liuli-kuang/dsh-liang-feng-gu": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:liuli-kuang/dsh-liang-feng-gu",
+          "command": "dsh plugin --profile web add github:liuli-kuang/dsh-liang-feng-gu",
+          "install": "https://github.com/liuli-kuang/dsh-liang-feng-gu"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "liuyuxuan6666/dsh-tally": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:liuyuxuan6666/dsh-tally",
+          "command": "dsh plugin --profile web add github:liuyuxuan6666/dsh-tally",
+          "install": "https://github.com/liuyuxuan6666/dsh-tally"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "liweidonvee/dsh-preset-library": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:liweidonvee/dsh-preset-library",
+          "command": "dsh plugin --profile web add github:liweidonvee/dsh-preset-library",
+          "install": "https://github.com/liweidonvee/dsh-preset-library"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "liweidonvee/dsh-prompt-presets": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:liweidonvee/dsh-prompt-presets",
+          "command": "dsh plugin --profile web add github:liweidonvee/dsh-prompt-presets",
+          "install": "https://github.com/liweidonvee/dsh-prompt-presets"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "ljh-snow/dsh-tool-slack": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@libai168/dsh-tool-slack",
+          "command": "dsh plugin --profile web add @libai168/dsh-tool-slack",
+          "install": "@libai168/dsh-tool-slack"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "ljwzhaoxiaoniu/dlr": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-tsm-agent",
+          "command": "dsh plugin --profile web add dsh-tsm-agent",
+          "install": "dsh-tsm-agent"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @2.0",
+      "verified_by": "ci-auto"
+    },
+    "lldois/dsh-jev": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:lldois/dsh-jev",
+          "command": "dsh plugin --profile web add github:lldois/dsh-jev",
+          "install": "https://github.com/lldois/dsh-jev"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "lmx494/dsh-memory-domains": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:dsh-memory-domains",
+          "command": "dsh plugin --profile desktop add dsh-memory-domains",
+          "install": "dsh-memory-domains"
+        },
+        {
+          "profile": "desktop",
+          "source": "github:lmx494/dsh-memory-domains",
+          "command": "dsh plugin --profile desktop add github:lmx494/dsh-memory-domains",
+          "install": "https://github.com/lmx494/dsh-memory-domains"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "logandoo/vibeweaver-dsh": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:logandoo/vibeweaver-dsh",
+          "command": "dsh plugin --profile web add github:logandoo/vibeweaver-dsh",
+          "install": "https://github.com/logandoo/vibeweaver-dsh"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "longhao666666/dsh-element-context": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:longhao666666/dsh-element-context",
+          "command": "dsh plugin --profile web add github:longhao666666/dsh-element-context",
+          "install": "https://github.com/longhao666666/dsh-element-context"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "longmozhiyuan/dsh-session-delete-menu": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:longmozhiyuan/dsh-session-delete-menu",
+          "command": "dsh plugin --profile web add github:longmozhiyuan/dsh-session-delete-menu",
+          "install": "https://github.com/longmozhiyuan/dsh-session-delete-menu"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "loud404/dsh-burp-mcp": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:loud404/dsh-burp-mcp",
+          "command": "dsh plugin --profile web add github:loud404/dsh-burp-mcp",
+          "install": "https://github.com/loud404/dsh-burp-mcp"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "loveelysiafh/dsh-subjkit": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:loveelysiafh/dsh-subjkit",
+          "command": "dsh plugin --profile web add github:loveelysiafh/dsh-subjkit",
+          "install": "https://github.com/loveelysiafh/dsh-subjkit"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "lsit27/dsh-ad-manage": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:lsit27/dsh-ad-manage",
+          "command": "dsh plugin --profile web add github:lsit27/dsh-ad-manage",
+          "install": "https://github.com/lsit27/dsh-ad-manage"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "lsit27/dsh-footer-buttons": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:lsit27/dsh-footer-buttons",
+          "command": "dsh plugin --profile web add github:lsit27/dsh-footer-buttons",
+          "install": "https://github.com/lsit27/dsh-footer-buttons"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "lsit27/dsh-link": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:lsit27/dsh-link",
+          "command": "dsh plugin --profile web add github:lsit27/dsh-link",
+          "install": "https://github.com/lsit27/dsh-link"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "lucas07814-hub/dsh-pet-guardian-dragon": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:lucas07814-hub/dsh-pet-guardian-dragon",
+          "command": "dsh plugin --profile web add github:lucas07814-hub/dsh-pet-guardian-dragon",
+          "install": "https://github.com/lucas07814-hub/dsh-pet-guardian-dragon"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "luonianxin/dsh-mcp-studio": {
+      "packages": [
+        {
+          "profile": "default",
+          "source": "github:luonianxin/dsh-mcp-studio",
+          "command": "dsh plugin add github:luonianxin/dsh-mcp-studio",
+          "install": "https://github.com/luonianxin/dsh-mcp-studio"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "luosedebai/luo-dsh001-restart": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:luosedebai/luo-dsh001-restart",
+          "command": "dsh plugin --profile web add github:luosedebai/luo-dsh001-restart",
+          "install": "https://github.com/luosedebai/luo-dsh001-restart"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "luosedebai/luo-dsh002-notify": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:luosedebai/luo-dsh002-notify",
+          "command": "dsh plugin --profile web add github:luosedebai/luo-dsh002-notify",
+          "install": "https://github.com/luosedebai/luo-dsh002-notify"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "lxycwdmgs/dsh-embedded-browser-next": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-embedded-browser-next",
+          "command": "dsh plugin --profile web add dsh-embedded-browser-next",
+          "install": "dsh-embedded-browser-next"
+        },
+        {
+          "profile": "web",
+          "source": "github:LXYCWDMGS/dsh-embedded-browser-next",
+          "command": "dsh plugin --profile web add github:LXYCWDMGS/dsh-embedded-browser-next",
+          "install": "https://github.com/LXYCWDMGS/dsh-embedded-browser-next"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "lyla-e/dsh-aliyun-coupon": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:lyla-e/dsh-aliyun-coupon",
+          "command": "dsh plugin --profile web add github:lyla-e/dsh-aliyun-coupon",
+          "install": "https://github.com/lyla-e/dsh-aliyun-coupon"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "lzhhhhc/arknights-flavor-theme": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:lzhhhhc/arknights-flavor-theme",
+          "command": "dsh plugin --profile web add github:lzhhhhc/arknights-flavor-theme",
+          "install": "https://github.com/lzhhhhc/arknights-flavor-theme"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "magicsweepy/blue-archive-theme": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:magicsweepy/blue-archive-theme",
+          "command": "dsh plugin --profile web add github:magicsweepy/blue-archive-theme",
+          "install": "https://github.com/magicsweepy/blue-archive-theme"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "manoloremiddi/dsh-adaptive-reasoning": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:manoloremiddi/dsh-adaptive-reasoning",
+          "command": "dsh plugin --profile web add github:manoloremiddi/dsh-adaptive-reasoning",
+          "install": "https://github.com/manoloremiddi/dsh-adaptive-reasoning"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "mantou-kaya/dsh-voice-input": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:mantou-kaya/dsh-voice-input",
+          "command": "dsh plugin --profile web add github:mantou-kaya/dsh-voice-input",
+          "install": "https://github.com/mantou-kaya/dsh-voice-input"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "maqianyuezzz/dsh-painted-realm": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:dsh-painted-realm",
+          "command": "dsh plugin --profile desktop add dsh-painted-realm",
+          "install": "dsh-painted-realm"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "markyangkp/dsh-intelligence-ui": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:markyangkp/dsh-intelligence-ui",
+          "command": "dsh plugin --profile web add github:markyangkp/dsh-intelligence-ui",
+          "install": "https://github.com/markyangkp/dsh-intelligence-ui"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "marquez807/dsh-experience-memory": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:marquez807/dsh-experience-memory",
+          "command": "dsh plugin --profile web add github:marquez807/dsh-experience-memory",
+          "install": "https://github.com/marquez807/dsh-experience-memory"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "marsma-101/dsh-trae-connect": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:marsma-101/dsh-trae-connect",
+          "command": "dsh plugin --profile web add github:marsma-101/dsh-trae-connect",
+          "install": "https://github.com/marsma-101/dsh-trae-connect"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "maruizewudi/dsh-chatbox-compat": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:maruizewudi/dsh-chatbox-compat",
+          "command": "dsh plugin --profile web add github:maruizewudi/dsh-chatbox-compat",
+          "install": "https://github.com/maruizewudi/dsh-chatbox-compat"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "marushirudonato/dsh-process-manager": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:marushirudonato/dsh-process-manager",
+          "command": "dsh plugin --profile web add github:marushirudonato/dsh-process-manager",
+          "install": "https://github.com/marushirudonato/dsh-process-manager"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "massif-01/dsh-auracap": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:massif-01/dsh-auracap",
+          "command": "dsh plugin --profile web add github:massif-01/dsh-auracap",
+          "install": "https://github.com/massif-01/dsh-auracap"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "master-chai/dsh-cyber-dept": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:master-chai/dsh-cyber-dept",
+          "command": "dsh plugin --profile web add github:master-chai/dsh-cyber-dept",
+          "install": "https://github.com/master-chai/dsh-cyber-dept"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "meat-daemon-404/dsh-cost-overlay": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:meat-daemon-404/dsh-cost-overlay",
+          "command": "dsh plugin --profile web add github:meat-daemon-404/dsh-cost-overlay",
+          "install": "https://github.com/meat-daemon-404/dsh-cost-overlay"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @master",
+      "verified_by": "ci-auto"
+    },
+    "mehmetoguzderin/ud-agent-skill-mcp-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@mehmetoguzderin/ud-agent-skill-mcp-plugin",
+          "command": "dsh plugin --profile web add @mehmetoguzderin/ud-agent-skill-mcp-plugin",
+          "install": "@mehmetoguzderin/ud-agent-skill-mcp-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "memerybeauty/aggregate-reconcile": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:memerybeauty/aggregate-reconcile",
+          "command": "dsh plugin --profile web add github:memerybeauty/aggregate-reconcile",
+          "install": "https://github.com/memerybeauty/aggregate-reconcile"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @master",
+      "verified_by": "ci-auto"
+    },
+    "menghuanshiguang/devctl-dsh": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:menghuanshiguang/devctl-dsh",
+          "command": "dsh plugin --profile web add github:menghuanshiguang/devctl-dsh",
+          "install": "https://github.com/menghuanshiguang/devctl-dsh"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "miao-pa-si-wutao/dsh-think-strip": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:miao-pa-si-wutao/dsh-think-strip",
+          "command": "dsh plugin --profile web add github:miao-pa-si-wutao/dsh-think-strip",
+          "install": "https://github.com/miao-pa-si-wutao/dsh-think-strip"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "mikatomisaka/dsh-desktop-notify": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:mikatomisaka/dsh-desktop-notify",
+          "command": "dsh plugin --profile web add github:mikatomisaka/dsh-desktop-notify",
+          "install": "https://github.com/mikatomisaka/dsh-desktop-notify"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "mike1-huh/dsh-plugin-neural-cloud": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:mike1-huh/dsh-plugin-neural-cloud",
+          "command": "dsh plugin --profile web add github:mike1-huh/dsh-plugin-neural-cloud",
+          "install": "https://github.com/mike1-huh/dsh-plugin-neural-cloud"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "mikufan39/dsh-mikufan": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:mikufan39/dsh-mikufan",
+          "command": "dsh plugin --profile web add github:mikufan39/dsh-mikufan",
+          "install": "https://github.com/mikufan39/dsh-mikufan"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "mindtheory/opc-xuanji": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:mindtheory/opc-xuanji",
+          "command": "dsh plugin --profile web add github:mindtheory/opc-xuanji",
+          "install": "https://github.com/mindtheory/opc-xuanji"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "miu-ma/resume-grill-agent": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:miu-ma/resume-grill-agent",
+          "command": "dsh plugin --profile web add github:miu-ma/resume-grill-agent",
+          "install": "https://github.com/miu-ma/resume-grill-agent"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "mixcclf/dsh-plugin-session-spend": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:mixcclf/dsh-plugin-session-spend",
+          "command": "dsh plugin --profile web add github:mixcclf/dsh-plugin-session-spend",
+          "install": "https://github.com/mixcclf/dsh-plugin-session-spend"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "mjdack/dsh-prompt-assistant": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:mjdack/dsh-prompt-assistant",
+          "command": "dsh plugin --profile web add github:mjdack/dsh-prompt-assistant",
+          "install": "https://github.com/mjdack/dsh-prompt-assistant"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "mjw0531/dsh-ai-studio": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-ai-studio",
+          "command": "dsh plugin --profile web add dsh-ai-studio",
+          "install": "dsh-ai-studio"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "mlmlzj/dsh-reverse-skill": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:mlmlzj/dsh-reverse-skill",
+          "command": "dsh plugin --profile web add github:mlmlzj/dsh-reverse-skill",
+          "install": "https://github.com/mlmlzj/dsh-reverse-skill"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "monster-30cl/dsh-db-workspace": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:monster-30cl/dsh-db-workspace",
+          "command": "dsh plugin --profile web add github:monster-30cl/dsh-db-workspace",
+          "install": "https://github.com/monster-30cl/dsh-db-workspace"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "morewebs/edh": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:morewebs/edh",
+          "command": "dsh plugin --profile web add github:morewebs/edh",
+          "install": "https://github.com/morewebs/edh"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "morning-cml/dsh-doorman": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:morning-cml/dsh-doorman",
+          "command": "dsh plugin --profile web add github:morning-cml/dsh-doorman",
+          "install": "https://github.com/morning-cml/dsh-doorman"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "morsewayne/dsh-team-router": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-team-router",
+          "command": "dsh plugin --profile web add dsh-team-router",
+          "install": "dsh-team-router"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "mouboy/dsh-haloflux-orbit": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:mouboy/dsh-haloflux-orbit",
+          "command": "dsh plugin --profile web add github:mouboy/dsh-haloflux-orbit",
+          "install": "https://github.com/mouboy/dsh-haloflux-orbit"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "moyu-yyds666/dsh-session-token-total": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:MoYu-YYDS666/dsh-session-token-total",
+          "command": "dsh plugin --profile web add github:MoYu-YYDS666/dsh-session-token-total",
+          "install": "https://github.com/MoYu-YYDS666/dsh-session-token-total"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "mr-maojiu/dsh-account-balance": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:mr-maojiu/dsh-account-balance",
+          "command": "dsh plugin --profile web add github:mr-maojiu/dsh-account-balance",
+          "install": "https://github.com/mr-maojiu/dsh-account-balance"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "mrxublue-a11y/dsh-event-predict": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:mrxublue-a11y/dsh-event-predict",
+          "command": "dsh plugin --profile desktop add github:mrxublue-a11y/dsh-event-predict",
+          "install": "https://github.com/mrxublue-a11y/dsh-event-predict"
+        },
+        {
+          "profile": "web",
+          "source": "github:mrxublue-a11y/dsh-event-predict",
+          "command": "dsh plugin --profile web add github:mrxublue-a11y/dsh-event-predict",
+          "install": "https://github.com/mrxublue-a11y/dsh-event-predict"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "msudustin/dsh-magpie-monitor": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:msudustin/dsh-magpie-monitor",
+          "command": "dsh plugin --profile web add github:msudustin/dsh-magpie-monitor",
+          "install": "https://github.com/msudustin/dsh-magpie-monitor"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "msxqqq/dsh-unreal": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:msxqqq/dsh-unreal",
+          "command": "dsh plugin --profile web add github:msxqqq/dsh-unreal",
+          "install": "https://github.com/msxqqq/dsh-unreal"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "my-zzylearner/dsh-web-notify": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:my-zzylearner/dsh-web-notify",
+          "command": "dsh plugin --profile web add github:my-zzylearner/dsh-web-notify",
+          "install": "https://github.com/my-zzylearner/dsh-web-notify"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "mydzkj/dsh-turn-slider": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:mydzkj/dsh-turn-slider",
+          "command": "dsh plugin --profile web add github:mydzkj/dsh-turn-slider",
+          "install": "https://github.com/mydzkj/dsh-turn-slider"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "mythgreenland/dsh-local-delegate": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:mythgreenland/dsh-local-delegate",
+          "command": "dsh plugin --profile web add github:mythgreenland/dsh-local-delegate",
+          "install": "https://github.com/mythgreenland/dsh-local-delegate"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "myz968/ping-pong": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:myz968/ping-pong",
+          "command": "dsh plugin --profile web add github:myz968/ping-pong",
+          "install": "https://github.com/myz968/ping-pong"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "nanamikite/dsh-usage-center": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:nanamikite/dsh-usage-center",
+          "command": "dsh plugin --profile web add github:nanamikite/dsh-usage-center",
+          "install": "https://github.com/nanamikite/dsh-usage-center"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @master",
+      "verified_by": "ci-auto"
+    },
+    "nanamikite/dsh-webgal": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:nanamikite/dsh-webgal",
+          "command": "dsh plugin --profile web add github:nanamikite/dsh-webgal",
+          "install": "https://github.com/nanamikite/dsh-webgal"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @master",
+      "verified_by": "ci-auto"
+    },
+    "neilweixing/dsh-browser-control": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:neilweixing/dsh-browser-control",
+          "command": "dsh plugin --profile web add github:neilweixing/dsh-browser-control",
+          "install": "https://github.com/neilweixing/dsh-browser-control"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "neilweixing/dsh-jira-board": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:neilweixing/dsh-jira-board",
+          "command": "dsh plugin --profile web add github:neilweixing/dsh-jira-board",
+          "install": "https://github.com/neilweixing/dsh-jira-board"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "netbka/local-commander-plugins": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:netbka/local-commander-plugins",
+          "command": "dsh plugin --profile web add github:netbka/local-commander-plugins",
+          "install": "https://github.com/netbka/local-commander-plugins"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "neutron42-jp/dsh-btw-live": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:neutron42-jp/dsh-btw-live",
+          "command": "dsh plugin --profile web add github:neutron42-jp/dsh-btw-live",
+          "install": "https://github.com/neutron42-jp/dsh-btw-live"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "nico-zhuang/dsh-chat-file-actions": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:nico-zhuang/dsh-chat-file-actions",
+          "command": "dsh plugin --profile web add github:nico-zhuang/dsh-chat-file-actions",
+          "install": "https://github.com/nico-zhuang/dsh-chat-file-actions"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "nineberg/dsh-plugin-island": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:nineberg/dsh-plugin-island",
+          "command": "dsh plugin --profile web add github:nineberg/dsh-plugin-island",
+          "install": "https://github.com/nineberg/dsh-plugin-island"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "nineberg/dsh-plugin-stock": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:nineberg/dsh-plugin-stock",
+          "command": "dsh plugin --profile web add github:nineberg/dsh-plugin-stock",
+          "install": "https://github.com/nineberg/dsh-plugin-stock"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "niobium617/dsh-vibecode-studio": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:niobium617/dsh-vibecode-studio",
+          "command": "dsh plugin --profile web add github:niobium617/dsh-vibecode-studio",
+          "install": "https://github.com/niobium617/dsh-vibecode-studio"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "nixuejun888/dsh-plugin-session-delete": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:nixuejun888/dsh-plugin-session-delete",
+          "command": "dsh plugin --profile web add github:nixuejun888/dsh-plugin-session-delete",
+          "install": "https://github.com/nixuejun888/dsh-plugin-session-delete"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "normalaorii/dsh-plugin-lol-mayhem": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:normalaorii/dsh-plugin-lol-mayhem",
+          "command": "dsh plugin --profile web add github:normalaorii/dsh-plugin-lol-mayhem",
+          "install": "https://github.com/normalaorii/dsh-plugin-lol-mayhem"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "normalaorii/dsh-plugin-outlast": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:normalaorii/dsh-plugin-outlast",
+          "command": "dsh plugin --profile web add github:normalaorii/dsh-plugin-outlast",
+          "install": "https://github.com/normalaorii/dsh-plugin-outlast"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "normalaorii/dsh-plugin-trpg": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:normalaorii/dsh-plugin-trpg",
+          "command": "dsh plugin --profile web add github:normalaorii/dsh-plugin-trpg",
+          "install": "https://github.com/normalaorii/dsh-plugin-trpg"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "notxart/dsh-nvrun": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-nvrun",
+          "command": "dsh plugin --profile web add dsh-nvrun",
+          "install": "dsh-nvrun"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "nowhiler/dsh-notify-webhook": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-notify-webhook",
+          "command": "dsh plugin --profile web add dsh-notify-webhook",
+          "install": "dsh-notify-webhook"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "nuet9/dsh-session-categories": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:nuet9/dsh-session-categories",
+          "command": "dsh plugin --profile web add github:nuet9/dsh-session-categories",
+          "install": "https://github.com/nuet9/dsh-session-categories"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "null0xfff/dsh-bash": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:null0xfff/dsh-bash",
+          "command": "dsh plugin --profile web add github:null0xfff/dsh-bash",
+          "install": "https://github.com/null0xfff/dsh-bash"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "nvjaasouid/dsh-pending-session": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-pending-session",
+          "command": "dsh plugin --profile web add dsh-pending-session",
+          "install": "dsh-pending-session"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "nyxon-tech/dsh-persian": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:nyxon-tech/dsh-persian",
+          "command": "dsh plugin --profile web add github:nyxon-tech/dsh-persian",
+          "install": "https://github.com/nyxon-tech/dsh-persian"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "octer-ai/octer-ads-dsh": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:octer-ads-dsh",
+          "command": "dsh plugin --profile web add octer-ads-dsh",
+          "install": "octer-ads-dsh"
+        },
+        {
+          "profile": "web",
+          "source": "github:octer-ai/octer-ads-dsh",
+          "command": "dsh plugin --profile web add github:octer-ai/octer-ads-dsh",
+          "install": "https://github.com/octer-ai/octer-ads-dsh"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@master",
+      "verified_by": "ci-auto"
+    },
+    "octopustank/dsh-scratch-space": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-scratch-space",
+          "command": "dsh plugin --profile web add dsh-scratch-space",
+          "install": "dsh-scratch-space"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "ohmykreee/dsh-llm-retry-boost": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@ohmykreee/dsh-llm-retry-boost",
+          "command": "dsh plugin --profile web add @ohmykreee/dsh-llm-retry-boost",
+          "install": "@ohmykreee/dsh-llm-retry-boost"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "ohmyskyhigh/oh-my-dsh-fleet": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ohmyskyhigh/oh-my-dsh-fleet",
+          "command": "dsh plugin --profile web add github:ohmyskyhigh/oh-my-dsh-fleet --ignore-scripts",
+          "install": "https://github.com/ohmyskyhigh/oh-my-dsh-fleet"
+        },
+        {
+          "profile": "web",
+          "source": "npm:oh-my-dsh-fleet",
+          "command": "dsh plugin --profile web add --save-exact oh-my-dsh-fleet",
+          "install": "oh-my-dsh-fleet"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "oiuv/dsh-achievements": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:oiuv/dsh-achievements",
+          "command": "dsh plugin --profile web add github:oiuv/dsh-achievements",
+          "install": "https://github.com/oiuv/dsh-achievements"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "oldfe12138/dsh-wechat-bot": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:oldfe12138/dsh-wechat-bot",
+          "command": "dsh plugin --profile web add github:oldfe12138/dsh-wechat-bot",
+          "install": "https://github.com/oldfe12138/dsh-wechat-bot"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "omdsh-dev/dsh-essential": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:omdsh-dev/dsh-essential",
+          "command": "dsh plugin --profile web add github:omdsh-dev/dsh-essential",
+          "install": "https://github.com/omdsh-dev/dsh-essential"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "omdsh-dev/dsh-scout": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:omdsh-dev/dsh-scout",
+          "command": "dsh plugin --profile web add github:omdsh-dev/dsh-scout",
+          "install": "https://github.com/omdsh-dev/dsh-scout"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "omdsh-dev/dsh-ui-progress": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:omdsh-dev/dsh-ui-progress",
+          "command": "dsh plugin --profile web add github:omdsh-dev/dsh-ui-progress",
+          "install": "https://github.com/omdsh-dev/dsh-ui-progress"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "omdsh-dev/dsh-ui-whale": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:omdsh-dev/dsh-ui-whale",
+          "command": "dsh plugin --profile web add github:omdsh-dev/dsh-ui-whale",
+          "install": "https://github.com/omdsh-dev/dsh-ui-whale"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "omicverse/dsh-omicos": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@omicverse/dsh-omicos",
+          "command": "dsh plugin --profile web add @omicverse/dsh-omicos",
+          "install": "@omicverse/dsh-omicos"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "omnijk/dsh-learn-expert": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:omnijk/dsh-learn-expert",
+          "command": "dsh plugin --profile web add github:omnijk/dsh-learn-expert",
+          "install": "https://github.com/omnijk/dsh-learn-expert"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "one-orange-ss/dsh-bird-robin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:one-orange-ss/dsh-bird-robin",
+          "command": "dsh plugin --profile web add github:one-orange-ss/dsh-bird-robin",
+          "install": "https://github.com/one-orange-ss/dsh-bird-robin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "only-one-over/robocasa-control": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:only-one-over/robocasa-control",
+          "command": "dsh plugin --profile web add github:only-one-over/robocasa-control",
+          "install": "https://github.com/only-one-over/robocasa-control"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "ooohs/dsh-3d": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ooohs/dsh-3d",
+          "command": "dsh plugin --profile web add github:ooohs/dsh-3d",
+          "install": "https://github.com/ooohs/dsh-3d"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "openfcp/dsh-fcp": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:openfcp/dsh-fcp",
+          "command": "dsh plugin --profile web add github:openfcp/dsh-fcp",
+          "install": "https://github.com/openfcp/dsh-fcp"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "openlabbean/dsh-digital-pet": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:openlabbean/dsh-digital-pet",
+          "command": "dsh plugin --profile web add github:openlabbean/dsh-digital-pet",
+          "install": "https://github.com/openlabbean/dsh-digital-pet"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @master",
+      "verified_by": "ci-auto"
+    },
+    "opensaozi/dsh-bigmodel-catalog": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:opensaozi/dsh-bigmodel-catalog",
+          "command": "dsh plugin --profile web add github:opensaozi/dsh-bigmodel-catalog",
+          "install": "https://github.com/opensaozi/dsh-bigmodel-catalog"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "oriow/dsh-reboot-lights": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:oriow/dsh-reboot-lights",
+          "command": "dsh plugin --profile web add github:oriow/dsh-reboot-lights",
+          "install": "https://github.com/oriow/dsh-reboot-lights"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "orphiczhou/dsh-session-tree": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:orphiczhou/dsh-session-tree",
+          "command": "dsh plugin --profile web add github:orphiczhou/dsh-session-tree",
+          "install": "https://github.com/orphiczhou/dsh-session-tree"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "osman3n/dsh-spell-suggestions": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:osman3n/dsh-spell-suggestions",
+          "command": "dsh plugin --profile web add github:osman3n/dsh-spell-suggestions",
+          "install": "https://github.com/osman3n/dsh-spell-suggestions"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "otonemame/dsh-collapse-guard": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:otonemame/dsh-collapse-guard",
+          "command": "dsh plugin --profile web add github:otonemame/dsh-collapse-guard",
+          "install": "https://github.com/otonemame/dsh-collapse-guard"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "p33333333333333l/dsh-mcp-servers": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:p33333333333333l/dsh-mcp-servers",
+          "command": "dsh plugin --profile web add github:p33333333333333l/dsh-mcp-servers",
+          "install": "https://github.com/p33333333333333l/dsh-mcp-servers"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "p8054076283-del/dsh-ppt-studio": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:p8054076283-del/dsh-ppt-studio",
+          "command": "dsh plugin --profile web add github:p8054076283-del/dsh-ppt-studio",
+          "install": "https://github.com/p8054076283-del/dsh-ppt-studio"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "pachellber-marine/dsh-request-retry": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:pachellber-marine/dsh-request-retry",
+          "command": "dsh plugin --profile web add github:pachellber-marine/dsh-request-retry",
+          "install": "https://github.com/pachellber-marine/dsh-request-retry"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "pairun325/dsh-ai-relay": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:pairun325/dsh-ai-relay",
+          "command": "dsh plugin --profile web add github:pairun325/dsh-ai-relay",
+          "install": "https://github.com/pairun325/dsh-ai-relay"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "panando/dsh-codex-harness": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@panando/dsh-codex-harness",
+          "command": "dsh plugin --profile web add @panando/dsh-codex-harness",
+          "install": "@panando/dsh-codex-harness"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "panando/dsh-quote-sidechat": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@panando/dsh-quote-sidechat",
+          "command": "dsh plugin --profile web add @panando/dsh-quote-sidechat",
+          "install": "@panando/dsh-quote-sidechat"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "panchengn/dsh-plugin-session-delete": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:panchengn/dsh-plugin-session-delete",
+          "command": "dsh plugin --profile web add github:panchengn/dsh-plugin-session-delete",
+          "install": "https://github.com/panchengn/dsh-plugin-session-delete"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "panchengn/dsh-plugin-session-move": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:panchengn/dsh-plugin-session-move",
+          "command": "dsh plugin --profile web add github:panchengn/dsh-plugin-session-move",
+          "install": "https://github.com/panchengn/dsh-plugin-session-move"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "pangh0928/dsh-model-balances": {
+      "packages": [
+        {
+          "profile": "default",
+          "source": "npm:dsh-model-balances",
+          "command": "dsh plugin add dsh-model-balances",
+          "install": "dsh-model-balances"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "pangxie985/dsh-desktop-yida": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:pangxie985/dsh-desktop-yida",
+          "command": "dsh plugin --profile web add github:pangxie985/dsh-desktop-yida",
+          "install": "https://github.com/pangxie985/dsh-desktop-yida"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "pankeyi88/quota-queue": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:pankeyi88/quota-queue",
+          "command": "dsh plugin --profile web add github:pankeyi88/quota-queue",
+          "install": "https://github.com/pankeyi88/quota-queue"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "paulwang123/dsh-stock-panel": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-stock-panel",
+          "command": "dsh plugin --profile web add dsh-stock-panel",
+          "install": "dsh-stock-panel"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "pc439527/dsh-side-monitor": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:pc439527/dsh-side-monitor",
+          "command": "dsh plugin --profile web add github:pc439527/dsh-side-monitor",
+          "install": "https://github.com/pc439527/dsh-side-monitor"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "pdong15dth/dsh-computer-use-windows": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:pdong15dth/dsh-computer-use-windows",
+          "command": "dsh plugin --profile web add github:pdong15dth/dsh-computer-use-windows",
+          "install": "https://github.com/pdong15dth/dsh-computer-use-windows"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "pengpenglele/dsh-approval-notify": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-win-approval-notify",
+          "command": "dsh plugin --profile web add dsh-win-approval-notify",
+          "install": "dsh-win-approval-notify"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "peterwangze/software-project-governance": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:peterwangze/software-project-governance",
+          "command": "dsh plugin --profile web add github:peterwangze/software-project-governance",
+          "install": "https://github.com/peterwangze/software-project-governance"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @master",
+      "verified_by": "ci-auto"
+    },
+    "phantom-algo/dsh-custom-conversation-prefix": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:phantom-algo/dsh-custom-conversation-prefix",
+          "command": "dsh plugin --profile web add github:phantom-algo/dsh-custom-conversation-prefix",
+          "install": "https://github.com/phantom-algo/dsh-custom-conversation-prefix"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "phikec/dsh-dialog-viewer": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:phikec/dsh-dialog-viewer",
+          "command": "dsh plugin --profile web add github:phikec/dsh-dialog-viewer",
+          "install": "https://github.com/phikec/dsh-dialog-viewer"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "phoenine/dsh-riqor": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:phoenine/dsh-riqor",
+          "command": "dsh plugin --profile web add github:phoenine/dsh-riqor",
+          "install": "https://github.com/phoenine/dsh-riqor"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "phoenix1x/dsh-approval-explain": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:phoenix1x/dsh-approval-explain",
+          "command": "dsh plugin --profile web add github:phoenix1x/dsh-approval-explain",
+          "install": "https://github.com/phoenix1x/dsh-approval-explain"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "phoenix1x/dsh-workspace-hygiene": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:phoenix1x/dsh-workspace-hygiene",
+          "command": "dsh plugin --profile web add github:phoenix1x/dsh-workspace-hygiene",
+          "install": "https://github.com/phoenix1x/dsh-workspace-hygiene"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "shalockcurry-sketch/dsh-study-workbench": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shalockcurry-sketch/dsh-study-workbench#path:/plugin/dsh-control-workbench",
+          "install": "https://github.com/shalockcurry-sketch/dsh-study-workbench#path:/plugin/dsh-control-workbench",
+          "command": "dsh plugin --profile web add \"github:shalockcurry-sketch/dsh-study-workbench#path:/plugin/dsh-control-workbench\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@45ae69aa9800",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "quan-robin/dsh-fish-core": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Quan-Robin/dsh-fish-core",
+          "install": "https://github.com/Quan-Robin/dsh-fish-core",
+          "command": "dsh plugin --profile web add github:Quan-Robin/dsh-fish-core"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@f7314a8efd1e",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "qifanai/dsh-startup-cockpit": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:QIFANAI/dsh-startup-cockpit",
+          "install": "https://github.com/QIFANAI/dsh-startup-cockpit",
+          "command": "dsh plugin --profile web add github:QIFANAI/dsh-startup-cockpit"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@472727cb23c4",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "qinuotu/dsh-godot-bridge": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-godot-bridge",
+          "install": "dsh-godot-bridge",
+          "command": "dsh plugin --profile web add dsh-godot-bridge"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry"
+    },
+    "mirrorsms/mirrorsms-mcp": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:MirrorSMS/mirrorsms-mcp#path:/dsh",
+          "install": "https://github.com/MirrorSMS/mirrorsms-mcp#path:/dsh",
+          "command": "dsh plugin --profile web add \"github:MirrorSMS/mirrorsms-mcp#path:/dsh\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@14f36997d0e4",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "sumtudou/dsh-touchbar": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Sumtudou/dsh-touchbar#path:/plugin",
+          "install": "https://github.com/Sumtudou/dsh-touchbar#path:/plugin",
+          "command": "dsh plugin --profile web add \"github:Sumtudou/dsh-touchbar#path:/plugin\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@acdbd203476b",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "rar-zip/mcu-docs-mcp": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:rar-zip/mcu-docs-mcp#path:/dsh-plugin",
+          "install": "https://github.com/rar-zip/mcu-docs-mcp#path:/dsh-plugin",
+          "command": "dsh plugin --profile web add \"github:rar-zip/mcu-docs-mcp#path:/dsh-plugin\""
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + Git commit"
+    },
+    "stijnus/dsh-composer-snippets": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-composer-snippets",
+          "install": "dsh-composer-snippets",
+          "command": "dsh plugin --profile web add dsh-composer-snippets"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry"
+    },
+    "thetaio-technology/thetaio-dsh-nav-compact": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Thetaio-Technology/thetaio-dsh-nav-compact",
+          "install": "https://github.com/Thetaio-Technology/thetaio-dsh-nav-compact",
+          "command": "dsh plugin --profile web add github:Thetaio-Technology/thetaio-dsh-nav-compact"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@6e171a0dd5a8",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "wph666-py/ai-new-skin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:WPH666-py/ai-new-skin",
+          "install": "https://github.com/WPH666-py/ai-new-skin",
+          "command": "dsh plugin --profile web add github:WPH666-py/ai-new-skin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@2c14fe8637b5",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "stijnus/dsh-ds-kanban": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-ds-kanban",
+          "install": "dsh-ds-kanban",
+          "command": "dsh plugin --profile web add dsh-ds-kanban"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry"
+    },
+    "xunbai/dsh-skill-manager": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:XunBai/dsh-skill-manager",
+          "install": "https://github.com/XunBai/dsh-skill-manager",
+          "command": "dsh plugin --profile web add github:XunBai/dsh-skill-manager"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@341fb54ad70c",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "xujiayao/dsh-openai-responses-search": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Xujiayao/dsh-openai-responses-search",
+          "install": "https://github.com/Xujiayao/dsh-openai-responses-search",
+          "command": "dsh plugin --profile web add github:Xujiayao/dsh-openai-responses-search"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@d15641de32c1",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "oyhdd/dsh-git-changes": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:oyhdd/dsh-git-changes#path:/packages/dsh-git-changes",
+          "install": "https://github.com/oyhdd/dsh-git-changes#path:/packages/dsh-git-changes",
+          "command": "dsh plugin --profile web add \"github:oyhdd/dsh-git-changes#path:/packages/dsh-git-changes\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@f9c7759983ea",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "phonism/bizagent": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:phonism/bizagent#path:/packages/dsh",
+          "install": "https://github.com/phonism/bizagent#path:/packages/dsh",
+          "command": "dsh plugin --profile web add \"github:phonism/bizagent#path:/packages/dsh\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@dc3335d256dd",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "pidizai8-crypto/meeting-recording": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:pidizai8-crypto/meeting-recording",
+          "install": "https://github.com/pidizai8-crypto/meeting-recording",
+          "command": "dsh plugin --profile web add github:pidizai8-crypto/meeting-recording"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + Git commit"
+    },
+    "piecuzwhynot/dsh-external-workers": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:piecuzwhynot/dsh-external-workers",
+          "install": "https://github.com/piecuzwhynot/dsh-external-workers",
+          "command": "dsh plugin --profile web add github:piecuzwhynot/dsh-external-workers"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + Git commit",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "pilot1992/dsh-ascii-art": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:pilot1992/dsh-ascii-art",
+          "install": "https://github.com/pilot1992/dsh-ascii-art",
+          "command": "dsh plugin --profile web add github:pilot1992/dsh-ascii-art"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@dd3db63db19e",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "pinion05/dsh-local-wispr": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:pinion05/dsh-local-wispr",
+          "install": "https://github.com/pinion05/dsh-local-wispr",
+          "command": "dsh plugin --profile web add github:pinion05/dsh-local-wispr"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@f41e18cb6ffa",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "peishenglai3-hash/dsh-research-mode": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-connectors",
+          "install": "https://github.com/peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-connectors",
+          "command": "dsh plugin --profile web add \"github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-connectors\""
+        },
+        {
+          "profile": "web",
+          "source": "github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-host",
+          "install": "https://github.com/peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-host",
+          "command": "dsh plugin --profile web add \"github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-host\""
+        },
+        {
+          "profile": "web",
+          "source": "github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-hub",
+          "install": "https://github.com/peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-hub",
+          "command": "dsh plugin --profile web add \"github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-hub\""
+        },
+        {
+          "profile": "web",
+          "source": "github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-literature",
+          "install": "https://github.com/peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-literature",
+          "command": "dsh plugin --profile web add \"github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-literature\""
+        },
+        {
+          "profile": "web",
+          "source": "github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-phase2-litdb",
+          "install": "https://github.com/peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-phase2-litdb",
+          "command": "dsh plugin --profile web add \"github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-phase2-litdb\""
+        },
+        {
+          "profile": "web",
+          "source": "github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-phase2-notebook",
+          "install": "https://github.com/peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-phase2-notebook",
+          "command": "dsh plugin --profile web add \"github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-phase2-notebook\""
+        },
+        {
+          "profile": "web",
+          "source": "github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-phase2-replay",
+          "install": "https://github.com/peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-phase2-replay",
+          "command": "dsh plugin --profile web add \"github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-phase2-replay\""
+        },
+        {
+          "profile": "web",
+          "source": "github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-preset",
+          "install": "https://github.com/peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-preset",
+          "command": "dsh plugin --profile web add \"github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-preset\""
+        },
+        {
+          "profile": "web",
+          "source": "github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-preset-cn-social",
+          "install": "https://github.com/peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-preset-cn-social",
+          "command": "dsh plugin --profile web add \"github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-preset-cn-social\""
+        },
+        {
+          "profile": "web",
+          "source": "github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-workspace",
+          "install": "https://github.com/peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-workspace",
+          "command": "dsh plugin --profile web add \"github:peishenglai3-hash/dsh-research-mode#path:/plugins/active/research-workspace\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@e637178fbf4d",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "pinb9668/dsh-llm-gateway": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@morgan9668/dsh-llm-gateway",
+          "install": "@morgan9668/dsh-llm-gateway",
+          "command": "dsh plugin --profile web add \"@morgan9668/dsh-llm-gateway\""
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry"
+    },
+    "polaris-smart/dsh-agent-mailbox": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:polaris-smart/dsh-agent-mailbox",
+          "install": "https://github.com/polaris-smart/dsh-agent-mailbox",
+          "command": "dsh plugin --profile web add github:polaris-smart/dsh-agent-mailbox"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@ae43aa7582ed",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "pomelotea-yuzu/dsh-memory-layered": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:pomelotea-yuzu/dsh-memory-layered",
+          "install": "https://github.com/pomelotea-yuzu/dsh-memory-layered",
+          "command": "dsh plugin --profile web add github:pomelotea-yuzu/dsh-memory-layered"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@d11c74d7934d",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "ppy-web/dsh-audio-reactive": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ppy-web/dsh-audio-reactive",
+          "install": "https://github.com/ppy-web/dsh-audio-reactive",
+          "command": "dsh plugin --profile web add github:ppy-web/dsh-audio-reactive"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@6eac226cbad6",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "prgrmrwy/dsh-host-browsing": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-host-browsing",
+          "install": "dsh-host-browsing",
+          "command": "dsh plugin --profile web add dsh-host-browsing"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry"
+    },
+    "propzhang/dsh-memory-unlocked": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:propzhang/dsh-memory-unlocked",
+          "install": "https://github.com/propzhang/dsh-memory-unlocked",
+          "command": "dsh plugin --profile web add github:propzhang/dsh-memory-unlocked"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@104a5b0a9370",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "priatewang/dsh-task-time": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:priatewang/dsh-task-time",
+          "install": "https://github.com/priatewang/dsh-task-time",
+          "command": "dsh plugin --profile web add github:priatewang/dsh-task-time"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@e84fbf762a15",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "pseny/gh-watch": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:psenY/gh-watch",
+          "install": "https://github.com/psenY/gh-watch",
+          "command": "dsh plugin --profile web add github:psenY/gh-watch"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@d286f2bbe841",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "pt2262/dsh-mathdocx": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:pt2262/dsh-mathdocx",
+          "install": "https://github.com/pt2262/dsh-mathdocx",
+          "command": "dsh plugin --profile web add github:pt2262/dsh-mathdocx"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@359cfa85e4c9",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "pt2262/dsh-topmost": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:pt2262/dsh-topmost",
+          "install": "https://github.com/pt2262/dsh-topmost",
+          "command": "dsh plugin --profile web add github:pt2262/dsh-topmost"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@7f96d0fe79b7",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "puppy-bai/dsh-quota-takeover": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:puppy-bai/dsh-quota-takeover",
+          "install": "https://github.com/puppy-bai/dsh-quota-takeover",
+          "command": "dsh plugin --profile web add github:puppy-bai/dsh-quota-takeover"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@8fe0a880b3f4",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "pureexe/dsh-image-base64": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:pureexe/dsh-image-base64",
+          "install": "https://github.com/pureexe/dsh-image-base64",
+          "command": "dsh plugin --profile web add github:pureexe/dsh-image-base64"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@68abe65b03ec",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "ptilroko/dsh-tool-picker": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ptilroko/dsh-tool-picker",
+          "install": "https://github.com/ptilroko/dsh-tool-picker",
+          "command": "dsh plugin --profile web add github:ptilroko/dsh-tool-picker"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@247c7cf91e90",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "purezhi/dsh-plugin-pando": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:purezhi/dsh-plugin-pando#path:/dsh-plugin-pando",
+          "install": "https://github.com/purezhi/dsh-plugin-pando#path:/dsh-plugin-pando",
+          "command": "dsh plugin --profile web add \"github:purezhi/dsh-plugin-pando#path:/dsh-plugin-pando\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@172171e1d38b",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "purezhi/dsh-plugin-whale3": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:purezhi/dsh-plugin-whale3#path:/dsh-plugin-whale3",
+          "install": "https://github.com/purezhi/dsh-plugin-whale3#path:/dsh-plugin-whale3",
+          "command": "dsh plugin --profile web add \"github:purezhi/dsh-plugin-whale3#path:/dsh-plugin-whale3\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@b6e397117e21",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "pxvp2008/dsh-feishu-pilot": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:pxvp2008/dsh-feishu-pilot",
+          "install": "https://github.com/pxvp2008/dsh-feishu-pilot",
+          "command": "dsh plugin --profile web add github:pxvp2008/dsh-feishu-pilot"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@a30a2f8ded2b",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "qingtiannew/dsh-local-browser-access": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:qingtiannew/dsh-local-browser-access",
+          "install": "https://github.com/qingtiannew/dsh-local-browser-access",
+          "command": "dsh plugin --profile web add github:qingtiannew/dsh-local-browser-access"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@1627b83c9f88",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "qinshige/dsh-amazon-research": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:qinshige/dsh-amazon-research",
+          "install": "https://github.com/qinshige/dsh-amazon-research",
+          "command": "dsh plugin --profile web add github:qinshige/dsh-amazon-research"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + Git commit"
+    },
+    "qiumingzhi2006-web/shua-douyin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:qiumingzhi2006-web/shua-douyin",
+          "install": "https://github.com/qiumingzhi2006-web/shua-douyin",
+          "command": "dsh plugin --profile web add github:qiumingzhi2006-web/shua-douyin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@d0586fa9fbea",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "qinvnb/dsh-framewake": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:qinvnb/dsh-framewake",
+          "install": "https://github.com/qinvnb/dsh-framewake",
+          "command": "dsh plugin --profile web add github:qinvnb/dsh-framewake"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@64d85fc2e998",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "qiushuiqianpingsha/dsh-san-sheng-liu-bu": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:qiushuiqianpingsha/dsh-san-sheng-liu-bu",
+          "install": "https://github.com/qiushuiqianpingsha/dsh-san-sheng-liu-bu",
+          "command": "dsh plugin --profile web add github:qiushuiqianpingsha/dsh-san-sheng-liu-bu"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@ffd1a312ae9c",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "qiuyunhui666-sketch/dsh-freedomchat": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:qiuyunhui666-sketch/dsh-freedomchat",
+          "install": "https://github.com/qiuyunhui666-sketch/dsh-freedomchat",
+          "command": "dsh plugin --profile web add github:qiuyunhui666-sketch/dsh-freedomchat"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + Git commit"
+    },
+    "qiyaogongfang/dsh-mimaben": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:qiyaogongfang/dsh-mimaben",
+          "install": "https://github.com/qiyaogongfang/dsh-mimaben",
+          "command": "dsh plugin --profile web add github:qiyaogongfang/dsh-mimaben"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@c9fd23f93715",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "qiyaogongfang/dsh-rankings": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@qiyaogongfang/dsh-rankings",
+          "install": "@qiyaogongfang/dsh-rankings",
+          "command": "dsh plugin --profile web add \"@qiyaogongfang/dsh-rankings\""
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry"
+    },
+    "qmzh-zyz/dsh-desktop-notifier": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:qmzh-zyz/dsh-desktop-notifier",
+          "install": "https://github.com/qmzh-zyz/dsh-desktop-notifier",
+          "command": "dsh plugin --profile web add github:qmzh-zyz/dsh-desktop-notifier"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@4c88003ac289",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "qwdqd-dwqd/dsh-codex-bridge": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:qwdqd-dwqd/dsh-codex-bridge",
+          "install": "https://github.com/qwdqd-dwqd/dsh-codex-bridge",
+          "command": "dsh plugin --profile web add github:qwdqd-dwqd/dsh-codex-bridge"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@472f83d9b574",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "qwayo/dsh-timespan": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:qwayo/dsh-timespan",
+          "install": "https://github.com/qwayo/dsh-timespan",
+          "command": "dsh plugin --profile web add github:qwayo/dsh-timespan"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@91b875aebc0d",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "qlheric/dsh-cvm": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:qlheric/dsh-cvm#path:/packages/dsh-budget",
+          "install": "https://github.com/qlheric/dsh-cvm#path:/packages/dsh-budget",
+          "command": "dsh plugin --profile web add \"github:qlheric/dsh-cvm#path:/packages/dsh-budget\""
+        },
+        {
+          "profile": "web",
+          "source": "github:qlheric/dsh-cvm#path:/packages/dsh-contract",
+          "install": "https://github.com/qlheric/dsh-cvm#path:/packages/dsh-contract",
+          "command": "dsh plugin --profile web add \"github:qlheric/dsh-cvm#path:/packages/dsh-contract\""
+        },
+        {
+          "profile": "web",
+          "source": "github:qlheric/dsh-cvm#path:/packages/dsh-convergence",
+          "install": "https://github.com/qlheric/dsh-cvm#path:/packages/dsh-convergence",
+          "command": "dsh plugin --profile web add \"github:qlheric/dsh-cvm#path:/packages/dsh-convergence\""
+        },
+        {
+          "profile": "web",
+          "source": "github:qlheric/dsh-cvm#path:/packages/dsh-evidence",
+          "install": "https://github.com/qlheric/dsh-cvm#path:/packages/dsh-evidence",
+          "command": "dsh plugin --profile web add \"github:qlheric/dsh-cvm#path:/packages/dsh-evidence\""
+        },
+        {
+          "profile": "web",
+          "source": "github:qlheric/dsh-cvm#path:/packages/dsh-intervention",
+          "install": "https://github.com/qlheric/dsh-cvm#path:/packages/dsh-intervention",
+          "command": "dsh plugin --profile web add \"github:qlheric/dsh-cvm#path:/packages/dsh-intervention\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@7b3ec10320c6",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "qwert702/dsh-context-compressor": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:qwert702/dsh-context-compressor",
+          "install": "https://github.com/qwert702/dsh-context-compressor",
+          "command": "dsh plugin --profile web add github:qwert702/dsh-context-compressor"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@cde9a0b577c1",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "qwertyuiop314/dsh-conversation-export": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:qwertyuiop314/dsh-conversation-export#path:/plugin/@deepseek-ai/dsh-session-conversation-export",
+          "install": "https://github.com/qwertyuiop314/dsh-conversation-export#path:/plugin/@deepseek-ai/dsh-session-conversation-export",
+          "command": "dsh plugin --profile web add \"github:qwertyuiop314/dsh-conversation-export#path:/plugin/@deepseek-ai/dsh-session-conversation-export\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@df8d27b32c68",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "que3sui/dsh-darwin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-darwin-forge",
+          "install": "dsh-darwin-forge",
+          "command": "dsh plugin --profile web add dsh-darwin-forge"
+        },
+        {
+          "profile": "web",
+          "source": "npm:dsh-darwin-sentinel",
+          "install": "dsh-darwin-sentinel",
+          "command": "dsh plugin --profile web add dsh-darwin-sentinel"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "qyy2005/dsh-plugin-labels": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:qyy2005/dsh-plugin-labels",
+          "install": "https://github.com/qyy2005/dsh-plugin-labels",
+          "command": "dsh plugin --profile web add github:qyy2005/dsh-plugin-labels"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@2bff6f2540be",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "raholly/dsh-temp-task": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:raholly/dsh-temp-task",
+          "install": "https://github.com/raholly/dsh-temp-task",
+          "command": "dsh plugin --profile web add github:raholly/dsh-temp-task"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@daa9db5b3d38",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "raydoomed/dsh-telepathy": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:raydoomed/dsh-telepathy",
+          "install": "https://github.com/raydoomed/dsh-telepathy",
+          "command": "dsh plugin --profile web add github:raydoomed/dsh-telepathy"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@68cf9b4cab4c",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "raydoomed/dsh-noesia": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-noesia",
+          "install": "dsh-noesia",
+          "command": "dsh plugin --profile web add dsh-noesia"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry"
+    },
+    "raktim-mondol/academic-harness": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:raktim-mondol/academic-harness",
+          "install": "https://github.com/raktim-mondol/academic-harness",
+          "command": "dsh plugin --profile web add github:raktim-mondol/academic-harness"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@d567c9becda6",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "regrevia/dsh-vantage": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:regrevia/dsh-vantage",
+          "install": "https://github.com/regrevia/dsh-vantage",
+          "command": "dsh plugin --profile web add github:regrevia/dsh-vantage"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@82182fd2cfd9",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "regrevia/everything2chart": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:regrevia/everything2chart#path:/dsh-bundle",
+          "install": "https://github.com/regrevia/everything2chart#path:/dsh-bundle",
+          "command": "dsh plugin --profile web add \"github:regrevia/everything2chart#path:/dsh-bundle\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@9f3184263d4f",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "reisen-ww/dsh-bonk-pet": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:reisen-ww/dsh-bonk-pet",
+          "install": "https://github.com/reisen-ww/dsh-bonk-pet",
+          "command": "dsh plugin --profile web add github:reisen-ww/dsh-bonk-pet"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@e8b7b762efcc",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "reisen0327-sudo/dsh-matlab-control": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:reisen0327-sudo/dsh-matlab-control",
+          "install": "https://github.com/reisen0327-sudo/dsh-matlab-control",
+          "command": "dsh plugin --profile web add github:reisen0327-sudo/dsh-matlab-control"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@4d9ab28ba0f4",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "riverzhou/dsh-gitbash-new": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:riverzhou/dsh-gitbash-new",
+          "install": "https://github.com/riverzhou/dsh-gitbash-new",
+          "command": "dsh plugin --profile web add github:riverzhou/dsh-gitbash-new"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@5a207c8713b9",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "rose-1-4/dsh-prompt-engineering": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:rose-1-4/dsh-prompt-engineering",
+          "install": "https://github.com/rose-1-4/dsh-prompt-engineering",
+          "command": "dsh plugin --profile web add github:rose-1-4/dsh-prompt-engineering"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@be63e2f07f86",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "rong-coder/dsh-ssh": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:rong-coder/dsh-ssh",
+          "install": "https://github.com/rong-coder/dsh-ssh",
+          "command": "dsh plugin --profile web add github:rong-coder/dsh-ssh"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@9aa144d3f176",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "rongrong13/dsh-command-zh": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:rongrong13/dsh-command-zh",
+          "install": "https://github.com/rongrong13/dsh-command-zh",
+          "command": "dsh plugin --profile web add github:rongrong13/dsh-command-zh"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@1dc4e708002a",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "roekdnd/dsh-hide-workspace": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:roekdnd/dsh-hide-workspace",
+          "install": "https://github.com/roekdnd/dsh-hide-workspace",
+          "command": "dsh plugin --profile web add github:roekdnd/dsh-hide-workspace"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@161562ba81f5",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "royrao2007/mont-bidcopilot": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:royrao2007/mont-BidCopilot",
+          "install": "https://github.com/royrao2007/mont-BidCopilot",
+          "command": "dsh plugin --profile web add github:royrao2007/mont-BidCopilot"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@116747bd6d31",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "ruaibeite/dsh-auto-observe": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ruaibeite/dsh-auto-observe",
+          "install": "https://github.com/ruaibeite/dsh-auto-observe",
+          "command": "dsh plugin --profile web add github:ruaibeite/dsh-auto-observe"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@bc0b3cd90801",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "rsbsnv/dsh-mobile-adapt": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:rsbsnv/dsh-mobile-adapt",
+          "install": "https://github.com/rsbsnv/dsh-mobile-adapt",
+          "command": "dsh plugin --profile web add github:rsbsnv/dsh-mobile-adapt"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@525d7d067b29",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "rshh0520/opencode-go-useage": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:rshh0520/opencode-go-useage",
+          "install": "https://github.com/rshh0520/opencode-go-useage",
+          "command": "dsh plugin --profile web add github:rshh0520/opencode-go-useage"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + Git commit",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "rubyzhao666/dsh-paper2html": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:rubyzhao666/dsh-paper2html",
+          "install": "https://github.com/rubyzhao666/dsh-paper2html",
+          "command": "dsh plugin --profile web add github:rubyzhao666/dsh-paper2html"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@16124884526e",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "rumpen233/dsh-lion-pet": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:rumpen233/dsh-lion-pet",
+          "install": "https://github.com/rumpen233/dsh-lion-pet",
+          "command": "dsh plugin --profile web add github:rumpen233/dsh-lion-pet"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@4dd7e2233e8b",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "runweok/dsh-auto-task": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:runweok/dsh-auto-task",
+          "install": "https://github.com/runweok/dsh-auto-task",
+          "command": "dsh plugin --profile web add github:runweok/dsh-auto-task"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@a8415345a24c",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "runyuan-wang/dsh-route-certificate": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:runyuan-wang/dsh-route-certificate",
+          "install": "https://github.com/runyuan-wang/dsh-route-certificate",
+          "command": "dsh plugin --profile web add github:runyuan-wang/dsh-route-certificate"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@22141504a4b5",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "runfali/dsh-prompt-injector": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:runfali/dsh-prompt-injector",
+          "install": "https://github.com/runfali/dsh-prompt-injector",
+          "command": "dsh plugin --profile web add github:runfali/dsh-prompt-injector"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@08a9b01e7655",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "s17765152890-gif/dsh-usage-quota": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:s17765152890-gif/dsh-usage-quota",
+          "install": "https://github.com/s17765152890-gif/dsh-usage-quota",
+          "command": "dsh plugin --profile web add github:s17765152890-gif/dsh-usage-quota"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@1f65b52abe55",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "sadjjk/dsh-quick-prompts": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sadjjk/dsh-quick-prompts",
+          "install": "https://github.com/sadjjk/dsh-quick-prompts",
+          "command": "dsh plugin --profile web add github:sadjjk/dsh-quick-prompts"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@9782a2ad9036",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "sadjjk/dsh-zvec-memory-search": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sadjjk/dsh-zvec-memory-search",
+          "install": "https://github.com/sadjjk/dsh-zvec-memory-search",
+          "command": "dsh plugin --profile web add github:sadjjk/dsh-zvec-memory-search"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@23d1e7ce3d73",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "sadjjk/dsh-ascii-whales": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sadjjk/dsh-ascii-whales",
+          "install": "https://github.com/sadjjk/dsh-ascii-whales",
+          "command": "dsh plugin --profile web add github:sadjjk/dsh-ascii-whales"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@dd708e42f0ac",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "sailina-afk/cyrene-balance-widget": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sailina-afk/cyrene-balance-widget",
+          "install": "https://github.com/sailina-afk/cyrene-balance-widget",
+          "command": "dsh plugin --profile web add github:sailina-afk/cyrene-balance-widget"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@8b507cfe1af4",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "sanmumu-325/dsh-doubao-client": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sanmumu-325/dsh-doubao-client",
+          "install": "https://github.com/sanmumu-325/dsh-doubao-client",
+          "command": "dsh plugin --profile web add github:sanmumu-325/dsh-doubao-client"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@1155214e5554",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "sakemo12/harness-lingo-translator": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:harness-lingo-translator",
+          "install": "harness-lingo-translator",
+          "command": "dsh plugin --profile web add harness-lingo-translator"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry"
+    },
+    "sanlisanxun/dsh-plugin-nickname": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sanlisanxun/dsh-plugin-nickname",
+          "install": "https://github.com/sanlisanxun/dsh-plugin-nickname",
+          "command": "dsh plugin --profile web add github:sanlisanxun/dsh-plugin-nickname"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@ff40facbab25",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "saulgoodman174/dsh-conversation-branch": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:saulgoodman174/dsh-conversation-branch",
+          "install": "https://github.com/saulgoodman174/dsh-conversation-branch",
+          "command": "dsh plugin --profile web add github:saulgoodman174/dsh-conversation-branch"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@8fb428450fa8",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "saulgoodman174/dsh-python-tools": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-python-tools",
+          "install": "dsh-python-tools",
+          "command": "dsh plugin --profile web add dsh-python-tools"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "sayzwx/dsh-daily-workspace": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sayzwx/dsh-daily-workspace",
+          "install": "https://github.com/sayzwx/dsh-daily-workspace",
+          "command": "dsh plugin --profile web add github:sayzwx/dsh-daily-workspace"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@1b2944e60b80",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "saya-ch/dsh-verbatim": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-verbatim",
+          "install": "dsh-verbatim",
+          "command": "dsh plugin --profile web add dsh-verbatim"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "sayzwx/dsh-monitor": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sayzwx/dsh-monitor",
+          "install": "https://github.com/sayzwx/dsh-monitor",
+          "command": "dsh plugin --profile web add github:sayzwx/dsh-monitor"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@716e5e055336",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "says693/dsh-scatter": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:says693/dsh-scatter",
+          "install": "https://github.com/says693/dsh-scatter",
+          "command": "dsh plugin --profile web add github:says693/dsh-scatter"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@2ac84306bf0e",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "scarlet20252025-cloud/dsh_computeruse_enhance": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:scarlet20252025-cloud/DSH_Computeruse_Enhance",
+          "install": "https://github.com/scarlet20252025-cloud/DSH_Computeruse_Enhance",
+          "command": "dsh plugin --profile web add github:scarlet20252025-cloud/DSH_Computeruse_Enhance"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@953e7cdacfc2",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "sdf123098/dsh-plugin-axolotl": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sdf123098/dsh-plugin-axolotl",
+          "install": "https://github.com/sdf123098/dsh-plugin-axolotl",
+          "command": "dsh plugin --profile web add github:sdf123098/dsh-plugin-axolotl"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@0cf791653169",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "scifmat/dsh-bidgenie": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:scifmat/dsh-bidgenie",
+          "install": "https://github.com/scifmat/dsh-bidgenie",
+          "command": "dsh plugin --profile web add github:scifmat/dsh-bidgenie"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@2d8b9310ec49",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "scientificmaniac/dsh-vm-control": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:scientificmaniac/dsh-vm-control",
+          "install": "https://github.com/scientificmaniac/dsh-vm-control",
+          "command": "dsh plugin --profile web add github:scientificmaniac/dsh-vm-control"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@846dd987bb30",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "sdf123098/dsh-plugin-penpot": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sdf123098/dsh-plugin-penpot",
+          "install": "https://github.com/sdf123098/dsh-plugin-penpot",
+          "command": "dsh plugin --profile web add github:sdf123098/dsh-plugin-penpot"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@f7bfd17ada07",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "secondlgn/dsh-mail": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:secondlgn/dsh-mail",
+          "install": "https://github.com/secondlgn/dsh-mail",
+          "command": "dsh plugin --profile web add github:secondlgn/dsh-mail"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@9e70f5c3836c",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "setoya/dsh-panel-updater": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-panel-updater",
+          "install": "dsh-panel-updater",
+          "command": "dsh plugin --profile web add dsh-panel-updater"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "sevenhsu7/dsh-codex-like-markdown": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sevenhsu7/dsh-codex-like-markdown",
+          "install": "https://github.com/sevenhsu7/dsh-codex-like-markdown",
+          "command": "dsh plugin --profile web add github:sevenhsu7/dsh-codex-like-markdown"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@8389fe1d0ec7",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "sevenqcx/dsh-seven-inbox": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-seven-inbox",
+          "install": "dsh-seven-inbox",
+          "command": "dsh plugin --profile web add dsh-seven-inbox"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry"
+    },
+    "seventeenlyc/dsh-rea-mcp-toggle": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:seventeenlyc/dsh-rea-mcp-toggle",
+          "install": "https://github.com/seventeenlyc/dsh-rea-mcp-toggle",
+          "command": "dsh plugin --profile web add github:seventeenlyc/dsh-rea-mcp-toggle"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@4d2750663193",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "sevenqcx/dsh-usage-rings": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-usage-rings",
+          "install": "dsh-usage-rings",
+          "command": "dsh plugin --profile web add dsh-usage-rings"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry"
+    },
+    "sezhiyanhua/dsh-dual-mode": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sezhiyanhua/dsh-dual-mode",
+          "install": "https://github.com/sezhiyanhua/dsh-dual-mode",
+          "command": "dsh plugin --profile web add github:sezhiyanhua/dsh-dual-mode"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@abedbb29ddc8",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "shalilongfei/dsh-computer-use": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shalilongfei/dsh-computer-use",
+          "install": "https://github.com/shalilongfei/dsh-computer-use",
+          "command": "dsh plugin --profile web add github:shalilongfei/dsh-computer-use"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@499085814eb1",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "shalockcurry-sketch/dsh-floating-board": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shalockcurry-sketch/dsh-floating-board",
+          "install": "https://github.com/shalockcurry-sketch/dsh-floating-board",
+          "command": "dsh plugin --profile web add github:shalockcurry-sketch/dsh-floating-board"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@2bcac8a459a1",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "sh1783079089/dsh-prompt-optimizer": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sh1783079089/dsh-prompt-optimizer",
+          "install": "https://github.com/sh1783079089/dsh-prompt-optimizer",
+          "command": "dsh plugin --profile web add github:sh1783079089/dsh-prompt-optimizer"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@9b8901d35d2f",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "shawnkuku/aimrule-agent": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shawnkuku/aimrule-agent#path:/aimrule",
+          "install": "https://github.com/shawnkuku/aimrule-agent#path:/aimrule",
+          "command": "dsh plugin --profile web add \"github:shawnkuku/aimrule-agent#path:/aimrule\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@6445a19616e8",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "shellexy/dsh-inline-view-tabs": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shellexy/dsh-inline-view-tabs",
+          "install": "https://github.com/shellexy/dsh-inline-view-tabs",
+          "command": "dsh plugin --profile web add github:shellexy/dsh-inline-view-tabs"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@b64bf2bae945",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "shengsheng778/dsh-ark-lore": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shengsheng778/dsh-ark-lore",
+          "install": "https://github.com/shengsheng778/dsh-ark-lore",
+          "command": "dsh plugin --profile web add github:shengsheng778/dsh-ark-lore"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@54fd8911c8f8",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "shenhua725/dsh-qq-console": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shenhua725/dsh-qq-console",
+          "install": "https://github.com/shenhua725/dsh-qq-console",
+          "command": "dsh plugin --profile web add github:shenhua725/dsh-qq-console"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@ea43b57d90b9",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "sheny5954-wq/dsh-theme-bikini-bottom": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sheny5954-wq/dsh-theme-bikini-bottom",
+          "install": "https://github.com/sheny5954-wq/dsh-theme-bikini-bottom",
+          "command": "dsh plugin --profile web add github:sheny5954-wq/dsh-theme-bikini-bottom"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + Git commit",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "shiker1996/dsh-balance-burn": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shiker1996/dsh-balance-burn",
+          "install": "https://github.com/shiker1996/dsh-balance-burn",
+          "command": "dsh plugin --profile web add github:shiker1996/dsh-balance-burn"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@0d68566b6c22",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "shimiei/dsh-better-quark-drive": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shimiei/dsh-better-quark-drive",
+          "install": "https://github.com/shimiei/dsh-better-quark-drive",
+          "command": "dsh plugin --profile web add github:shimiei/dsh-better-quark-drive"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@208278ac5071",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "shisuiqingqian/dsh-video-kit": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shisuiqingqian/dsh-video-kit",
+          "install": "https://github.com/shisuiqingqian/dsh-video-kit",
+          "command": "dsh plugin --profile web add github:shisuiqingqian/dsh-video-kit"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@a7ee96633c2e",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "shskyc/dsh-conversation-search": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shskyc/dsh-conversation-search",
+          "install": "https://github.com/shskyc/dsh-conversation-search",
+          "command": "dsh plugin --profile web add github:shskyc/dsh-conversation-search"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@11835cd412d8",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "shiyan688/dsh-note-to-learn": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-note-to-learn",
+          "install": "dsh-note-to-learn",
+          "command": "dsh plugin --profile web add dsh-note-to-learn"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry"
+    },
+    "shskyc/dsh-token-unit-zh": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shskyc/dsh-token-unit-zh",
+          "install": "https://github.com/shskyc/dsh-token-unit-zh",
+          "command": "dsh plugin --profile web add github:shskyc/dsh-token-unit-zh"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@25a6c487d8f8",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "shuimo233/dsh-socratic-tutor": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shuimo233/dsh-socratic-tutor",
+          "install": "https://github.com/shuimo233/dsh-socratic-tutor",
+          "command": "dsh plugin --profile web add github:shuimo233/dsh-socratic-tutor"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@a3082ae594ed",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "shutongcao1-design/dsh_webfocus": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shutongcao1-design/dsh_WebFocus",
+          "install": "https://github.com/shutongcao1-design/dsh_WebFocus",
+          "command": "dsh plugin --profile web add github:shutongcao1-design/dsh_WebFocus"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@ceb79d31aa9d",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "shuxidemosheng/dsh-almanac": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-almanac",
+          "install": "dsh-almanac",
+          "command": "dsh plugin --profile web add dsh-almanac"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry"
+    },
+    "shxtmaker/dsh-token-quota": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shxtmaker/dsh-token-quota",
+          "install": "https://github.com/shxtmaker/dsh-token-quota",
+          "command": "dsh plugin --profile web add github:shxtmaker/dsh-token-quota"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@159b0f9d6370",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "silent-qaq/dsh-plugins-file-manager-plus": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:silent-QAQ/dsh-plugins-file-manager-plus",
+          "install": "https://github.com/silent-QAQ/dsh-plugins-file-manager-plus",
+          "command": "dsh plugin --profile web add github:silent-QAQ/dsh-plugins-file-manager-plus"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@713ec46d3417",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "simmon-clap/dsh-intelligent-ui": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:simmon-clap/dsh-intelligent-ui",
+          "install": "https://github.com/simmon-clap/dsh-intelligent-ui",
+          "command": "dsh plugin --profile web add github:simmon-clap/dsh-intelligent-ui"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@60f22c796787",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "silentlamb05147/dsh-pure-search": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-pure-search",
+          "install": "dsh-pure-search",
+          "command": "dsh plugin --profile web add dsh-pure-search"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry"
+    },
+    "sishuiguozi/dsh-plugin-packer": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sishuiguozi/dsh-plugin-packer",
+          "install": "https://github.com/sishuiguozi/dsh-plugin-packer",
+          "command": "dsh plugin --profile web add github:sishuiguozi/dsh-plugin-packer"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@1df584985b8c",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "siyu0209/dsh-office-forge": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-office-forge",
+          "install": "dsh-office-forge",
+          "command": "dsh plugin --profile web add dsh-office-forge"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + npm registry"
+    },
+    "skyhome000/dsh-free-web": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:skyhome000/dsh-free-web",
+          "install": "https://github.com/skyhome000/dsh-free-web",
+          "command": "dsh plugin --profile web add github:skyhome000/dsh-free-web"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@e4cc1d548a98",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "skyrocks/dsh-mail-digest": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:skyrocks/dsh-mail-digest",
+          "install": "https://github.com/skyrocks/dsh-mail-digest",
+          "command": "dsh plugin --profile web add github:skyrocks/dsh-mail-digest"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@adca63ea90a5",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "shellraining/dsh-plugins": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@shellraining/dsh-annotation",
+          "install": "@shellraining/dsh-annotation",
+          "command": "dsh plugin --profile web add \"@shellraining/dsh-annotation\""
+        },
+        {
+          "profile": "web",
+          "source": "npm:@shellraining/dsh-layout-presets",
+          "install": "@shellraining/dsh-layout-presets",
+          "command": "dsh plugin --profile web add \"@shellraining/dsh-layout-presets\""
+        },
+        {
+          "profile": "web",
+          "source": "npm:@shellraining/dsh-session-auto-rename",
+          "install": "@shellraining/dsh-session-auto-rename",
+          "command": "dsh plugin --profile web add \"@shellraining/dsh-session-auto-rename\""
+        },
+        {
+          "profile": "web",
+          "source": "npm:@shellraining/dsh-brand",
+          "install": "@shellraining/dsh-brand",
+          "command": "dsh plugin --profile web add \"@shellraining/dsh-brand\""
+        },
+        {
+          "profile": "web",
+          "source": "npm:@shellraining/dsh-side-chat",
+          "install": "@shellraining/dsh-side-chat",
+          "command": "dsh plugin --profile web add \"@shellraining/dsh-side-chat\""
+        },
+        {
+          "profile": "web",
+          "source": "npm:@shellraining/dsh-spinner-throttle",
+          "install": "@shellraining/dsh-spinner-throttle",
+          "command": "dsh plugin --profile web add \"@shellraining/dsh-spinner-throttle\""
+        },
+        {
+          "profile": "web",
+          "source": "npm:@shellraining/dsh-streamdown",
+          "install": "@shellraining/dsh-streamdown",
+          "command": "dsh plugin --profile web add \"@shellraining/dsh-streamdown\""
+        },
+        {
+          "profile": "web",
+          "source": "github:shellRaining/dsh-plugins#path:/plugins/tool-name-recovery",
+          "install": "https://github.com/shellRaining/dsh-plugins#path:/plugins/tool-name-recovery",
+          "command": "dsh plugin --profile web add \"github:shellRaining/dsh-plugins#path:/plugins/tool-name-recovery\""
+        },
+        {
+          "profile": "web",
+          "source": "github:shellRaining/dsh-plugins#path:/plugins/web-selfhost",
+          "install": "https://github.com/shellRaining/dsh-plugins#path:/plugins/web-selfhost",
+          "command": "dsh plugin --profile web add \"github:shellRaining/dsh-plugins#path:/plugins/web-selfhost\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@53a912835d91",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "skyrocks/dsh-turn-timing": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:skyrocks/dsh-turn-timing",
+          "install": "https://github.com/skyrocks/dsh-turn-timing",
+          "command": "dsh plugin --profile web add github:skyrocks/dsh-turn-timing"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@296c9e6a1d0a",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "sleeepingbeee/dsh-workspace-cleaner": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sleeepingbeee/dsh-workspace-cleaner",
+          "install": "https://github.com/sleeepingbeee/dsh-workspace-cleaner",
+          "command": "dsh plugin --profile web add github:sleeepingbeee/dsh-workspace-cleaner"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@5af49fc9ecb8",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "skyskyskyl/dsh-question-shield": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:skyskyskyl/dsh-question-shield",
+          "install": "https://github.com/skyskyskyl/dsh-question-shield",
+          "command": "dsh plugin --profile web add github:skyskyskyl/dsh-question-shield"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README + Git commit"
+    },
+    "smellgamed3/dsh-plugin-list-sync": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:smellgamed3/dsh-plugin-list-sync",
+          "install": "https://github.com/smellgamed3/dsh-plugin-list-sync",
+          "command": "dsh plugin --profile web add github:smellgamed3/dsh-plugin-list-sync"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@98be60b650e8",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "smynbnb/dsh-ide-bridge": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:smynbnb/dsh-ide-bridge",
+          "install": "https://github.com/smynbnb/dsh-ide-bridge",
+          "command": "dsh plugin --profile web add github:smynbnb/dsh-ide-bridge"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@6ad000855c45",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "snow-quant-agent/superagent": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:snow-quant-agent/Superagent",
+          "install": "https://github.com/snow-quant-agent/Superagent",
+          "command": "dsh plugin --profile web add github:snow-quant-agent/Superagent"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@9de98d2aa7ea",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "snowl-code/dsh-screenshot": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:snowl-code/dsh-screenshot",
+          "install": "https://github.com/snowl-code/dsh-screenshot",
+          "command": "dsh plugin --profile web add github:snowl-code/dsh-screenshot"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@6531489a95b9",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "solstice621/dsh-conversation-cost": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:solstice621/dsh-conversation-cost",
+          "install": "https://github.com/solstice621/dsh-conversation-cost",
+          "command": "dsh plugin --profile web add github:solstice621/dsh-conversation-cost"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@32b8f7e147b7",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "solstice621/dsh-opencode-go-auth": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:solstice621/dsh-opencode-go-auth",
+          "install": "https://github.com/solstice621/dsh-opencode-go-auth",
+          "command": "dsh plugin --profile web add github:solstice621/dsh-opencode-go-auth"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@5f20c6417a42",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "solstice621/dsh-openai-auth": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:solstice621/dsh-openai-auth",
+          "install": "https://github.com/solstice621/dsh-openai-auth",
+          "command": "dsh plugin --profile web add github:solstice621/dsh-openai-auth"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@53c41d174db2",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "solstice621/dsh-plugin-projectless": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:solstice621/dsh-plugin-projectless",
+          "install": "https://github.com/solstice621/dsh-plugin-projectless",
+          "command": "dsh plugin --profile web add github:solstice621/dsh-plugin-projectless"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@380f4761dc99",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "songrui111/dsh-fine-tune": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:songrui111/dsh-fine-tune",
+          "install": "https://github.com/songrui111/dsh-fine-tune",
+          "command": "dsh plugin --profile web add github:songrui111/dsh-fine-tune"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@3421ba2e8198",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "songrui111/dsh-readprune": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:songrui111/dsh-readprune",
+          "install": "https://github.com/songrui111/dsh-readprune",
+          "command": "dsh plugin --profile web add github:songrui111/dsh-readprune"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@1f13cf988ba4",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "speed55/dsh-plugin-balance-badge": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:speed55/dsh-plugin-balance-badge",
+          "install": "https://github.com/speed55/dsh-plugin-balance-badge",
+          "command": "dsh plugin --profile web add github:speed55/dsh-plugin-balance-badge"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@2fcd0c10b12a",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "springriver2/dsh-gemini-studio": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:springriver2/dsh-gemini-studio",
+          "install": "https://github.com/springriver2/dsh-gemini-studio",
+          "command": "dsh plugin --profile web add github:springriver2/dsh-gemini-studio"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@835679b74cec",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "ssddlkjj/dsh-cheat-sheet": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ssddlkjj/dsh-cheat-sheet",
+          "install": "https://github.com/ssddlkjj/dsh-cheat-sheet",
+          "command": "dsh plugin --profile web add github:ssddlkjj/dsh-cheat-sheet"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@969bf2326c48",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "ssddlkjj/dsh-proactive-bubble": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ssddlkjj/dsh-proactive-bubble",
+          "install": "https://github.com/ssddlkjj/dsh-proactive-bubble",
+          "command": "dsh plugin --profile web add github:ssddlkjj/dsh-proactive-bubble"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@2eb5b89b10cb",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "sssdex/dsh-zcode-memory": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sssdex/dsh-zcode-memory",
+          "install": "https://github.com/sssdex/dsh-zcode-memory",
+          "command": "dsh plugin --profile web add github:sssdex/dsh-zcode-memory"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@afcf0d682a8a",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "star-kz/dsh-auto-continue": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:star-kz/dsh-auto-continue",
+          "install": "https://github.com/star-kz/dsh-auto-continue",
+          "command": "dsh plugin --profile web add github:star-kz/dsh-auto-continue"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@8876f62b6e70",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "star-kz/dsh-vision-control": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:star-kz/dsh-vision-control",
+          "install": "https://github.com/star-kz/dsh-vision-control",
+          "command": "dsh plugin --profile web add github:star-kz/dsh-vision-control"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@c311f02e5da0",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "starskyzheng/dsh-fixed-launch-token": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:starskyzheng/dsh-fixed-launch-token",
+          "install": "https://github.com/starskyzheng/dsh-fixed-launch-token",
+          "command": "dsh plugin --profile web add github:starskyzheng/dsh-fixed-launch-token"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@8504f84e6262",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "startime-ltk/dsh-explorers": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:startime-ltk/dsh-explorers",
+          "install": "https://github.com/startime-ltk/dsh-explorers",
+          "command": "dsh plugin --profile web add github:startime-ltk/dsh-explorers"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@f314c5d6c683",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "sssswwwwbbbb/dsh-companion": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sssswwwwbbbb/dsh-companion#path:/experiments/dsh-windows-w0/plugin",
+          "install": "https://github.com/sssswwwwbbbb/dsh-companion#path:/experiments/dsh-windows-w0/plugin",
+          "command": "dsh plugin --profile web add \"github:sssswwwwbbbb/dsh-companion#path:/experiments/dsh-windows-w0/plugin\""
+        },
+        {
+          "profile": "web",
+          "source": "github:sssswwwwbbbb/dsh-companion#path:/packages/dsh-companion",
+          "install": "https://github.com/sssswwwwbbbb/dsh-companion#path:/packages/dsh-companion",
+          "command": "dsh plugin --profile web add \"github:sssswwwwbbbb/dsh-companion#path:/packages/dsh-companion\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-06",
+      "verified_via": "manifest@1ce6908bfedd",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
     }
   }
 }

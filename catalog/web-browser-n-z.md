@@ -4,14 +4,14 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **496**
-- 快照日期 / Snapshot date: **2026-12-05 UTC**
+- 本册收录 / Entries in this volume: **497**
+- 快照日期 / Snapshot date: **2026-12-06 UTC**
 - 最近人工复核 / Last review merge: **2026-12-06**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
-| [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent. | TypeScript | 10940 | MIT | 2026-12-05 |
-| [omdsh-dev/dsh-browser](https://github.com/omdsh-dev/dsh-browser) | Chrome sidebar extension that lets DeepSeek Harness operate your browser directly, no vision capabilities required. 一款 Chrome 侧边栏扩展程序，可让 DeepSeek Harness 直接操控您的浏览器，无需视觉能力。 | TypeScript | 1190 | MIT | 2026-12-05 |
+| [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent. | TypeScript | 10949 | MIT | 2026-12-06 |
+| [omdsh-dev/dsh-browser](https://github.com/omdsh-dev/dsh-browser) | Chrome sidebar extension that lets DeepSeek Harness operate your browser directly, no vision capabilities required. 一款 Chrome 侧边栏扩展程序，可让 DeepSeek Harness 直接操控您的浏览器，无需视觉能力。 | TypeScript | 1195 | MIT | 2026-12-06 |
 | [omdsh-dev/dsh-ego-browser](https://github.com/omdsh-dev/dsh-ego-browser) | DSH（DeepSeek Harness）插件：把 ego-lite 浏览器（给 AI Agent 用的 Chromium）接入 HARNESS——13 个结构化 ego_* 工具（文本语义快照、语义定位点击、表单填充、截图、CDP 控制、任务空间隔离），内置 ego 运行时，Linux + Chrome 开箱即用，无需克隆官方仓库或手动构建。 | TypeScript | 609 | GPL-3.0 | 2026-12-05 |
 | [Yuuyuko-uu/dsh-tts-bridge](https://github.com/Yuuyuko-uu/dsh-tts-bridge) | DSH 朗读桥：会话里的话自动交给 DeepSeek 网页端朗读，声音从你自己的电脑里出来 | JavaScript | 274 | NOASSERTION | 2026-12-04 |
 | [wqty123/dsh-browser](https://github.com/wqty123/dsh-browser) | Shared real browser plugin for DeepSeek Harness | TypeScript | 220 | MIT | 2026-12-05 |
@@ -20,7 +20,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [whiteguo233/dsh-openbiliclaw](https://github.com/whiteguo233/dsh-openbiliclaw) | OpenBiliClaw 是本地运行的跨平台个性化内容推荐 Agent，持续理解你的兴趣并主动找内容。本仓库是它的 DeepSeek Harness 插件：DSH 界面常驻第四栏（推荐/内容库/对话/画像/设置），注册 22 个 Agent Bridge 工具，让 Agent 也能读推荐、答探测、闭环学习。 | JavaScript | 77 | BSD-3-Clause | 2026-11-28 |
 | [SheepofSheep/dsh-doyourweb](https://github.com/SheepofSheep/dsh-doyourweb) | Reference and control existing Chrome and Edge tabs from DeepSeek Harness (DSH plugin + companion extension) | JavaScript | 67 | MIT | 2026-12-04 |
 | [Nekomeow114/dsh-tieba-dive](https://github.com/Nekomeow114/dsh-tieba-dive) | 百度贴吧的 DSH 插件：自动读帖、生成日报、签到（顺手关注）；回帖可选，带每轮/每日/间隔/去重四道限制。支持人设与日记，可按 DeepSeek 谷时在后台运行。 | JavaScript | 33 | MIT | 2026-12-02 |
-| [YOYOLnFu/dsh-bili-pond](https://github.com/YOYOLnFu/dsh-bili-pond) | dsh-bili-pond · B站鱼塘  每天派鱼下去 B站 捞几条值得看的上来，写完日报 @ 你。 | JavaScript | 29 | MIT | 2026-11-28 |
+| [YOYOLnFu/dsh-bili-pond](https://github.com/YOYOLnFu/dsh-bili-pond) | dsh-bili-pond · B站鱼塘  每天派鱼下去 B站 捞几条值得看的上来，写完日报 @ 你。 | JavaScript | 28 | MIT | 2026-12-06 |
 | [zzzgydi/verge-browser](https://github.com/zzzgydi/verge-browser) | Self-hosted browser sandbox for AI agents. Chromium, CDP, Playwright, noVNC/Xpra, persistent sessions &amp; human takeover. | Python | 28 | MIT | 2026-11-11 |
 | [tao1020/dsh-chrome-use](https://github.com/tao1020/dsh-chrome-use) | Chrome extension and DeepSeek Harness plugin for browser control and debugging. Initial version under development. | JavaScript | 22 | MIT | 2026-12-03 |
 | [Yurzi/dsh-web-fetch-enhanced](https://github.com/Yurzi/dsh-web-fetch-enhanced) | Archived: continued in Yurzi/dsh-tool-web-enhanced (dsh-web-fetch-enhanced 0.2.0+). Configurable non-public address allowlists for DeepSeek Harness web_fetch (0.1.x) | TypeScript | 22 | MIT | 2026-11-25 |
@@ -82,6 +82,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [Piccolo123/url-manager](https://github.com/Piccolo123/url-manager) | AI 足迹 — 跨平台智能收藏管理工具。AI自动分类整理、共享协作、Agent API接入。支持PC/手机H5/浏览器扩展。 | Python | 3 | MIT | 2026-10-01 |
 | [q8atnight/dsh-squeeze](https://github.com/q8atnight/dsh-squeeze) | squeeze tool for DeepSeek Harness: read long web pages, PDFs and files with a helper model and return only the answer | JavaScript | 3 | MIT | 2026-11-06 |
 | [SciF-Lin/dsh-browsercontrol-mcp](https://github.com/SciF-Lin/dsh-browsercontrol-mcp) | Real browser control for DeepSeek Harness: mounts Playwright MCP as native tools so the agent drives a browser you actually use. | JavaScript | 3 | MIT | 2026-10-03 |
+| [shellexy/dsh-webviewgtk](https://github.com/shellexy/dsh-webviewgtk) | A GTK4 + WebKitGTK 6.0 based web launcher for dsh | Python | 3 | MIT | 2026-12-06 |
 | [SUJIElearning/dsh-search-free-nokey](https://github.com/SUJIElearning/dsh-search-free-nokey) | Free web search plugin for DeepSeek Harness (DSH) - scrapes public Bing search results, no API key needed. | JavaScript | 3 | MIT | 2026-11-18 |
 | [SZMY-haruhi/dsh-tavily](https://github.com/SZMY-haruhi/dsh-tavily) | 为 DSH 新增 Tavily 搜索 API，作为其网页搜索服务提供商。Adds Tavily Search API as a web search provider for DSH. | JavaScript | 3 | MIT | 2026-10-12 |
 | [tabsp/dsh-web-search-chrome](https://github.com/tabsp/dsh-web-search-chrome) | Free search provider for the DeepSeek Harness web seam — drives your local Chrome via agent-browser for real Bing/Google results, no paid API. MIT. | TypeScript | 3 | MIT | 2026-10-31 |
@@ -112,7 +113,6 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [RunhuaChen/dsh-exa-parallel-mcp](https://github.com/RunhuaChen/dsh-exa-parallel-mcp) | 为 DeepSeek Harness 接入 Exa 与 Parallel 两个免密钥 MCP 搜索服务器的 bundle | JavaScript | 2 | MIT | 2026-11-19 |
 | [SeaViod/dsh-plugin-deepsearch](https://github.com/SeaViod/dsh-plugin-deepsearch) | Switch DSH's built-in web_search between the DeepSeek Search API (/v1/tools/search) and the default account search, with live fallback, a settings page and a sidebar switch. | JavaScript | 2 | MIT | 2026-11-11 |
 | [ShallBay/dsh-bridge-browser](https://github.com/ShallBay/dsh-bridge-browser) | dsh browser bridge plugin: let the model operate your own Chrome tabs while keeping your logins. Repack of @yuxianglin/dsh-bridge-browser, adapted for DSH Desktop 0.2.x. | TypeScript | 2 | MIT | 2026-11-20 |
-| [shellexy/dsh-webviewgtk](https://github.com/shellexy/dsh-webviewgtk) | A GTK4 + WebKitGTK 6.0 based web launcher for dsh | Python | 2 | MIT | 2026-11-06 |
 | [SJF-ECNU/dsh-cloakbrowser](https://github.com/SJF-ECNU/dsh-cloakbrowser) | DeepSeek Harness plugin for locally installed CloakBrowser by CloakHQ. | Python | 2 | MIT | 2026-08-16 |
 | [skyrocks/dsh-news-digest](https://github.com/skyrocks/dsh-news-digest) | DeepSeek Harness 插件：定时抓取 RSS，按类别生成可回看的新闻日报 | JavaScript | 2 | MIT | 2026-11-27 |
 | [SnowfallC/dsh-mobile-web-remote](https://github.com/SnowfallC/dsh-mobile-web-remote) | Scan to connect to DSH from your phone—no mobile app required. | JavaScript | 2 | MIT | 2026-08-22 |
@@ -204,6 +204,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [Wiselfx/dsh-freeweb](https://github.com/Wiselfx/dsh-freeweb) | Keyless web-search provider for DeepSeek Harness: Startpage, DuckDuckGo, Exa, and more behind a consensus fan-out. No API keys. | JavaScript | 1 | NOASSERTION | 2026-11-04 |
 | [WODE25500/dsh-lan-share](https://github.com/WODE25500/dsh-lan-share) | DSH LAN file share: share the workspace over the local network - phones/tablets/other computers browse, download and upload files via browser, no DSH login. Token gate, path boundary, read-only mode, rate limit. Zero-dependency (node:http). | TypeScript | 1 | MIT | 2026-09-12 |
 | [wxs-lang/dsh-session-bridge](https://github.com/wxs-lang/dsh-session-bridge) | 把你自己已登录的浏览器变成 DSH 的 browser_* 工具：不新开实例、不抢焦点、多浏览器并存。Turn the browser you are already signed into into DSH's browser_* tools — background clicks, typing and screenshots with zero focus stealing. | JavaScript | 1 | MIT | 2026-11-30 |
+| [xbzbing/dsh-im-lark](https://github.com/xbzbing/dsh-im-lark) | DeepSeek Harness 的飞书 / Lark 插件：独立会话或接入超级助理，流式卡片、图片/文件与任务提醒；支持飞书云文档读取、创建、追加、文本块修改及受限删除，Web / IM 会话均可调用。 | TypeScript | 1 | MIT | 2026-12-06 |
 | [xfgil/dsh-link-parse](https://github.com/xfgil/dsh-link-parse) | 把聊天里出现的分享链接（B站/抖音/小黑盒/GitHub/通用网页）解析成标题、作者、正文、封面、视频直链，并支持下载到本地媒体目录。A link-to-content resolver plugin for DeepSeek Harness. | JavaScript | 1 | — | 2026-11-01 |
 | [XHXnb123/dsh-plugin-archive-reader](https://github.com/XHXnb123/dsh-plugin-archive-reader) | 只读翻看 asar / zip 归档的 dsh 插件：列条目、读条目、正则搜内容（零依赖） | JavaScript | 1 | MIT | 2026-10-08 |
 | [xiaobai2017666/dsh-chrome-cdp](https://github.com/xiaobai2017666/dsh-chrome-cdp) | Chrome DevTools Protocol 插件 for DeepSeek Harness。通过 chromremote-interface 以 CDP 连接并操控 Chrome | TypeScript | 1 | — | 2026-10-27 |

@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **493**
+- 本册收录 / Entries in this volume: **496**
 - 快照日期 / Snapshot date: **2026-12-05 UTC**
-- 最近人工复核 / Last review merge: **2026-12-05**
+- 最近人工复核 / Last review merge: **2026-12-06**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -214,6 +214,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [xoykor/dsh-searxng](https://github.com/xoykor/dsh-searxng) | Plugin não oficial de SearXNG para DeepSeek Harness, com endpoint configurável e integração direta ao serviço de busca web do DSH. | JavaScript | 1 | GPL-3.0 | 2026-09-21 |
 | [xu1132/dsh-plugin-browser](https://github.com/xu1132/dsh-plugin-browser) | A DeepSeek Harness community plugin that drives a headless Playwright browser: rendered page text, screenshots, and page automation | TypeScript | 1 | MIT | 2026-08-14 |
 | [xuboboo/dsh-xiaohongshu-viral-note](https://github.com/xuboboo/dsh-xiaohongshu-viral-note) | DSH (DeepSeek Harness) plugin bundle: Xiaohongshu/RED viral-note agent skill - hot-note research, note generation/rewrite, verification, authorized account analysis, QR login and controlled publishing, shipped as a bundled skill provider. | Python | 1 | MIT | 2026-09-12 |
+| [Xujiayao/dsh-openai-responses-search](https://github.com/Xujiayao/dsh-openai-responses-search) | 为 DeepSeek Harness (DSH) 添加 OpenAI Responses 原生联网搜索 / Adds native OpenAI Responses web search to DeepSeek Harness (DSH) | JavaScript | 1 | MIT | 2026-12-05 |
 | [xushilianzhuren/dsh-bili-upload-kit](https://github.com/xushilianzhuren/dsh-bili-upload-kit) | B站投稿工具箱：持久档案登录+浏览器自动化投稿标准流程·含创作声明处理，投稿前环境体检一条龙 | JavaScript | 1 | — | 2026-11-02 |
 | [yangzhe1003/dsh-web-search-firecrawl](https://github.com/yangzhe1003/dsh-web-search-firecrawl) | Firecrawl-backed search provider plugin for the DeepSeek Harness web capability seam (ctx.web) | — | 1 | — | 2026-09-11 |
 | [YDT-china/dsh-web-search-session](https://github.com/YDT-china/dsh-web-search-session) | DSH web search using the current session model and a self-hosted retrieval backend | JavaScript | 1 | MIT | 2026-10-10 |
@@ -398,6 +399,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [wanghj040530/dsh-local-web](https://github.com/wanghj040530/dsh-local-web) | Local web fetch provider for DeepSeek Harness: web_fetch via local Ollama model (fetch page -&gt; summarize/parse locally -&gt; return to agent) | JavaScript | 0 | — | 2026-08-18 |
 | [wanghs09/dsh-plugin-kindle-book](https://github.com/wanghs09/dsh-plugin-kindle-book) | 把网页新闻抓成 EPUB/AZW3：Web 界面粘贴链接即可编书，同时向 Agent 提供一个 kindle_book 工具。 | JavaScript | 0 | MIT | 2026-10-27 |
 | [wangtheme-coder/dsh-dragon-control](https://github.com/wangtheme-coder/dsh-dragon-control) | Windows x64 only: self-contained DOM/CDP browser and UI Automation control for DSH Desktop. | JavaScript | 0 | MIT | 2026-10-22 |
+| [wangtianyi00001-pixel/dsh-heat-panel](https://github.com/wangtianyi00001-pixel/dsh-heat-panel) | dsh-go native panel: GitHub / Hugging Face / npm open-source heat rankings, with one-tap tarball download | JavaScript | 0 | MIT | 2026-12-05 |
 | [Wanhang95/dsh-browser-control](https://github.com/Wanhang95/dsh-browser-control) | Edge / 360 / QQ browser control plugins for DSH, sharing one CDP core. | JavaScript | 0 | — | 2026-12-03 |
 | [wanwujiehuyi-web/dsh-omni-browser](https://github.com/wanwujiehuyi-web/dsh-omni-browser) | Drive a real Chrome and bundle the DOM, accessibility tree, HAR with response bodies, console logs, storage, screenshots, PDF and screencast into one self-contained evidence folder. | JavaScript | 0 | MIT | 2026-11-05 |
 | [Wayne536/dsh-downloads](https://github.com/Wayne536/dsh-downloads) | DSH 下载插件：Web 界面右下角下载卡片，粘贴链接即可下载并实时显示大小、速度与剩余时间，另提供 download_file / watch_download / download_control 三个会话工具。 | JavaScript | 0 | MIT | 2026-11-25 |
@@ -458,6 +460,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [yacuo/newhot-plugin](https://github.com/yacuo/newhot-plugin) | NewHot 按发布时间整理大模型、AI 编程、AI 办公、AI 创作与故障排查领域的官方动态。 | TypeScript | 0 | MIT | 2026-11-30 |
 | [yangdw2024/hpc-web-copilot](https://github.com/yangdw2024/hpc-web-copilot) | Zero-hardcoding AI Agent copilot for university Web HPC portals (KKVIEW/AC Console/Open OnDemand/Slurm) via CDP + xterm.js kernel bridging | JavaScript | 0 | MIT | 2026-12-05 |
 | [yangdw2024/local-browser-mcp](https://github.com/yangdw2024/local-browser-mcp) | Least-privilege MCP server &amp; DSH bundle connecting AI agents (DSH, Codex, Antigravity, Doubao/Trae, Claude, Cursor) to an isolated Research Profile or your local Chrome/Edge/Brave over CDP — with domain allowlists, write guards, and prompt-injection defense | TypeScript | 0 | MIT | 2026-12-01 |
+| [yangzexuan-cc/dsh-deepseek-chat](https://github.com/yangzexuan-cc/dsh-deepseek-chat) | DeepSeek Q&amp;A for DSH: web research through DeepSeek chat (chat-demo engine), scoped deepseek_chat_ask/history/transcript tools, right-sidebar workbench, all settings in DSH. | TypeScript | 0 | MIT | 2026-12-05 |
 | [yelinos/dsh-chrome-bridge](https://github.com/yelinos/dsh-chrome-bridge) | Codex Chrome extension-style browser control for DeepSeek Harness: per-domain approval, one tab group per session, real mouse and keyboard input, inline screenshots. | JavaScript | 0 | MIT | 2026-11-05 |
 | [YePpHa/dsh-web-search-kagi](https://github.com/YePpHa/dsh-web-search-kagi) | Kagi Search v1 provider for the DeepSeek Harness. | JavaScript | 0 | — | 2026-09-30 |
 | [yfy12306/dsh-keenable-search](https://github.com/yfy12306/dsh-keenable-search) | DSH 插件：Keenable 免费公共搜索 API 注册为 web-search provider（无需 key） | JavaScript | 0 | MIT | 2026-10-30 |

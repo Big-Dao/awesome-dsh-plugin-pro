@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -465,6 +465,14 @@
     "jaffe2718/s1cap": {
       "reason": "research prototype (M1 observation mode), no published install path",
       "date": "2026-12-05"
+    },
+    "astrakhantseva/skills": {
+      "reason": "纯技能包（俄语房产评估 SKILL.md 集，放 .dsh/skills 由宿主加载），无 dsh plugin 安装目标",
+      "date": "2026-12-06"
+    },
+    "jmctsh/dsh-ui-desktop-pet": {
+      "reason": "模块源码仓库（@deepseek-ai/dsh-client-ui-desktop-pet，供宿主工程集成开发：git clone + npm install + 源码接入），非 dsh plugin add 可安装插件",
+      "date": "2026-12-06"
     }
   }
 }

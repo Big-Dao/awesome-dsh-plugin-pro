@@ -4,9 +4,9 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **937**
+- 本册收录 / Entries in this volume: **940**
 - 快照日期 / Snapshot date: **2026-12-05 UTC**
-- 最近人工复核 / Last review merge: **2026-12-05**
+- 最近人工复核 / Last review merge: **2026-12-06**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -338,6 +338,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [notxart/dsh-nvrun](https://github.com/notxart/dsh-nvrun) | DeepSeek Harness (DSH) NVIDIA runner | JavaScript | 1 | MIT | 2026-11-25 |
 | [null0xfff/dsh-bash](https://github.com/null0xfff/dsh-bash) | DSH plugin extracted from dsh-ops: publishes ops_bash over a resolved bash with the host sandbox, spill and job semantics. | JavaScript | 1 | MIT | 2026-11-16 |
 | [nyvaelefluffRuaRua/dsh-skill-mcp-nexus](https://github.com/nyvaelefluffRuaRua/dsh-skill-mcp-nexus) | DSH 面板：在一个界面里统一管理 skill 与 MCP。全局/工作区/会话三层开关、别名备注、分组、悬停提示、自建 MCP 服务器。 | JavaScript | 1 | MIT | 2026-11-13 |
+| [Octopustank/dsh-scratch-space](https://github.com/Octopustank/dsh-scratch-space) | 为 DeepSeek Harness 的每个会话提供专属临时工作目录，Agent 的中间文件不再散落各处，并由插件按空闲时间自动清理。Gives every DeepSeek Harness session a dedicated scratch directory so intermediate files stay in one place and are auto-cleaned when idle, instead of being scattered across the system. | TypeScript | 1 | MulanPSL-2.0 | 2026-12-05 |
 | [ohmykreee/dsh-llm-retry-boost](https://github.com/ohmykreee/dsh-llm-retry-boost) | Unlimited capped-backoff retries for transient model-request failures, with configuration-class failures kept on the shipped retry policy. | JavaScript | 1 | MIT | 2026-11-13 |
 | [OldQin-Family/GitHub-ShipGo](https://github.com/OldQin-Family/GitHub-ShipGo) | GitHub/Gitee 发布准备 Skill：三站式问卷、自动准备与发布前核对。 | Python | 1 | MIT | 2026-11-20 |
 | [OldQin-Family/PortWrench](https://github.com/OldQin-Family/PortWrench) | 端口扳手 PortWrench — Windows 端口管理与进程对照：端口扫描、进程定位、规则保护、只读台账（DSH 插件） | Python | 1 | MIT | 2026-11-20 |
@@ -662,6 +663,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [qingyou002/dsh-git-commit](https://github.com/qingyou002/dsh-git-commit) | DSH slash command /commit: stages all changes, summarizes the staged diff with the session model, and commits; no browser UI required, with a local fallback when the model call fails. | JavaScript | 0 | MIT | 2026-09-27 |
 | [Qingzhou-Joshua/dsh-dev-toolbox](https://github.com/Qingzhou-Joshua/dsh-dev-toolbox) | DSH (the agent harness) sidebar dev toolbox: 77 tools — JSON/formatters/URL/encode-decode/hash/crypto/text/number/datetime/random/color/device/HTML reference. Pure browser-side, zero network requests. | JavaScript | 0 | MIT | 2026-11-06 |
 | [qinshige/dsh-performance-guard](https://github.com/qinshige/dsh-performance-guard) | Host and Web performance diagnostics, repeated plugin-isolation campaigns, and safe recovery for DeepSeek Harness. | TypeScript | 0 | MIT | 2026-08-31 |
+| [QiNuoTu/dsh-godot-bridge](https://github.com/QiNuoTu/dsh-godot-bridge) | DSH 插件：通过 TCP 交互服务器驱动Godot 4.x ；17 个工具，覆盖场景检视，场景搭建、输入注入、截图、eval、无头运行与项目文件编辑。 | GDScript | 0 | MIT | 2026-12-05 |
 | [QinXi-ai/dsh-codex-import](https://github.com/QinXi-ai/dsh-codex-import) | Read-only Codex setup compatibility scanner for DeepSeek Harness | JavaScript | 0 | MIT | 2026-09-12 |
 | [qinyu765/dsh-llm-auto-route](https://github.com/qinyu765/dsh-llm-auto-route) | Provider discovery, matching, health checks, and pre-output failover for DeepSeek Harness | TypeScript | 0 | MIT | 2026-09-12 |
 | [qipenglin/dsh-web-access](https://github.com/qipenglin/dsh-web-access) | Optional Web access authentication plugin for DeepSeek Harness | JavaScript | 0 | MIT | 2026-08-29 |
@@ -740,6 +742,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [rubyzhao666/dsh-prd-generator](https://github.com/rubyzhao666/dsh-prd-generator) | PRD Generator for DeepSeek Harness: clarification → PRD → ralph-compatible prd.json → acceptance checklist. | JavaScript | 0 | NOASSERTION | 2026-11-10 |
 | [ruihe774/dsh-agent-attribution](https://github.com/ruihe774/dsh-agent-attribution) | A dsh plugin that tells agents how to attribute the git commits and pull requests they create, with the model name filled in automatically | JavaScript | 0 | Unlicense | 2026-12-05 |
 | [rumilhz/dsh-pylon-trae](https://github.com/rumilhz/dsh-pylon-trae) | Trae LLM provider for DeepSeek Harness: reads the credential an already signed-in Trae desktop/CLI wrote, serves an OpenAI-compatible endpoint on a fixed loopback port, and seeds one editable provider entry on the models page. Never writes Trae data. | TypeScript | 0 | NOASSERTION | 2026-10-17 |
+| [runnerrjg/dsh-coder](https://github.com/runnerrjg/dsh-coder) | A VS Code–style code mode plugin for DeepSeek Harness: explorer, multi-tab Monaco editor, inline agent-edit review with per-hunk and whole-file accept, embedded chat and a terminal, plus an authenticated write API over the read-only workspace files. | TypeScript | 0 | — | 2026-12-05 |
 | [runseal-labs/dsh-tool-runseal](https://github.com/runseal-labs/dsh-tool-runseal) | RunSeal 沙箱插件：为 dsh 提供 OS 原生策略执行边界（Windows/macOS/Linux） \| RunSeal sandbox provider for DeepSeek Harness — OS-native policy-enforced command execution | TypeScript | 0 | MIT | 2026-10-23 |
 | [ruochen361/dsh-script-runner](https://github.com/ruochen361/dsh-script-runner) | 把本机脚本变成带参数表单的按钮：填参数、跑进程、实时看输出、保留可回放的运行记录——人和 agent 共用同一个 runner。 | JavaScript | 0 | MIT | 2026-12-04 |
 | [rush-db/agent-plugins](https://github.com/rush-db/agent-plugins) | RushDB for AI coding agents: Claude Code, Codex, Gemini CLI, Qwen Code, Antigravity, Pi and DeepSeek Harness. MCP tools, skills and optional automatic context. | TypeScript | 0 | Apache-2.0 | 2026-11-15 |

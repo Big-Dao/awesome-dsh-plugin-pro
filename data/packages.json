@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "entries": {
     "00080000/dsh-project-memory": {
       "packages": [
@@ -31361,26 +31361,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "yuioi666/dsh-plugin-model-capability": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-plugin-model-capability",
-          "command": "dsh plugin --profile web add dsh-plugin-model-capability",
-          "install": "dsh-plugin-model-capability"
-        },
-        {
-          "profile": "default",
-          "source": "npm:dsh-plugin-model-capability",
-          "command": "dsh plugin add dsh-plugin-model-capability",
-          "install": "dsh-plugin-model-capability"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-18",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
     "zhang-tod/dsh-codebuddy": {
       "packages": [],
       "status": "readme-verified",
@@ -43068,20 +43048,6 @@
       "status": "readme-verified",
       "verified_date": "2026-11-19",
       "verified_via": "README + npm registry"
-    },
-    "b8yg7vjstj-ctrl/dsh-llamacpp-bridge": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:b8yg7vjstj-ctrl/dsh-llamacpp-bridge",
-          "install": "https://github.com/b8yg7vjstj-ctrl/dsh-llamacpp-bridge",
-          "command": "dsh plugin --profile web add github:b8yg7vjstj-ctrl/dsh-llamacpp-bridge"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-11-19",
-      "verified_via": "manifest@d60429f6e61c",
-      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
     },
     "arnen7000/dsh-workbuddy-websearch": {
       "packages": [
@@ -109334,19 +109300,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "gcluffy/dsh-session-cleanup-pro": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/gcluffy/dsh-session-cleanup-pro",
-          "source": "github:gcluffy/dsh-session-cleanup-pro",
-          "command": "dsh plugin --profile web add github:gcluffy/dsh-session-cleanup-pro"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
     "omdsh-dev/dsh-pr-inbox": {
       "packages": [
         {
@@ -119219,19 +119172,6 @@
           "install": "https://github.com/DaYePython/dsh-input-optimize",
           "source": "github:DaYePython/dsh-input-optimize",
           "command": "dsh plugin --profile web add github:DaYePython/dsh-input-optimize"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
-    "ningyuanlee/dsh-tavily-mcp": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/NingYuanLee/dsh-tavily-mcp",
-          "source": "github:NingYuanLee/dsh-tavily-mcp",
-          "command": "dsh plugin --profile web add github:NingYuanLee/dsh-tavily-mcp"
         }
       ],
       "status": "readme-verified",
@@ -152465,20 +152405,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "gwsbhqt/dsh-insight": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "@gwsbhqt/dsh-insight",
-          "source": "npm:@gwsbhqt/dsh-insight",
-          "command": "dsh plugin --profile web add @gwsbhqt/dsh-insight"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
     "ddtcorex/maestro-reviewer": {
       "packages": [
         {
@@ -154590,20 +154516,6 @@
           "install": "dsh-agent-lang",
           "source": "npm:dsh-agent-lang",
           "command": "dsh plugin --profile web add dsh-agent-lang"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
-    "yuioi666/dsh-conversation-nav-dots": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "dsh-conversation-nav-dots",
-          "source": "npm:dsh-conversation-nav-dots",
-          "command": "dsh plugin --profile web add dsh-conversation-nav-dots"
         }
       ],
       "status": "readme-verified",
@@ -170184,20 +170096,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "ningyuanlee/dsh-alibaba-mcp": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "dsh-alibaba-mcp",
-          "source": "npm:dsh-alibaba-mcp",
-          "command": "dsh plugin --profile web add dsh-alibaba-mcp"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
     "ivan4242/dsh-plugin-ssh-remote": {
       "packages": [
         {
@@ -174468,20 +174366,6 @@
           "install": "dsh-super-cards",
           "source": "npm:dsh-super-cards",
           "command": "dsh plugin --profile desktop add dsh-super-cards"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
-    "ningyuanlee/dsh-context7-mcp": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "dsh-context7-mcp",
-          "source": "npm:dsh-context7-mcp",
-          "command": "dsh plugin --profile web add dsh-context7-mcp"
         }
       ],
       "status": "readme-verified",
@@ -197738,15 +197622,6 @@
       "install_mode": "manual",
       "manual_instructions": "README 文档化 npm 名 dsh-plugin-mermaid-preview，registry 404（corpus sweep 2026-11-21 核验）；发布后可恢复 npm 映射。"
     },
-    "aytacbilgisayar-hub/dsh-locale-tr": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "npm 名 dsh-locale-tr 的 registry repository 指向 aytacbilgisayar-hub/dsh-locale-tr（他人包，corpus sweep 2026-11-21 核验）——同名不同主，不录。"
-    },
     "losecher/dsh-context-doctor": {
       "packages": [],
       "status": "readme-verified",
@@ -207638,15 +207513,6 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "npm 名 dsh-plugin-feishu 的 registry repository 指向 suveng/dsh-plugin-feishu（他人包，corpus sweep 2026-11-21 核验）——同名不同主，不录。"
-    },
-    "mihomooo/dsh-persona-panel": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "README 安装目标未能通过自动核验；转人工说明。"
     },
     "willmylife/dsh-model-connection-test": {
       "packages": [],
@@ -218551,15 +218417,6 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "README 文档化 npm 名 dsh-gloss，registry 404（corpus sweep 2026-11-21 核验）；发布后可恢复 npm 映射。"
-    },
-    "demoliisher/dsh-remote-over-tailnet": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "README 文档化 npm 名 dsh-remote-over-tailnet，registry 404（corpus sweep 2026-11-21 核验）；发布后可恢复 npm 映射。"
     },
     "fukangz/bilibili-subtitles": {
       "packages": [],
@@ -258350,19 +258207,6 @@
       "verified_date": "2026-11-29",
       "verified_via": "README@HEAD"
     },
-    "chelungung/dsh-memory-shelf": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "dsh-memory-shelf",
-          "source": "npm:dsh-memory-shelf",
-          "command": "dsh plugin add dsh-memory-shelf"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-29",
-      "verified_via": "README@HEAD"
-    },
     "chenjunyi000/dsh-agent-hub": {
       "packages": [
         {
@@ -284093,20 +283937,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "hujiajunyu-lab/dsh-wanxiang-hall": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:hujiajunyu-lab/dsh-wanxiang-hall",
-          "command": "dsh plugin --profile web add github:hujiajunyu-lab/dsh-wanxiang-hall",
-          "install": "https://github.com/hujiajunyu-lab/dsh-wanxiang-hall"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-04",
-      "verified_via": "manifest@package.json#dsh @master",
-      "verified_by": "ci-auto"
-    },
     "huodian4/dsh-compass": {
       "packages": [
         {
@@ -291351,6 +291181,255 @@
       "status": "repo-fallback",
       "verified_date": "2026-12-05",
       "verified_via": "manifest@43a8c0120ecb",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "499596849-jpg/arcdream-hub": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = 从 Releases 下载 zip（内置 node_modules）解压，双击 启动数字中枢.cmd（或 npm start）起本地 hub（127.0.0.1:4787）；plugin/ 目录携带 dsh-xinhu-hub bundle，README 未记载 dsh plugin add 命令"
+    },
+    "jonah791/dsh-agent-evolve": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = 放进自研插件家园 self-plugins/，在目标 profile 的 package.json 加 \"dsh-agent-evolve\": \"link:<工作区>/self-plugins/dsh-agent-evolve\"，再挂 cordis.patch.yml"
+    },
+    "jonah791/dsh-agent-llm-retry": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = 放进 self-plugins/，profile package.json 加 \"dsh-agent-llm-retry\": \"link:<工作区>/self-plugins/dsh-agent-llm-retry\"，再挂 cordis.patch.yml"
+    },
+    "jonah791/dsh-agent-skill-forge": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = 放进 self-plugins/，profile package.json 加 link 依赖，npm install && npm run build 后挂 cordis.patch.yml"
+    },
+    "jonah791/dsh-agent-telegram": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = 放进 self-plugins/，profile package.json 加 link 依赖，npm install && npm run build，凭据入 .credentials.yaml refs 或组合 patch 后挂 cordis.patch.yml"
+    },
+    "jonah791/dsh-agent-webops": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = profile package.json 加 \"dsh-agent-webops\": \"link:<工作区>/self-plugins/dsh-agent-webops\"，再挂 cordis.patch.yml（browserBin 等写进组合 config）"
+    },
+    "jonah791/dsh-anima-tags": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = profile package.json 加 \"dsh-anima-tags\": \"link:<工作区>/self-plugins/dsh-anima-tags\"，再挂 cordis.patch.yml（tagsBin 指向本机 danbooru-tags exe）"
+    },
+    "jonah791/dsh-clyan": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = profile package.json 加 \"dsh-clyan\": \"link:<工作区>/self-plugins/dsh-clyan\"，再挂 cordis.patch.yml（clyanBin 指向本机 clyan CLI）"
+    },
+    "jonah791/dsh-comfyui": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = 本机 ComfyUI + AMB 插件就绪后按 README 配置 comfyuiDir/comfyuiPython/comfyuiPort 挂载；README 未记载 dsh plugin add 公共安装命令"
+    },
+    "jonah791/dsh-freelance-radar": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = 放进 self-plugins/，profile package.json 加 link 依赖，挂 cordis.patch.yml（web profile patch 行）"
+    },
+    "jonah791/dsh-life-core": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = profile package.json 加 \"dsh-life-core\": \"link:<工作区>/self-plugins/dsh-life-core\"，再挂 cordis.patch.yml（primaryPort/taskboardFile 写进组合 config）"
+    },
+    "jonah791/dsh-prompt-defense": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = dsh plugin --profile web add link:<工作区>/self-plugins/dsh-prompt-defense（README 原文；npm install && npm run build 先行）"
+    },
+    "jonah791/dsh-red-team": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = 放进 self-plugins/，profile package.json 加 link 依赖，挂 cordis.patch.yml（agent 预设行）"
+    },
+    "jonah791/dsh-session-eject": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = 放进 self-plugins/，profile package.json 加 link 依赖，挂 cordis.patch.yml（agent 预设行）"
+    },
+    "jonah791/dsh-tool-wsl": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = profile package.json 加 \"dsh-tool-wsl\": \"link:E:/alice/self-plugins/dsh-tool-wsl\"（README 原文形态），挂 agent 预设行"
+    },
+    "joshua05100413-cmd/dsh-acidcore-plugins": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = 设置 → 插件 → 添加插件 填插件目录绝对路径（如 D:\\Harness plugin\\dsh-acid-core），或 node tools\\install-profile.mjs 写 link: 依赖 + bundle 行"
+    },
+    "just-mx/claude-dsh-bridge": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = plugin_manager install_bundle target=<这个包目录的绝对路径>（README 原文；装完在 Plugins 页启用 Claude Code Sessions）"
+    },
+    "kcx520/dsh-plugins": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = 把各子目录（ask-always/pause-resume/peak-guard/comfyui/project-manager/pet-bridge）放到任意位置，在 profile package.json 加 link: 依赖（如 \"@local/dsh-pause-resume\": \"link:C:/path/to/pause-resume\"），pnpm install --dir ~/.dsh/profiles/<profile> 后重启（README 原文）"
+    },
+    "kinglhy2006/dsh-crt-theme": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "标准 cordis 插件形态（cordis.patch.yml + index.js/client.js + locale），仓库无 README，无文档化安装命令"
+    },
+    "kolezka/claude-performance-analyzer": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "主产物 = ClaudeTelemetry 菜单栏应用（brew install --cask kolezka/tap/claude-telemetry）；DSH 面板 = dsh plugin add file:/absolute/path/to/claude-performance-analyzer/dsh（本地目录，README 原文）"
+    },
+    "kolezka/self-improvement-loop": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "README 安装主推 Claude Code（claude plugin install self-improvement-loop@kolezka）；DSH 侧 dsh/ 目录为标准 bundle（cordis.patch.yml + client.js/index.js），README 未文档化 dsh plugin 安装步骤"
+    },
+    "l-da-da/credit-board": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = git clone 后 powershell -NoProfile -ExecutionPolicy Bypass -File .\\credit-board\\install.ps1（复制到 %LOCALAPPDATA%\\credit-board 并注册计划任务），再 dsh plugin --profile web add \"$env:LOCALAPPDATA\\credit-board\\plugin\"；README 明示不可直接 add 仓库内 plugin 目录（checkinDir 占位符需 install.ps1 替换）"
+    },
+    "leex852/dsh-plugins": {
+      "packages": [
+        {
+          "profile": "default",
+          "source": "github:LeeX852/dsh-plugins#path:/artifacts-center",
+          "command": "dsh plugin add github:LeeX852/dsh-plugins#path:/artifacts-center",
+          "install": "https://github.com/LeeX852/dsh-plugins#path:/artifacts-center"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "linxsy-code/dsh-plugin-window-input": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = git clone 后编辑 cordis.yml 把 name 指向本机克隆路径（file:///…/src/index.ts），从宿主 checkout 根目录 pnpm dsh web --patch <path>/cordis.yml"
+    },
+    "littlemosquito123/reportgem-global-research": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:littlemosquito123/reportgem-global-research#path:/dsh-plugin",
+          "command": "dsh plugin --profile web add github:littlemosquito123/reportgem-global-research#path:/dsh-plugin",
+          "install": "https://github.com/littlemosquito123/reportgem-global-research#path:/dsh-plugin"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "eastnexus-dev/dsh-llamacpp-bridge": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:EastNexus-Dev/dsh-llamacpp-bridge",
+          "install": "https://github.com/EastNexus-Dev/dsh-llamacpp-bridge",
+          "command": "dsh plugin --profile web add github:EastNexus-Dev/dsh-llamacpp-bridge"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-11-19",
+      "verified_via": "manifest@d60429f6e61c",
       "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
     }
   }

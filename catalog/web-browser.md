@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **642**
+- 本册收录 / Entries in this volume: **644**
 - 快照日期 / Snapshot date: **2026-12-06 UTC**
-- 最近人工复核 / Last review merge: **2026-12-06**
+- 最近人工复核 / Last review merge: **2026-12-07**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -203,6 +203,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [173787247/dsh-wsl-playwright](https://github.com/173787247/dsh-wsl-playwright) | Headless Playwright fetch (title + body text) in WSL. | JavaScript | 1 | MIT | 2026-11-12 |
 | [1bailan/dsh-plugin-boss-zhipin](https://github.com/1bailan/dsh-plugin-boss-zhipin) | DeepSeek Harness plugin: BOSS鐩磋仒 automated job application skill (profile-driven screening, Kimi WebBridge, resumable runs, HTML reports). | Python | 1 | MIT | 2026-11-20 |
 | [3309602454/dsh-edge-pilot](https://github.com/3309602454/dsh-edge-pilot) | Drive the system Microsoft Edge from DeepSeek Harness: observe, click, type, scroll, screenshot, save-as, download, and replay saved skills. | JavaScript | 1 | MIT | 2026-11-30 |
+| [42ans/Ipsenav-browser](https://github.com/42ans/Ipsenav-browser) | 给 LLM 的人类等价浏览器 I/O 层：Chrome 指纹仿真 + 拟人输入与时序，核心引擎 + DSH 插件。 | JavaScript | 1 | GPL-3.0 | 2026-12-06 |
 | [745403lkh/dsh-ai-browser](https://github.com/745403lkh/dsh-ai-browser) | 基于 DeepSeek Harness 的 AI 浏览器，主打比其它 AI 浏览器更精细的权限管理：四档窗口权限 × 按工作区隔离的站点名单，支持域名/子域/路径精确匹配与逐站点「无需授权访问」；同时支持内嵌浏览、多标签和下载管理。 / An AI browser for DeepSeek Harness with finer-grained permission control: four window levels x per-workspace site lists, domain/subdomain/path matching and per-site no-auth toggles, plus embedded browsing, tabs and downloads. | JavaScript | 1 | MIT | 2026-11-01 |
 | [7gzgn/dsh-douyin-publish](https://github.com/7gzgn/dsh-douyin-publish) | Take a local video all the way to a Douyin creator post: open the upload page, trigger the picker, hand the file over with verification, fill the title, set visibility - then stop before publishing unless explicitly told to publish. | JavaScript | 1 | MIT | 2026-11-05 |
 | [81502063-dev/dsh-3min](https://github.com/81502063-dev/dsh-3min) | 新闻三分钟 · DSH 编稿工作台：按《互联网新闻信息稿源单位名单》抓取、三轴打分、编稿、成稿导出 | JavaScript | 1 | MIT | 2026-11-23 |
@@ -304,6 +305,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [Kerberos255/dsh-web-search-router](https://github.com/Kerberos255/dsh-web-search-router) | Multi-provider web_search router for DeepSeek Harness with prioritized fallback, cooldowns and host-managed credentials. | JavaScript | 1 | MIT | 2026-11-07 |
 | [kilo-s/dsh-rank-scan](https://github.com/kilo-s/dsh-rank-scan) | DSH 扫榜插件：多站小说榜单采集 + 本地变化分析 + 面板；零运行时依赖 | JavaScript | 1 | BSD-3-Clause | 2026-11-06 |
 | [KKhxr/dsh-plugin-bilibili](https://github.com/KKhxr/dsh-plugin-bilibili) | dsh-plugin-bilibili | Python | 1 | MIT | 2026-11-15 |
+| [krfenz/dsh-ainews](https://github.com/krfenz/dsh-ainews) | AI 早茶 · 输入栏里的本周 AI 前沿与每天一学 AI 基础：点一条复制关键词，单击看答案、双击换一张。English: AI news + AI-basics cards in the composer dock. | JavaScript | 1 | MIT | 2026-12-06 |
 | [Kun-Fox/dsh-foxy-bili](https://github.com/Kun-Fox/dsh-foxy-bili) | 基于Foxy的Ai自主刷B站与评论插件 | JavaScript | 1 | MIT | 2026-12-01 |
 | [Kydon-ai/dsh-kydon-bilibili](https://github.com/Kydon-ai/dsh-kydon-bilibili) | 用于bilibili的大肥鱼插件，支持ASR视频字幕读取，回复评论，主动阅读视频 | TypeScript | 1 | MIT | 2026-11-11 |
 | [Kyuseilee/dsh-infobridge](https://github.com/Kyuseilee/dsh-infobridge) | 在Deepseek Harness打造你的每日信息差助理 | JavaScript | 1 | MIT | 2026-12-05 |

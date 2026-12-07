@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -473,6 +473,50 @@
     "jmctsh/dsh-ui-desktop-pet": {
       "reason": "模块源码仓库（@deepseek-ai/dsh-client-ui-desktop-pet，供宿主工程集成开发：git clone + npm install + 源码接入），非 dsh plugin add 可安装插件",
       "date": "2026-12-06"
+    },
+    "loner1024/deepseek-harness-sdk-rs": {
+      "reason": "Rust SDK crate（cargo add deepseek-harness-sdk-rs）用于以 JSON-RPC 驱动 dsh CLI，是开发库不是可安装插件",
+      "date": "2026-12-07"
+    },
+    "mbj733/dsh-subagent-mcp": {
+      "reason": "无状态 MCP 桥：外部客户端（Codex/Claude Code）经 npx -y github:… 起 headless DSH；DSH 侧零安装（--patch overlay，不改 profile）",
+      "date": "2026-12-07"
+    },
+    "mikuniemo/dsh-skill-router": {
+      "reason": "零依赖 Node CLI（npx github:… 运行）重组技能目录降常驻 token；本身不是可安装插件",
+      "date": "2026-12-07"
+    },
+    "mizumic/driftmon": {
+      "reason": "独立 Node 后端漂移监测 CLI；可选被动层插件在另一仓库（dsh-system-fingerprint），本仓无安装目标",
+      "date": "2026-12-07"
+    },
+    "mmmmaru/dsh-vscode-sidebar": {
+      "reason": "VS Code 扩展（marketplace 安装）复用本机 dsh web host 渲染侧边栏；不是 dsh plugin 可安装目标——同时走剔除流程",
+      "date": "2026-12-07"
+    },
+    "momojie-s/deepseek-harness-101": {
+      "reason": "个人插件开发集：自研插件以 git submodule 挂各自仓库 + 使用心得文档；合集本身无安装目标",
+      "date": "2026-12-07"
+    },
+    "mooling0602/awesome-mooling-dsh-plugins": {
+      "reason": "作者自述插件清单 + 自建第三方索引源（mynpm.staringplanet.top）；awesome-list/目录站不是可安装插件——同时走剔除流程",
+      "date": "2026-12-07"
+    },
+    "myng-i/dsh-trae-agent-team": {
+      "reason": "单文件技能：curl SKILL.md 到 ~/.dsh/skills/ 即装（ astrakhantseva/skills 先例），无 bundle/npm 安装目标",
+      "date": "2026-12-07"
+    },
+    "nokorinnishikino/kidai-plugin-remote": {
+      "reason": "DSH 外部救援/插件管理器（自起 web UI 或桌面客户端 exe，DSH 挂了也能用）；不装进 DSH，无 dsh plugin 目标",
+      "date": "2026-12-07"
+    },
+    "majidasgharitabrizi/credence": {
+      "reason": "独立 durable agent 记忆/任务运行时框架（npm run demo 体验），无文档化 DSH 插件安装路径",
+      "date": "2026-12-07"
+    },
+    "phoenixlucky/chrome-mcp-bridge-2026-skill": {
+      "reason": "Chrome MCP 桥接生成器（node install.js 生成 .mcp.json）+ SKILL.md，面向外部 AI 客户端；不是 dsh plugin 安装目标",
+      "date": "2026-12-07"
     }
   }
 }

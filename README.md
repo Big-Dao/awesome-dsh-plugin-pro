@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-06 共收录 **33323** 个经核实的仓库。它们长这样：
+截至 2026-12-06 共收录 **33537** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 33323))
-    界面与体验 · 8292
+  root((DSH 插件生态 33537))
+    界面与体验 · 8345
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 5570
+    Agent 自动化与工作流 · 5606
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 5267
+    开发者工具 · 5303
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 3666
+    实用工具与其他 · 3675
       文件与编码
       格式转换
-    知识与研究 · 2294
+    知识与研究 · 2314
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2274
+    设计媒体与视觉 · 2291
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 1966
+    集成与分享 · 1980
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1799
+    生态与资源 · 1811
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1139
+    网页与浏览器 · 1144
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
-    多 Agent 编排协作 · 1056
+    多 Agent 编排协作 · 1068
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
@@ -355,14 +355,14 @@ mindmap
 近期筛选收录的新项目，不定期更新：
 
 | 项目 | 简介 | 创建日期 |
-| [Herdeny/dsh-quickfind](https://github.com/Herdeny/dsh-quickfind) | 本地聊天搜索：会话内查找加全局标题正文检索，拼音首字母、错字容错与离线 BGE 语义，全程不出本机。 | 2026-12-05 |
-| [sdwy4414/dsh-subs](https://github.com/sdwy4414/dsh-subs) | 本地字幕流水线：读内嵌字幕轨、语音转写、OCR 内封字幕，翻译成双语 SRT 后回写视频，只有文本进模型。 | 2026-12-05 |
-| [xiaomage2006/dsh-tether-relay](https://github.com/xiaomage2006/dsh-tether-relay) | 手机直连电脑读写真实 DSH 会话：Bearer 令牌加可选隧道，不在手机上复制一份对话。 | 2026-12-05 |
-| [undy-mosq/dsh-msg-pipeline](https://github.com/undy-mosq/dsh-msg-pipeline) | 会话与 QQ、微信双向投递：纯文本最终回复、异步子代理工具与扫码登录。 | 2026-12-05 |
-| [KK-SUPERstar/dsh-email-Bot](https://github.com/KK-SUPERstar/dsh-email-Bot) | 邮箱与会话双向桥接：IMAP 收信投进指定会话，回复经 SMTP 回到你的手机邮件客户端。 | 2026-12-05 |
-| [Laurent928/dsh-thinking-guard](https://github.com/Laurent928/dsh-thinking-guard) | 思考通道空转守卫：只剥离「做。/好。」式占位填充行不动正文，真实卡死才打断。 | 2026-11-23 |
-| [shalockcurry-sketch/dsh-study-workbench](https://github.com/shalockcurry-sketch/dsh-study-workbench) | 通用学习工作台：五个右侧栏面板、间隔复习、错题队列与可替换专业包，学习流程装进 DSH。 | 2026-12-04 |
-| [runnerrjg/dsh-coder](https://github.com/runnerrjg/dsh-coder) | VS Code 式代码模式工作台：资源管理器、Monaco 多标签编辑器、内嵌终端与 agent 对话三栏并排。 | 2026-11-28 |
+| [Fanqi89/dsh-xerj](https://github.com/Fanqi89/dsh-xerj) | 把 XERJ 搜索引擎接进 DSH：25 个检索 MCP 工具（BM25/向量/混合/代码）加安装运维，会话里从零建索引。 | 2026-12-05 |
+| [suspace-lab/dsh-plugin-swarm](https://github.com/suspace-lab/dsh-plugin-swarm) | 多智能体蜂群编排：共享消息板 @mention 唤醒、git worktree 隔离并行、侧栏看板盯进度。 | 2026-12-06 |
+| [42ans/Ipsenav-browser](https://github.com/42ans/Ipsenav-browser) | 拟人浏览器层：Chrome 指纹仿真与拟人输入时序，驱动真实 Chromium 完成外部网页自动化。 | 2026-12-06 |
+| [ds-hu/dsh-better-voice-input](https://github.com/ds-hu/dsh-better-voice-input) | 网页版按住说话：21 个云端与本地识别模型可选，DeepSeek App 式按住说话实时上屏。 | 2026-12-06 |
+| [sunclxxx/dsh-captions](https://github.com/sunclxxx/dsh-captions) | 桥接 Win11 原生实时字幕并流式翻译，桌面悬浮窗双语同显，可导出 SRT。 | 2026-12-06 |
+| [kcylp/dsh-stm32-forge](https://github.com/kcylp/dsh-stm32-forge) | STM32 全链路工具集：.ioc 事务、CubeMX 生成、编译烧录调试与寄存器串口，DSH 加 MCP 双入口。 | 2026-12-06 |
+| [wzmstudio/dsh-comsol](https://github.com/wzmstudio/dsh-comsol) | 在 DSH 侧栏操作 COMSOL 6.1：32 个 MCP 工具改参数跑研究、看三维场并导出 PNG/CSV。 | 2026-12-06 |
+| [mengxing123456789/dsh-plugin-mifit](https://github.com/mengxing123456789/dsh-plugin-mifit) | 在对话界面看小米运动健康数据：运动记录、逐秒心率、睡眠分期与 GPS 轨迹，一键云端同步。 | 2026-12-06 |
 
 ## 📣 作者自荐
 
@@ -393,7 +393,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-06，全量目录收录 **33323** 个仓库、**42** 种主要语言；其中 **30683** 个声明了许可证，**32946** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-06，全量目录收录 **33537** 个仓库、**42** 种主要语言；其中 **30874** 个声明了许可证，**33160** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

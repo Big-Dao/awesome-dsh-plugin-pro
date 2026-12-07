@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **497**
+- 本册收录 / Entries in this volume: **500**
 - 快照日期 / Snapshot date: **2026-12-06 UTC**
-- 最近人工复核 / Last review merge: **2026-12-06**
+- 最近人工复核 / Last review merge: **2026-12-07**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -185,6 +185,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [SongChengMing1/dsh-news](https://github.com/SongChengMing1/dsh-news) | DSH Web GUI 新闻聚合插件：侧边栏入口 + 弹窗聚合国际/AI/科普/历史 RSS 新闻，站内阅读、中英互译、自定义源。A news aggregator plugin for the DeepSeek Harness (DSH) Web GUI: RSS feeds, in-app reading, bilingual translation, custom sources. | TypeScript | 1 | BSD-3-Clause | 2026-08-17 |
 | [startime-ltk/dsh-explorers](https://github.com/startime-ltk/dsh-explorers) | 让 DSH 控制你的浏览器（Chrome / Edge / QQ 浏览器）：MV3 扩展 + 本机回环桥 + 12 个 browser_* 工具。按浏览器分好安装包，装一个就能用。 | JavaScript | 1 | MIT | 2026-11-11 |
 | [suomir1995/dsh-link-collect](https://github.com/suomir1995/dsh-link-collect) | DSH bundle（DeepSeek Harness 插件）：链接收藏 —— 把收藏的链接（标题/简介/图标/标签/正文）持久化为本地 Markdown 收藏夹，带 Web 侧栏页面。 | JavaScript | 1 | MIT | 2026-09-11 |
+| [SwampMechanism/search-search-search-mcp](https://github.com/SwampMechanism/search-search-search-mcp) | An open-source Google Search MCP server for AI agents. Search the web, run parallel queries, extract webpage content, and discover relevant sources for AI-assisted research. | JavaScript | 1 | AGPL-3.0 | 2026-12-06 |
 | [swiftdo/dsh-hotspot](https://github.com/swiftdo/dsh-hotspot) | DeepSeek Harness (DSH) 插件：热点采集、去重、确定性打分与草稿落地，支持侧边栏入口与控制面板 | JavaScript | 1 | — | 2026-11-06 |
 | [tanf1ng/dsh-tool-hackernews](https://github.com/tanf1ng/dsh-tool-hackernews) | Hacker News tool suite (hn_top_stories, hn_search, hn_item) for DeepSeek Harness agents | JavaScript | 1 | MIT | 2026-08-14 |
 | [tang-123-1/dsh-web-scout](https://github.com/tang-123-1/dsh-web-scout) | 给 DeepSeek Harness 的联网检索插件：46 个平台、热搜榜、证据包、MCP 服务。 | JavaScript | 1 | MIT | 2026-11-16 |
@@ -275,6 +276,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [qianchuan-ai/channels-download](https://github.com/qianchuan-ai/channels-download) | WeChat Channels video downloader - local parsing, no external API | Python | 0 | NOASSERTION | 2026-12-03 |
 | [qifenglun1/dsh-plugin-rss](https://github.com/qifenglun1/dsh-plugin-rss) | Folo-inspired RSS and Atom reader plugin for DeepSeek Harness: subscriptions, categories, tags, full text, search, OPML, feed discovery, and DeepSeek AI summaries, translation, classification, and article Q&amp;A. | JavaScript | 0 | MIT | 2026-11-13 |
 | [qijin-3/dsh-annotate](https://github.com/qijin-3/dsh-annotate) | Annotate elements in DSH's built-in browser and send feedback into the current conversation. | JavaScript | 0 | MIT | 2026-11-24 |
+| [qikairo7/dsh-reach](https://github.com/qikairo7/dsh-reach) | DeepSeek Harness 的搜索与抓取，背后多了一整个互联网：各家来源接在一处，装上就能搜、能读 | TypeScript | 0 | MIT | 2026-12-06 |
 | [qinglang-fenglin/dsh-bili-scroll](https://github.com/qinglang-fenglin/dsh-bili-scroll) | DSH 插件：每天替你刷一轮 B站（dsh-bili-scroll 2.4.0 修改版，支持自定义模型 provider） | JavaScript | 0 | MIT | 2026-11-04 |
 | [qingxingLi/dsh-deepseek-webchat](https://github.com/qingxingLi/dsh-deepseek-webchat) | DeepSeek 网页版面板 + deepseek_web_ask 工具/技能，用于 DeepSeek Harness 桌面端 | JavaScript | 0 | MIT | 2026-11-04 |
 | [qinu321/dsh-archive-viewer](https://github.com/qinu321/dsh-archive-viewer) | 已归档DSH（DeepSeek Harness）会话的只读查看器：不取消归档，就能浏览归档列表、阅读完整对话与工具调用。 | JavaScript | 0 | MIT | 2026-10-29 |
@@ -450,6 +452,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [xinstart-1/dsh-search-fusion](https://github.com/xinstart-1/dsh-search-fusion) | Multi-engine search fusion for DeepSeek Harness: lazy fusion, fallback, query cache, custom JSON/MCP engines (Tavily preset). | JavaScript | 0 | MIT | 2026-11-12 |
 | [XIXI-Got/web-visual-editor](https://github.com/XIXI-Got/web-visual-editor) | Edit the page you already have: tweak text, styles, spacing and layout in place, let AI change only what you select, and write changes back to source. DSH plugin + standalone workbench. MIT. | JavaScript | 0 | MIT | 2026-11-12 |
 | [xkzm123/dsh-browser-bridge](https://github.com/xkzm123/dsh-browser-bridge) | Drive your already-running Edge/Chrome from a DeepSeek Harness session — no restart, no CDP. UIA + SendInput + userscript bridge. | PowerShell | 0 | MIT | 2026-11-03 |
+| [xkzm123/dsh-browser-pilot](https://github.com/xkzm123/dsh-browser-pilot) | 让 DeepSeek Harness 直接操控你已经打开的浏览器（MV3 扩展 + 回环 WebSocket，不开 CDP 端口、不重启）· Pilot the Edge/Chrome window you already have open | JavaScript | 0 | MIT | 2026-12-06 |
 | [xliang834/suno-compose-skill](https://github.com/xliang834/suno-compose-skill) | Suno 实操经验技能（DSH 插件 + 普通 skill）：文生歌 / cover / remix / Extend / Replace Section 与常见坑；附 AGENTS 协作契约与能力台账，供多人、多 agent 共同补全。 \| Suno operation know-how as a DSH bundle &amp; plain skill, with an AGENTS collaboration contract and a capability ledger for multi-agent completion. | JavaScript | 0 | MIT | 2026-12-04 |
 | [XPQHyue/dsh-web-split](https://github.com/XPQHyue/dsh-web-split) | DeepSeek 免费网页版分屏插件：本地反向代理 + DSH 内 iframe 面板，不打断当前任务。\| DeepSeek web split: local reverse proxy + in-DSH iframe panel. | JavaScript | 0 | MIT | 2026-08-17 |
 | [xuanyinmu/DshWebSearch](https://github.com/xuanyinmu/DshWebSearch) | use tavily for web_search | JavaScript | 0 | MIT | 2026-08-14 |

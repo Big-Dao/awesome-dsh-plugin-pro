@@ -4,9 +4,9 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1723**
+- 本册收录 / Entries in this volume: **1728**
 - 快照日期 / Snapshot date: **2026-12-06 UTC**
-- 最近人工复核 / Last review merge: **2026-12-06**
+- 最近人工复核 / Last review merge: **2026-12-07**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -946,6 +946,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 | [Hanerson/dsh-promptor](https://github.com/Hanerson/dsh-promptor) | A DeepSeek Harness Web GUI plugin: one click turns your composer draft into a precise prompt, with every change shown before you adopt it. | JavaScript | 0 | MIT | 2026-12-01 |
 | [hanfang5057-byte/co-space](https://github.com/hanfang5057-byte/co-space) | Review agent-proposed edits to personal documents in DeepSeek Harness. | JavaScript | 0 | MIT | 2026-11-24 |
 | [HanneLEE/dsh-agent-state](https://github.com/HanneLEE/dsh-agent-state) | DSH 外置状态机插件 · 幻觉抑制守卫 + 证据背书验证 + 上下文经济 · Structured state machine for long-horizon autonomous agents | TypeScript | 0 | — | 2026-10-09 |
+| [Hannyueh/dsh-plugin-phanes-trust](https://github.com/Hannyueh/dsh-plugin-phanes-trust) | 法涅斯的信任 — 为 DSH 初始系统提示词加入一段信任与责任的叮嘱 | JavaScript | 0 | — | 2026-12-06 |
 | [Hanochhu/dsh-context-offload](https://github.com/Hanochhu/dsh-context-offload) | Context offloading for DeepSeek Harness: consumed tool calls and their results are replaced in the model-visible history by a short stub, while the originals stay in the session log for replay. | JavaScript | 0 | MIT | 2026-09-24 |
 | [haotian-lu-prog/dsh-archived](https://github.com/haotian-lu-prog/dsh-archived) | DSH 已归档会话管理器：插件 + RPC/端到端工具 | JavaScript | 0 | MIT | 2026-10-13 |
 | [HaoyanZhang123/dsh-live-preset-switch](https://github.com/HaoyanZhang123/dsh-live-preset-switch) | DSH skill provider bundle: live agent-preset switching guidance (additive, no lifecycle scripts, no runtime dependencies) | JavaScript | 0 | MIT | 2026-09-11 |
@@ -1071,6 +1072,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 | [Iamwangli/dsh-session-rename](https://github.com/Iamwangli/dsh-session-rename) | 让 agent 能改当前会话的名字 | JavaScript | 0 | MIT | 2026-11-25 |
 | [iamwuzhanglin/dsh-session-recycler](https://github.com/iamwuzhanglin/dsh-session-recycler) | Real session deletion for DeepSeek Harness: delete a conversation record from the Web UI, with a trash bin to restore or purge it. | JavaScript | 0 | MIT | 2026-11-03 |
 | [ICEAXEMAN/dsh-lm-studio-polish](https://github.com/ICEAXEMAN/dsh-lm-studio-polish) | DSH 插件：LM Studio 文风润色 —— DSH 负责思考，本地模型只负责说话 | JavaScript | 0 | MIT | 2026-11-26 |
+| [IceiNate/dsh-anti-empty-error](https://github.com/IceiNate/dsh-anti-empty-error) | Retry an agent turn when the model answers with only tool-call control residue or leaks a tool call into text, instead of ending with nothing. | JavaScript | 0 | MIT | 2026-12-06 |
 | [ichabodcole/dsh-plugin-monitor](https://github.com/ichabodcole/dsh-plugin-monitor) | A Deepseek harness monitor plugin.  | TypeScript | 0 | — | 2026-08-26 |
 | [icrefin/dsh-agent-prompt](https://github.com/icrefin/dsh-agent-prompt) | Edit the AGENTS.md instruction files DeepSeek Harness actually loads - user-global and per-workspace - from a left-sidebar panel in the GUI. | TypeScript | 0 | MIT | 2026-11-08 |
 | [icrefin/dsh-prompt-recall](https://github.com/icrefin/dsh-prompt-recall) | Take the last prompt back in DeepSeek Harness: one click stops the turn, rewinds the conversation to just before it, and returns the text to the composer. | TypeScript | 0 | MIT | 2026-11-08 |
@@ -1650,7 +1652,10 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 | [MingoYung/dsh-building-loop](https://github.com/MingoYung/dsh-building-loop) | DeepSeek Harness preset for task dispatch and evidence-based verification | JavaScript | 0 | — | 2026-11-20 |
 | [MingoYung/dsh-session-concurrency](https://github.com/MingoYung/dsh-session-concurrency) | Per-session Agent inference concurrency controls for DeepSeek Harness. A native composer slider with serial parent/child handoff. | JavaScript | 0 | MIT | 2026-11-05 |
 | [minhaoli/dsh-session-query-vector](https://github.com/minhaoli/dsh-session-query-vector) | Semantic session search backend for DSH, backed by Ollama or any OpenAI-compatible embedding endpoint. | JavaScript | 0 | MIT | 2026-10-17 |
+| [minjian-meng/dsh-harness-evolve](https://github.com/minjian-meng/dsh-harness-evolve) | 让 DSH 从工作中改进 harness，通过真实重跑验证，并热载经过验证的策略。 | TypeScript | 0 | MIT | 2026-10-27 |
+| [MinTTT/dsh-freehand](https://github.com/MinTTT/dsh-freehand) | Freehand agent preset with a shell tool and model-controlled context selection for DeepSeek Harness. | JavaScript | 0 | — | 2026-12-06 |
 | [mioakiyama0809-coder/dsh-context-fold](https://github.com/mioakiyama0809-coder/dsh-context-fold) | Selective range context folding for DeepSeek Harness — fold verification detours into editable dual-layer Markdown archives and hot-sync back in place without losing main-thread context. | JavaScript | 0 | MIT | 2026-11-26 |
+| [MioAkiyamaQAQ/dsh-own-time](https://github.com/MioAkiyamaQAQ/dsh-own-time) | 给它一块不归任何人管的时间：一个会自己醒来的 DSH 心跳插件 | JavaScript | 0 | MIT | 2026-12-06 |
 | [MIOM-2025/dsh-auto-resume](https://github.com/MIOM-2025/dsh-auto-resume) | DSH 崩溃/重启后自动继续未完成的回合：不用再手打「继续」 | JavaScript | 0 | MIT | 2026-11-14 |
 | [MIOM-2025/dsh-offpeak-guard](https://github.com/MIOM-2025/dsh-offpeak-guard) | DSH 峰谷闸门：峰期自动停掉会话、谷期自动续跑，输入框上方带倒计时和开关 | JavaScript | 0 | — | 2026-11-20 |
 | [miorin-chan/dsh-atlas-continuity](https://github.com/miorin-chan/dsh-atlas-continuity) | Review repository changes and history, and keep workspace notes while the agent works. | TypeScript | 0 | MIT | 2026-11-27 |

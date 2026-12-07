@@ -46,12 +46,12 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-06 the catalog lists **33,537** verified repositories. Here is the shape of it:
+As of 2026-12-06 the catalog lists **33,539** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 33537))
-    UI and experience · 8345
+  root((DSH ecosystem 33539))
+    UI and experience · 8346
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
@@ -64,7 +64,7 @@ mindmap
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 3675
+    Utilities and more · 3676
       Files and encodings
       Format conversion
     Knowledge and research · 2314
@@ -393,7 +393,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-06, the catalog lists **33,537** repositories across **42** primary languages; **30,874** declare a license and **33,160** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-06, the catalog lists **33,539** repositories across **42** primary languages; **30,876** declare a license and **33,162** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

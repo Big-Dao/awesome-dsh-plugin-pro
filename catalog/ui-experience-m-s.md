@@ -4,7 +4,7 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2050**
+- 本册收录 / Entries in this volume: **2051**
 - 快照日期 / Snapshot date: **2026-12-06 UTC**
 - 最近人工复核 / Last review merge: **2026-12-07**
 
@@ -1590,6 +1590,7 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [qingfengzxr/dsh-session-flags](https://github.com/qingfengzxr/dsh-session-flags) | Colored, user-named flags for DeepSeek Harness session lists, with a searchable flagged-sessions sidebar panel. | TypeScript | 0 | MIT | 2026-10-21 |
 | [qinghuidaqzp/dsh-workroom](https://github.com/qinghuidaqzp/dsh-workroom) | A pixel room in the DeepSeek Harness sidebar that keeps an eye on your agent: running, waiting for you, done or failed at a glance. Its glass knob switches day, dusk and night and sets how often the agent asks before acting. 小书房 | JavaScript | 0 | MIT | 2026-11-19 |
 | [QingJ01/dsh-attention-inbox](https://github.com/QingJ01/dsh-attention-inbox) | Release candidate: cross-session attention inbox for DeepSeek Harness. | JavaScript | 0 | MIT | 2026-11-04 |
+| [qingweimahuadong/dsh-approval-brief](https://github.com/qingweimahuadong/dsh-approval-brief) | 审批弹窗内的授权说明，外加按只读/低/中/高风险自动审批（默认全关，附免责确认与审计）。Explain DSH approvals and optionally auto-approve them by risk. | JavaScript | 0 | MIT | 2026-12-06 |
 | [qingweimahuadong/dsh-refresh-restart](https://github.com/qingweimahuadong/dsh-refresh-restart) | Adds refresh and restart buttons to the DSH Desktop Windows titlebar, with a quick flash and a refreshed toast after refresh and a restarted toast after the client relaunches. | JavaScript | 0 | MIT | 2026-12-06 |
 | [qingweimahuadong/dsh-shot-attach](https://github.com/qingweimahuadong/dsh-shot-attach) | Screenshot a region with a customizable hotkey and attach it to the DeepSeek Harness composer. 按可自定义热键截图，作为附件插入 DSH 对话。 | JavaScript | 0 | MIT | 2026-12-06 |
 | [qipenglin/dsh-theme-spectrum](https://github.com/qipenglin/dsh-theme-spectrum) | Light and dark theme presets for DeepSeek Harness Web | TypeScript | 0 | MIT | 2026-08-29 |

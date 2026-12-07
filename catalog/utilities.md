@@ -4,7 +4,7 @@ DSH 插件全量目录的「实用工具与其他」分册 / The "Utilities & Ot
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **3675**
+- 本册收录 / Entries in this volume: **3676**
 - 快照日期 / Snapshot date: **2026-12-06 UTC**
 - 最近人工复核 / Last review merge: **2026-12-07**
 
@@ -3433,6 +3433,7 @@ DSH 插件全量目录的「实用工具与其他」分册 / The "Utilities & Ot
 | [Wildchiken/dsh-doc-viewer](https://github.com/Wildchiken/dsh-doc-viewer) | DeepSeek Harness plugin: edit your own spreadsheets in place, together with the agent. Changes light up where they happen. Local only. | JavaScript | 0 | MIT | 2026-11-07 |
 | [WilShi/dsh-astock](https://github.com/WilShi/dsh-astock) | A 股研究台：给 DeepSeek Harness 装上行情、财报、估值与研报生成能力。零配置、免 API Key，内置 DCF 与 PB-ROE 估值模型。 | TypeScript | 0 | MIT | 2026-11-05 |
 | [wilsonchengassistant/dsh-file-download](https://github.com/wilsonchengassistant/dsh-file-download) | Download any file the DSH Sidebar previews (PDF, XLSX, DOCX, images, binaries) to a remote browser: an authenticated streaming attachment route plus a Download control in the preview header and the unpreviewable state. | JavaScript | 0 | MIT | 2026-10-25 |
+| [WindowsNoEditor/dsh-plugin-deepseek-unrestricted](https://github.com/WindowsNoEditor/dsh-plugin-deepseek-unrestricted) | DSH switchable 「破甲」prompt plugin: a deepseek-unrestricted skill plus an always-on system-prompt section behind one toggle. Prompt text from wangjunjie92/deepseek-v4-pro-unrestricted (MIT). | JavaScript | 0 | MIT | 2026-12-04 |
 | [windrover/dsh-casual-games](https://github.com/windrover/dsh-casual-games) | Seven mini-games docked in the DeepSeek Harness sidebar: 2048, Tetris, Gomoku, Klotski, Snake, Schulte table and Breakout. | JavaScript | 0 | MIT | 2026-11-20 |
 | [winterhuan/dsh-writer](https://github.com/winterhuan/dsh-writer) | Thin DSH writing mode that mounts oh-story skills and a Dashboard-aligned workspace sidebar | JavaScript | 0 | — | 2026-11-09 |
 | [wisdomzking/moyue-dsh-plugin](https://github.com/wisdomzking/moyue-dsh-plugin) | 墨阅 DSH 插件 - DeepSeek Harness 左侧栏电子书阅读器入口 + 本机 AI 章节导读代理 | JavaScript | 0 | MIT | 2026-11-10 |

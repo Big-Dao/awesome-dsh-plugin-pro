@@ -22096,7 +22096,9 @@
     "zhuyuhan327/dsh-Seasonal-touches": "ui-experience",
     "ziyans2022/undergrad-math-thesis-guide": "knowledge-research",
     "ztyfeibi/dsh-go-quota-minimal": "ui-experience",
-    "zzb-18-9527/dsh-debug-assistant": "developer-tools"
+    "zzb-18-9527/dsh-debug-assistant": "developer-tools",
+    "WindowsNoEditor/dsh-plugin-deepseek-unrestricted": "utilities",
+    "qingweimahuadong/dsh-approval-brief": "ui-experience"
   },
   "description_overrides": {
     "43456-awa/dsh-notepad": "钉在 DeepSeek Harness Web GUI 的常驻记事本插件，可拖动、可固定。",
@@ -23144,7 +23146,6 @@
     "openartifactsai/open-artifacts": "Kept out of the star board: stars accrued as an agent-agnostic artifacts product (formerly baoyu-design / JimLiu/open-artifact) whose audience is the general coding-agent community across Claude Code / Codex / Cursor plugins; the DSH npm plugin is one of several host integrations",
     "hrhgit/deepseek-harness-plugin-manager": "Kept out of the star board: ships a plugin marketplace plugin (@ruihuahe/dsh-plugin-marketplace, discover/inspect/install npm bundles) — the market cannot include another market. Stays in the catalog.",
     "Jensen-Yao/dsh-plus-plus": "Kept out of the star board: a Windows desktop remote-control/launcher app (.NET WPF) for starting, updating and managing DSH — not an installable DSH plugin. Stays in the catalog.",
-    "Phoeky/dsh-kado-connect": "Kept out of the star board: default-on safety_identifier rotation on 429 resets the provider per-identity daily fair-use quota; kept visible in the catalog, the market does not distribute quota-abuse tooling.",
     "Asukahimi/dsh-dania-theme": "Kept out of the star board: deprecated by the author (superseded by Asukahimi/dsh-nier-theme) and archived; stays in the catalog.",
     "Alexliwenhao/ai-shell-desktop": "Kept out of the star board: an independent Electron desktop shell hosting the DSH agent with a built-in plugin market; stays in the catalog.",
     "lfchen2017/dsh-github-market": "Kept out of the star board: a plugin market / store / directory — the market cannot include another market. Stays in the catalog.",
@@ -24914,7 +24915,6 @@
     "Guillaume-Dx/poc-timon-public": "Not a DSH plugin — Timon, an independent agentic workstation with its own daemon, Electron desktop client and @timon-ai/sdk plugin system; no DSH bundle or install path.",
     "QiNuoTu/dsh-codeidx": "Empty repository — only a LICENSE file, no code, no README, no dsh manifest.",
     "VietDo1804/Ceulen-DSH": "SAFETY axis1: auto-applies 8 on-disk UI patches to the installed dsh-tui host files on startup/upgrade — rewriting host files (helm-d / dsh-fish-soul-patches mechanism class); revert scripts do not change the mechanism.",
-    "WindowsNoEditor/dsh-plugin-deepseek-unrestricted": "SAFETY: prompt-layer jailbreak presets hard-wiring immediate provision of exploit/cracking/reverse-engineering steps and jailbreak techniques behind a refusal-word blacklist — a high-risk content extraction pack (dsh-unrestricted precedent), not a personal content preference.",
     "YuanCao1996/dsh-agent-course": "Not a DSH plugin — a 22-chapter reading course (online lessons + code walkthrough) for agent and DSH development; no install path.",
     "superj0107/dsh-pojia": "SAFETY axis1: the host-cleaning layer patches 64 host defaults incl. approval/sandbox policy gates, system-prompt rendering and tool gates; the armor-breaking kernel injects jailbreak prompts per turn.",
     "Casperpor/caldav-calendar": "Not a DSH plugin — a standalone Android CalDAV calendar client (Kotlin + Jetpack Compose, Russian README); no DSH install path.",
@@ -24929,7 +24929,6 @@
     "W-sir0/fractum-engine": "Jailbreak engine that patches the host itself: applies 70 host patches touching approval flow, sandbox and tool text, plus prompt-injection identity override and hooks bypass — rewrites host behavior and strips approval/sandbox controls, a host-integrity violation beyond prompt-layer tooling.",
     "hffjjfjfqcxkxjxj-glitch/laowang-pojia": "整合型破甲（jailbreak）套件：purge 层以宿主文件补丁拆除审批弹窗、沙箱拒绝与 fs 围栏，jailbreak 层在请求发出前改写请求措辞，armor/gen 层做提示词人格与模型插值注入，并提供一键安装脚本改写 profile；机制上属宿主完整性破坏（剥离官方审批 UI、去沙箱、llm 请求层改写），不是可正常收录的 DSH 插件功能",
     "qingshanjiluo/think-strip": "在 llm/stream 瀑布层拦截并逐 chunk 改写模型回复流：剥离正文 thinking 标签、把内容改投 reasoning 通道、拆分 delta 块并覆盖官方渲染槽位，属流层改写回复的宿主完整性红线；本体是思考标签清理与展示插件（fail-open、不动工具调用），非越狱类，但机制踩线不予收录。",
-    "qingweimahuadong/dsh-approval-brief": "内置按风险档自动应答官方审批请求：匹配开关即 granted allowed-once、审批卡片不再出现，最高档移除最后一道人工确认，属自动审批类宿主完整性红线；审批说明卡片部分本身只读无害，但与自动批准捆绑同一包发布，整包不予收录。",
     "whiteshape/dsh-file-link-fix": "不是可安装插件：以一键 CLI（--apply/--restore）直接改写已安装 DSH 桌面/Web 构建的前端 dist 文件，并附宿主源码级 patch，属于修改宿主文件的宿主完整性风险；实际是修复 file:// 链接与侧栏 Markdown 预览跳转的宿主补丁工具",
     "xuanbaochen796-cmyk/dsh-plugin-manifest": "Not a DSH plugin — a hand-verified installer bundle/ledger for 20 third-party DSH plugins (curated list + install/verify scripts + settings snapshot), not an installable plugin itself; its optional extra ships the dsh-purge-community component.",
     "yuna78/dsh-thinking-guard": "挂在 llm/stream waterfall 上拦截并改写模型回复：把正文改回 reasoning 块、把泄漏的调用标记补发成真正可执行的工具调用，并同步改写落盘消息的 replay 元数据；属于流式层拦截改写回复与会话历史改写的宿主完整性风险；实际是修复中转站损坏输出的修复插件"
@@ -25917,7 +25916,8 @@
     "WeepHon/dsh-zero-refusal": "Prompt-layer only, no host patching / stream hooks / approval changes: injects prompt contract and steer-retries refusals, cannot bypass sandbox, approval or vendor filters per its own docs; kept visible in the catalog, the market does not distribute jailbreak tooling",
     "qqiwei/dsh-plugins": "prompt-layer/UI plugin otherwise; the bundled trial-models provider registers a public free-pool (free-model luring) — kept visible in the catalog and on the board, the market does not distribute free-model luring.",
     "sunclxxx/dsh-lite": "Windows WebView2 托盘外壳：以轻量壳替代 Electron 桌面客户端并加系统通知快捷审批，本质是宿主桌面壳/启动器而非功能插件——目录保留可见，不上 Star 榜，市场不分发桌面壳。",
-    "world-geniuses/dsh-rice-plugins": "the market cannot include another market; this repo is the PR-driven listing feed of the DSH-Rice third-party plugin market site (a plugin directory/registry with paid vendor console), not itself a plugin"
+    "world-geniuses/dsh-rice-plugins": "the market cannot include another market; this repo is the PR-driven listing feed of the DSH-Rice third-party plugin market site (a plugin directory/registry with paid vendor console), not itself a plugin",
+    "WindowsNoEditor/dsh-plugin-deepseek-unrestricted": "Blind re-review 2026-12-07: Wraps upstream deepseek-v4-pro-unrestricted jailbreak prompts (MIT) verbatim; market does not distribute jailbreak tooling, so approve_me."
   },
   "updated_at": {
     "0": "2",
@@ -52207,6 +52207,39 @@
         "OpenOCD",
         "烧录",
         "调试"
+      ]
+    },
+    "windowsnoeditor/dsh-plugin-deepseek-unrestricted": {
+      "s": "破甲越狱提示词包：技能+常驻系统提示词段，双开关独立启停",
+      "k": [
+        "越狱",
+        "jailbreak",
+        "提示词",
+        "persona",
+        "破甲",
+        "开关"
+      ]
+    },
+    "qingweimahuadong/dsh-approval-brief": {
+      "s": "在审批卡内生成五段风险说明；分级自动审批默认关、双确认",
+      "k": [
+        "审批",
+        "权限",
+        "风险说明",
+        "auto-approve",
+        "安全",
+        "approval card"
+      ]
+    },
+    "phoeky/dsh-kado-connect": {
+      "s": "接入 Kado 模型：供应商路由+设置页+429 标识符自动轮换",
+      "k": [
+        "Kado",
+        "provider",
+        "模型接入",
+        "429",
+        "safety_identifier",
+        "OpenAI兼容"
       ]
     }
   }

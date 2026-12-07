@@ -4,7 +4,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（A–F）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1540**
+- 本册收录 / Entries in this volume: **1549**
 - 快照日期 / Snapshot date: **2026-12-06 UTC**
 - 最近人工复核 / Last review merge: **2026-12-07**
 
@@ -12,9 +12,11 @@ DSH 插件全量目录的「Agent、自动化与工作流（A–F）」分册 / 
 | --- | --- | --- | ---: | --- | --- |
 | [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks. | Python | 39873 | MIT | 2026-12-06 |
 | [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) | DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推荐的上下文洞察插件，透视上下文组成与演进，以及多Agent 协作与通讯。 | TypeScript | 5674 | Apache-2.0 | 2026-12-06 |
+| [foryourhealth111-pixel/Vibe-Skills](https://github.com/foryourhealth111-pixel/Vibe-Skills) | Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench with DeepSeekV4Flash-VE. | Python | 3860 | Apache-2.0 | 2026-12-06 |
 | [chenxiachan/thoughtdag](https://github.com/chenxiachan/thoughtdag) | Your thinking deserves a map: an infinite canvas where LLM conversations grow into an editable thought graph. Wires are the context. | TypeScript | 831 | MIT | 2026-12-06 |
 | [chenkezhen480/dsh-world](https://github.com/chenkezhen480/dsh-world) | 给鲸鲸一个完整的世界(自唤醒的主动世界线，记忆架构，配套的压缩策略，人设卡，微信QQ渠道，自进化的电脑操作，多世界实例运转等多项能力)  具体实验数据已公开，只给她最好的世界 | TypeScript | 611 | MIT | 2026-12-06 |
 | [FeatherHunter/dsh-mattpocock-skills-deck](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) | 🌹安装即自带mattpocock/skills v1.3.2的27个工程与效率技能，无需手动装技能。520亿token打造本插件，在原始技能之上提供10倍的开发效率，也能帮助新手更快上手该技能套件。支持 GitHub 与 GitLab 的 issue；本地 Markdown 为预览版。感谢您的使用和支持💗 | TypeScript | 457 | MIT | 2026-12-06 |
+| [automagik-si/genie](https://github.com/automagik-si/genie) | Wishes in, PRs out. CLI agent that interviews you, plans the work, dispatches parallel agents in isolated worktrees, and reviews code before you see it. | TypeScript | 352 | Apache-2.0 | 2026-12-02 |
 | [AIpRoBuilder/FlowX](https://github.com/AIpRoBuilder/FlowX) | The execution layer for AI agent capabilities. Turn complex procedures into interactive, executable workflows that agents can build, invoke, reuse, and evolve. Build once. Invoke anywhere. Evolve through use. | Python | 334 | Apache-2.0 | 2026-12-06 |
 | [Devin-AXIS/jev-dsh-decision](https://github.com/Devin-AXIS/jev-dsh-decision) | Jev DSH 决策引擎｜面向 Agent Harness 的结构化决策插件。原生支持 DeepSeek Harness，通过 iPolloWork 支持 OpenCode、Codex Harness。 | JavaScript | 277 | — | 2026-11-24 |
 | [a86582751/dsh-nexttavern](https://github.com/a86582751/dsh-nexttavern) | DeepSeek Harness 长篇角色扮演agent（DSH酒馆插件）：SillyTavern 角色卡导入、行动选项卡、分支对话管理、长篇记忆、关键词与语义混合检索、交互式角色卡创作、世界书、多角色 Agent 集群、文风预设、小说与角色卡导出、一键安装。 / Roleplay Agent 、Tavern plugin for DSH (DeepSeek Harness): branch conversation, long-term memory, hybrid keyword and semantic retrieval, SillyTavern cards, interactive card authoring, card export, one-click installers. | JavaScript | 264 | GPL-3.0 | 2026-12-06 |
@@ -954,6 +956,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（A–F）」分册 / 
 | [alfredhuang211/dsh-codex-session](https://github.com/alfredhuang211/dsh-codex-session) | DSH desktop plugin: choose a DSH-default or Codex session at new-session time. Codex sessions keep the DSH agent loop, tools, approval and UI, served by the locally authenticated Codex App Server. | JavaScript | 0 | MIT | 2026-10-27 |
 | [Algovate/dsh-green-loop](https://github.com/Algovate/dsh-green-loop) | Green Loop: keep a coding agent fixing until the project check passes. DSH plugin with turn-stopping checks, failure steering, tools, and a composer dock. | JavaScript | 0 | MIT | 2026-11-13 |
 | [alib8b8/dsh-plugin-aflare](https://github.com/alib8b8/dsh-plugin-aflare) | aflare workflow tools for DeepSeek Harness (DSH): generate, validate, run local-first deterministic workflows | TypeScript | 0 | NOASSERTION | 2026-09-12 |
+| [aliez656/pre-optimization-audit](https://github.com/aliez656/pre-optimization-audit) | 让ai把任务做的更深入，而不是更广 | — | 0 | MIT | 2026-12-06 |
 | [alison-xx/deepseek-harness-flow](https://github.com/alison-xx/deepseek-harness-flow) | Visual workflows and multi-model evaluation for DeepSeek Harness | TypeScript | 0 | MIT | 2026-09-12 |
 | [Allenbyz/dsh-cursor-sessions](https://github.com/Allenbyz/dsh-cursor-sessions) | Cursor-style session management for DeepSeek Harness: draft chats with live preview titles, empty-draft reuse, one-click discard. | JavaScript | 0 | MIT | 2026-10-19 |
 | [AllenLogo/dsh-software-tools](https://github.com/AllenLogo/dsh-software-tools) | DSH 侧边栏【软件工具】管理器:勾选本机 WSL/Windows 软件工具并注入模型系统提示,随插件自带 add-software-tool 技能。Sidebar software-tools manager for DeepSeek Harness Web. | TypeScript | 0 | MIT | 2026-11-08 |
@@ -1176,6 +1179,12 @@ DSH 插件全量目录的「Agent、自动化与工作流（A–F）」分册 / 
 | [chenjieya/dsh-runbook-ops](https://github.com/chenjieya/dsh-runbook-ops) | DeepSeek Harness 社区 Runbook 插件：用 YAML 管理开发、测   试、发布和运维 SOP，并将流程暴露为可校验、可审计的 Harness   工具。 | TypeScript | 0 | MIT | 2026-08-21 |
 | [chenkui-luo/dsh-session-attachment-repair](https://github.com/chenkui-luo/dsh-session-attachment-repair) | Repair DSH sessions whose requests fail because historical attachment objects are missing from the local attachment store. | JavaScript | 0 | MIT | 2026-10-27 |
 | [ChenLuoi/dsh-auth-remote](https://github.com/ChenLuoi/dsh-auth-remote) | Single-user remote authentication for DeepSeek Harness: password, TOTP and revocable sessions | TypeScript | 0 | MIT | 2026-11-06 |
+| [ChenneyZhuang/ask-batch](https://github.com/ChenneyZhuang/ask-batch) | Ask-batch skill: park piecemeal questions with context, group by decision, ask once per group with proposed defaults in a numbered format, and apply defaults visibly — true blockers still ask immediately. | — | 0 | MIT | 2026-09-23 |
+| [ChenneyZhuang/backlog-triage](https://github.com/ChenneyZhuang/backlog-triage) | Backlog triage skill: sweep every source into one inventory, classify items into six dispositions with reasons, archive drops, and batch commitment changes into one approval — a list that only grows is not a plan. | — | 0 | MIT | 2026-09-23 |
+| [ChenneyZhuang/context-budget](https://github.com/ChenneyZhuang/context-budget) | Context budget skill: graduated file reads (head, section, search), a working notes file that survives compaction, and three-line checkpoints at phase boundaries — long tasks finish on notes, not fumes. | — | 0 | MIT | 2026-09-23 |
+| [ChenneyZhuang/estimate-before-build](https://github.com/ChenneyZhuang/estimate-before-build) | Estimate-before-build skill: bounded task list, S/M/L/XL band estimates with uncertainty drivers named, scope-vs-budget options surfaced to the user, and estimates recorded for finish-line calibration. | — | 0 | MIT | 2026-09-23 |
+| [ChenneyZhuang/project-handoff](https://github.com/ChenneyZhuang/project-handoff) | Project handoff skill: a dated handoff.md per project — current state, decisions with reasons, pitfalls as symptom/cause/fix — so any fresh session resumes without archaeology. CN/EN. | — | 0 | MIT | 2026-09-23 |
+| [ChenneyZhuang/weekly-review](https://github.com/ChenneyZhuang/weekly-review) | Weekly review skill: reconcile last week's logged commitments against outcomes with evidence, bank wins, carry items forward only with a fresh reason, and commit to a small checkable set — logged for next week to compare. | — | 0 | MIT | 2026-09-23 |
 | [chenqianyu486-sys/dsh-save-delete-tool](https://github.com/chenqianyu486-sys/dsh-save-delete-tool) | 把文件与目录移入工作区的可恢复隔离区，并在所有 Agent 模式下拒绝常见的不可恢复 Shell 删除与 run_code 程序删除。 | JavaScript | 0 | MIT | 2026-11-15 |
 | [chenyangcun/dsh-fixed-new-session-model](https://github.com/chenyangcun/dsh-fixed-new-session-model) | 为 DSH 固定新会话的默认 Agent 预设与模型，支持全局默认设置和工作区独立配置。 | JavaScript | 0 | MIT | 2026-09-03 |
 | [chenzhi-clude/dsh-hooks-pack](https://github.com/chenzhi-clude/dsh-hooks-pack) | One-click Claude Code and Codex hooks for DeepSeek Harness: auto-discovers your existing hooks config and runs it on the official bridge plugins. | JavaScript | 0 | MIT | 2026-09-12 |

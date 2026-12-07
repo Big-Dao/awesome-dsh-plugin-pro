@@ -4,7 +4,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **644**
+- 本册收录 / Entries in this volume: **647**
 - 快照日期 / Snapshot date: **2026-12-06 UTC**
 - 最近人工复核 / Last review merge: **2026-12-07**
 
@@ -30,6 +30,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [kdcadmin/dsh_douyin_tools](https://github.com/kdcadmin/dsh_douyin_tools) | deepseek自动刷抖音的dsh插件，能读评论，@你的账号，点赞视频和发布视频 | JavaScript | 53 | MIT | 2026-12-05 |
 | [kuroshio4396/dafayu-pixiv-duty](https://github.com/kuroshio4396/dafayu-pixiv-duty) | 大肥鱼自动刷Pixiv｜DSH 插件：按你的口味刷 Pixiv，把插画 / 漫画 / 中文小说挑出来存到本地；标签先筛、再读图读正文确认 | JavaScript | 53 | NOASSERTION | 2026-12-06 |
 | [A3Boy/dsh-web-tools](https://github.com/A3Boy/dsh-web-tools) | Multi-provider Web Search &amp; Fetch for DeepSeek Harness — 8 deeply adapted providers, SearchHints, resilient fallback, and native X / Xiaohongshu retrieval. | TypeScript | 47 | MIT | 2026-12-03 |
+| [GoldenLoaf24h/browserpaw](https://github.com/GoldenLoaf24h/browserpaw) | BrowserPaw — local-first AI agent control for your real Chrome session. Chrome Web Store + open-source CLI. | TypeScript | 43 | AGPL-3.0 | 2026-12-05 |
 | [LiuJunheng/DeepSeekHarnessGreen](https://github.com/LiuJunheng/DeepSeekHarnessGreen) | DeepSeek Harness绿色整合版，一键安装启动，不污染C盘，一个文件夹里管理，自动更新。DeepSeek Harness Green All-in-One Launcher - double-click to run, all-localized | JavaScript | 41 | Apache-2.0 | 2026-12-05 |
 | [CanglongCl/dsh-web-review](https://github.com/CanglongCl/dsh-web-review) | DeepSeek Harness Web GUI 的网页预览与元素批注插件，让 AI 根据可视化反馈直接修改前端源码。 | HTML | 38 | — | 2026-12-05 |
 | [anweat/dsh-browser](https://github.com/anweat/dsh-browser) | Self-contained browser runtime plugin for DeepSeek Harness — bundles Playwright (chromium) and OpenCLI as plugin-local dependencies, exposes a browser service and interactive browser tools. | TypeScript | 34 | MIT | 2026-12-04 |
@@ -95,6 +96,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [acttk/dsh-bili-interactor](https://github.com/acttk/dsh-bili-interactor) | DSH 插件：让 AI 替你逛 B站 并真的产生互动 —— 点赞 / 投币 / 弹幕 / 评论 / 回评论 / 回复监听，带可视化面板 | JavaScript | 5 | MIT | 2026-11-27 |
 | [airainal/dsh-edge-companion](https://github.com/airainal/dsh-edge-companion) | Connects DeepSeek Harness to the user's logged-in Microsoft Edge: local bridge, MV3 side panel, and real-tab control over CDP. | JavaScript | 5 | MIT | 2026-12-02 |
 | [bescriptkiddie/dsh-wechat-collector](https://github.com/bescriptkiddie/dsh-wechat-collector) | DSH-native WeChat Official Account collector and ContentStudio handoff. | Python | 5 | MIT | 2026-11-06 |
+| [bpc-oss/chrome-faithful](https://github.com/bpc-oss/chrome-faithful) | Faithful control of your real, logged-in Chrome profiles: MCP server + MV3 extension + authenticated localhost bridge. No copied profiles, no debug profile, no remote-debugging port, no Edge. | JavaScript | 5 | MIT | 2026-10-01 |
 | [dhicoc/dsh-codex-web-search-mcp](https://github.com/dhicoc/dsh-codex-web-search-mcp) | dsh plugin: register codex-web-search-mcp (model-independent OpenAI Codex / Grok web search &amp; deep research MCP server) as a native dsh MCP tool set (mcp__codex-web-search__*). | JavaScript | 5 | MIT | 2026-09-29 |
 | [dondai44423/donsetch-dsh](https://github.com/dondai44423/donsetch-dsh) | First-class DonSeTch plugin for DeepSeek Harness: fetch, search and crawl as native dsh tools with an auto-updating verified binary | JavaScript | 5 | AGPL-3.0 | 2026-12-05 |
 | [DreamRift/dsh-web-search-pool](https://github.com/DreamRift/dsh-web-search-pool) | DeepSeek Harness 网页搜索插件：多个 Tavily/Exa key 按限流负载均衡，429 自动换 key，含设置页 UI 与 Tavily 额度总览。 | JavaScript | 5 | MIT | 2026-11-01 |
@@ -254,6 +256,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [DightEndless/dsh-browser](https://github.com/DightEndless/dsh-browser) | Open the extension side panel and it takes over the page you are already on: click, type, scroll, drag, navigate, upload, screenshot — login state intact. Adds hover, coordinate clicks, batches and multi-browser switching. Chrome/Edge MV3 extension + DSH bridge plugin. 打开侧边栏即可原地接管当前网页。 | TypeScript | 1 | MIT | 2026-11-02 |
 | [dougen/dsh-cdp](https://github.com/dougen/dsh-cdp) | 让 DSH 通过 CDP 驱动本机已开启调试的 Chromium 内核浏览器：常驻连接只授权一次，零新增工具 schema，零运行时依赖。 | JavaScript | 1 | — | 2026-12-04 |
 | [dragonTalon/dsh-browser-assistant](https://github.com/dragonTalon/dsh-browser-assistant) | 将dsh转成谷歌插件 | TypeScript | 1 | — | 2026-10-11 |
+| [dsAI-Q/browser-pilot](https://github.com/dsAI-Q/browser-pilot) | Agent-friendly controlled browser automation. Zero retention by default: never writes URLs or credentials to disk. | JavaScript | 1 | MIT | 2026-11-27 |
 | [dshworks/dsh-ego-browser](https://github.com/dshworks/dsh-ego-browser) | ego lite browser automation for dsh that remembers — recall a site's learned tools, promote a working script into a new one, hand the user the keyboard for real. 7 tools, host-only, MIT. | JavaScript | 1 | MIT | 2026-10-26 |
 | [duyefeng/dsh-browser](https://github.com/duyefeng/dsh-browser) | 给 DeepSeek Harness 的浏览器插件：AI 直接开真实的 Edge 浏览器逛网页、点击、填表、截图，无需 CDP 或 MCP。 | JavaScript | 1 | MIT | 2026-08-14 |
 | [Eason-22/dsh-cua-driver-indicator](https://github.com/Eason-22/dsh-cua-driver-indicator) | Precision layer for DSH's built-in Cua Driver computer control: checks the click point is not covered before clicking, verifies the click actually landed, clicks controls by name, runs up to 5 verified steps, and truly stops on Esc. Windows only. | JavaScript | 1 | MIT | 2026-11-21 |

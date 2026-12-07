@@ -100,5 +100,6 @@
   "ZSeven-W/dsh-game-studio": "一句话描述小游戏，侧栏即点即玩：15 个 agent 工具接 DSH，也能在 Codex / Claude Code / Antigravity 里构建，换上 AI 美术后可发布到 Web、GitHub Pages 或微信小游戏。",
   "Fei-Craft/DS-Bot": "DSH 长驻机器人编队插件：主机器人、机器人互发消息与群聊协作，多个 bot 各司其职长期运行在同一宿主里。",
   "kingcharleslzy-ai/DSH-Spicy": "自托管成人向（NSFW）媒体创作插件：Qwen Image 生图改图、参考图与 LoRA 风格控制，接 MiniMax H3 出有声镜头与多镜头短片。",
-  "openartifactsai/open-artifacts": "Open Artifact：让任意编码 agent 产出可编辑、可批注的「作品」——幻灯、UI 设计、白板、表格、文档都存成本地纯文件，批注一键回传会话。"
+  "openartifactsai/open-artifacts": "Open Artifact：让任意编码 agent 产出可编辑、可批注的「作品」——幻灯、UI 设计、白板、表格、文档都存成本地纯文件，批注一键回传会话。",
+  "Minglink/dsh-jailbreak-workflow": "画布式编排越狱提示词工作流：拖拽节点生成 plan-prompt，面向 LLM 红队与安全研究的可复现流水线。"
 }

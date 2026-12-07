@@ -1,9 +1,26 @@
 {
-  "generated_at": "2026-12-07T08:01:21.078Z",
+  "generated_at": "2026-12-07T10:04:45.443Z",
   "snapshot_date": "2026-12-06",
   "pending": [],
   "missing": [
-    "QiuXu-Tech/memex"
+    "alibaba/loongsuite-pilot",
+    "hyhmrright/brooks-lint",
+    "jcaiagent7143-ui/linkdigest-mcp",
+    "Nana7mi0721/anima-prompt-caption",
+    "Nana7mi0721/anima-prompt-naturalang",
+    "QiuXu-Tech/memex",
+    "Sakayorilove/dsh-laurel",
+    "sluminositys/dsh-artifactloop",
+    "ssheleg/agent-stack",
+    "ssheleg/agent-sync",
+    "ssheleg/make-skill",
+    "ssheleg/seo-aeo-audit",
+    "ssheleg/sheleg-design-skill",
+    "ssheleg/super-ux",
+    "ssheleg/task-pipeline",
+    "ssheleg/telegram-dev",
+    "wednesday-solutions/chime-scheduler",
+    "zrk222/code-factory"
   ],
   "star_anomalies": {
     "snapshot_date": "2026-12-06",

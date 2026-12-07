@@ -4,12 +4,13 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1268**
+- 本册收录 / Entries in this volume: **1271**
 - 快照日期 / Snapshot date: **2026-12-06 UTC**
 - 最近人工复核 / Last review merge: **2026-12-07**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
+| [tong-io/tongflow](https://github.com/tong-io/tongflow) | Agent-Human-Friendly, Modality-First, Enterprise-Level GenAI Workflow Platform | TypeScript | 1049 | AGPL-3.0 | 2026-12-01 |
 | [Tranquillitatis-Lab/dsh-live-compact](https://github.com/Tranquillitatis-Lab/dsh-live-compact) | 边做边压 Live Compact. Compress the finished turn in place and keep the prefix cache. | JavaScript | 403 | MIT | 2026-12-06 |
 | [oriliz/agent-crop](https://github.com/oriliz/agent-crop) | 给 AI 编程助手一根马鞭：本地记录时间去向，把复盘写回 agent 指令/技能/工具；改没改好，用数据说话。 \| A whip for coding agents: local timing, red-line nudges, and an evidence-backed, auditable self-improvement loop. DSH / Claude Code / Codex. | Python | 342 | MIT | 2026-12-06 |
 | [shengsheng90/DSH-taskboard](https://github.com/shengsheng90/DSH-taskboard) | Native local Taskboard plugin for DeepSeek Harness. SQLite-backed projects, Agent claim/review, and a native Web UI — no iframe, no second chat runtime. | TypeScript | 330 | Apache-2.0 | 2026-11-25 |
@@ -121,6 +122,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [oxmumu3/ai-twin-starter](https://github.com/oxmumu3/ai-twin-starter) | Turn your existing work agent into an online twin: portable setup templates and a DeepSeek Harness initializer. | JavaScript | 6 | MIT | 2026-12-03 |
 | [pgmi-builds/better-dsh](https://github.com/pgmi-builds/better-dsh) | MOVED to pgmi-builds/super-dsh — better-dsh &amp; super-dsh now maintained there (npm better-dsh unchanged) | TypeScript | 6 | MIT | 2026-11-15 |
 | [pure-craft/dsh-actions](https://github.com/pure-craft/dsh-actions) | Deterministic project actions for people and agents — a DeepSeek Harness Web plugin. One actions.json, two surfaces: a right-sidebar panel and agent tools. | TypeScript | 6 | MIT | 2026-10-27 |
+| [recoluan/recowork](https://github.com/recoluan/recowork) | Give your AI a workflow. | JavaScript | 6 | — | 2026-11-04 |
 | [RestRegular/dsh-pocket](https://github.com/RestRegular/dsh-pocket) | Pocket for DeepSeek Harness: mobile web access to sessions, live output, tool calls, questions and approvals. | JavaScript | 6 | MIT | 2026-12-06 |
 | [Ri0n72Y/dsh-workspace-scope](https://github.com/Ri0n72Y/dsh-workspace-scope) | Per-workspace Skill and MCP enablement for DeepSeek Harness | TypeScript | 6 | MIT | 2026-11-08 |
 | [Ricketts-Guo/dsh-off-peak-message](https://github.com/Ricketts-Guo/dsh-off-peak-message) | DSH 谷时发送插件：开启后消息排队至谷时窗口自动发送，谷时价仅为峰时 50%，省一半 API 费用。原生外观输入条、快捷键、跨重启持久化。 | JavaScript | 6 | MIT | 2026-10-15 |
@@ -144,6 +146,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [R3alloc/dsh-session-deeplink](https://github.com/R3alloc/dsh-session-deeplink) | DeepSeek Harness plugin for shareable session deep links | TypeScript | 5 | MIT | 2026-10-20 |
 | [rebornace/dsh-agent-enhancer](https://github.com/rebornace/dsh-agent-enhancer) | Leveling up DeepSeek Harness Desktop into a Cursor/Claude-class coding agent. 让 DSH 桌面端 Agent 体验持续逼近 Claude / ChatGPT / Cursor 。 | TypeScript | 5 | MIT | 2026-11-26 |
 | [runfali/dsh-skill-curator](https://github.com/runfali/dsh-skill-curator) | 为 dsh 打造的自动技能策展插件：每 N 轮真实对话，后台起一个评审子代理阅读会话摘要，主动把值得沉淀的经验提炼为 ~/.dsh/skills/&lt;name&gt;/SKILL.md - 把 Hermes 的「后台评审自我改进」闭环移植到 DSH，零侵入 bundle 插件，不改 dsh 源码。 | JavaScript | 5 | MIT | 2026-11-16 |
+| [S3K926/dsh-auto-handoff](https://github.com/S3K926/dsh-auto-handoff) | DSH 插件：上下文到阈值时生成交接包并切到新会话。（已弃用 2026-10-17：换会话整条退役——续航交给 DSH 官方上下文压缩，跨重启续跑交给 dsh-memory-board） | JavaScript | 5 | MIT | 2026-10-17 |
 | [secretxuan/dsh-computer-use-win](https://github.com/secretxuan/dsh-computer-use-win) | Native-vision Windows computer-use for DeepSeek Harness: screenshots, UIA, OCR, and approval-gated input | TypeScript | 5 | MIT | 2026-11-01 |
 | [sergey-akhalkov/dsh-studio](https://github.com/sergey-akhalkov/dsh-studio) | A portable DeepSeek Harness setup: sixteen plugins that make an agent work in small verified steps (second-model review, loop recovery, lazy MCP, local memory), plus a one-command installer. | TypeScript | 5 | MIT | 2026-12-04 |
 | [shyuan-hub/dsh-compact-button](https://github.com/shyuan-hub/dsh-compact-button) | one-click Compact context button for the DSH Web context meter panel. | TypeScript | 5 | MIT | 2026-10-21 |

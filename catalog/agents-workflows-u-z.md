@@ -4,7 +4,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（U–Z）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1070**
+- 本册收录 / Entries in this volume: **1073**
 - 快照日期 / Snapshot date: **2026-12-06 UTC**
 - 最近人工复核 / Last review merge: **2026-12-07**
 
@@ -28,6 +28,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（U–Z）」分册 / 
 | [ynymhrb/long-horizon-runtime](https://github.com/ynymhrb/long-horizon-runtime) | Durable long-horizon task runtime for DeepSeek Harness — plan, confirm, track, and resume AI work across sessions and interruptions. | TypeScript | 51 | MIT | 2026-12-02 |
 | [ZRui-C/dsh-computer-use](https://github.com/ZRui-C/dsh-computer-use) | Text-first browser &amp; background macOS control for DeepSeek Harness (DSH): target the right process and window without taking the user's pointer. 为 DSH 提供文本优先的电脑控制：后台操作 Chromium 与 macOS，不抢前台、不移动鼠标。 | Swift | 44 | Apache-2.0 | 2026-12-02 |
 | [zhu168/dsh-save-money](https://github.com/zhu168/dsh-save-money) | Save-money plugin for DSH (DeepSeek Harness) — define your own "pause / resume" time windows; at pause time running long tasks are paused (not stopped) automatically, and they resume when the window ends.  | JavaScript | 38 | MIT | 2026-11-13 |
+| [WeirdSky924/agent-handoff-skill](https://github.com/WeirdSky924/agent-handoff-skill) | Use this cross-platform skill in Codex or Claude Code to establish repository-local continuity memory so a future agent can recover objective, status, decisions, validation, risks, and next actions without relying on previous chat history. | Python | 36 | MIT | 2026-12-01 |
 | [Y1X1n/dsh-prompt-optimizer](https://github.com/Y1X1n/dsh-prompt-optimizer) | DeepSeek Harness 插件 · 发送栏一键「优化」提示词草稿：五维诊断 + 改写稿 SSE 流式上屏，可替换 / 复制 / 撤回，模型路由默认跟随当前会话。 | TypeScript | 35 | MIT | 2026-12-03 |
 | [Wenaixi/dsh-superpower](https://github.com/Wenaixi/dsh-superpower) | DeepSeek Harness plugin: 15 obra/superpowers engineering skills, bilingual descriptions, per-skill toggles \| DeepSeek Harness 插件：15 个 obra/superpowers 工程纪律技能，技能描述中英双语自由切换，每一个技能本身自由开关 | JavaScript | 34 | MIT | 2026-12-06 |
 | [Ultroncn/dsh-archived-chats](https://github.com/Ultroncn/dsh-archived-chats) | Search archived and unarchived chats within separate scopes, preview conversations, manage tags and notes, archive by workspace, import and export ZIP backups, explore conversation lineage, confirm permanent deletions with retry, and check for updates. | JavaScript | 32 | MIT | 2026-11-29 |
@@ -225,6 +226,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（U–Z）」分册 / 
 | [weibaohui/dsh-process](https://github.com/weibaohui/dsh-process) | dsh 插件 · 工艺管理：把 ntd 的「工艺」（Process，多阶段·多环节 agent 工作流模板）接进 dsh web——浏览/编辑/校验/导入导出/AI 生成，agent 可用 process_* 工具按工艺推进 | JavaScript | 2 | MIT | 2026-10-28 |
 | [WeirdSky924/project-change-router-skill](https://github.com/WeirdSky924/project-change-router-skill) | Project-level change routing and reuse governance for AI coding agents. Helps Codex and Claude Code find the right capability boundary, avoid duplicate implementations, respect write constraints, and calibrate routing decisions for large full-stack repositories. | Python | 2 | MIT | 2026-10-22 |
 | [wf-ping/dsh-message-injector](https://github.com/wf-ping/dsh-message-injector) | dsh（DeepSeek Harness）插件：预设消息注入内容组合，每条消息自动注入 —— auto-inject preset content into every message | TypeScript | 2 | MIT | 2026-11-10 |
+| [whaojie797-design/agent-handoff-kit](https://github.com/whaojie797-design/agent-handoff-kit) | Portable, recoverable, verifiable agent handoff protocol across Codex/Claude Code/Cursor/Gemini CLI. 跨 Agent 任务续航 Skill | Python | 2 | MIT | 2026-10-10 |
 | [wicm84266964/dsh-minimal-mode-compaction](https://github.com/wicm84266964/dsh-minimal-mode-compaction) | 为 DeepSeek Harness 极简模式增加自动上下文压缩、/compact、/context 和模型主动压缩，解决极简模式长任务无法持续工作的问题。 | JavaScript | 2 | — | 2026-09-14 |
 | [Wine-Red/dsh-prompt-stash](https://github.com/Wine-Red/dsh-prompt-stash) | Local, per-session prompt stash for DeepSeek Harness Web \| 本地、分对话的提示词输入暂存工具。写了一半的长提示词，临时需要先问一个短问题？ 同时准备多个方案，但尚未决定发哪一个？将未完成的想法放入草稿架中，准备好后再继续完成 | TypeScript | 2 | MIT | 2026-09-28 |
 | [wings1848/dsh-rtk](https://github.com/wings1848/dsh-rtk) | RTK command rewriting and tool-output compaction for the DeepSeek Harness: rewrites bash commands to their rtk equivalents and compacts the result before the model sees it. | TypeScript | 2 | MIT | 2026-12-06 |
@@ -294,6 +296,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（U–Z）」分册 / 
 | [Zian-anson/dsh-prompt-seed](https://github.com/Zian-anson/dsh-prompt-seed) | DSH composer plugin: turn a one-line seed into an executable prompt behind a semantic fidelity gate; signals infer, directives stay in degree, conversations stay yours. | JavaScript | 2 | MIT | 2026-10-22 |
 | [ZJ929-max/tokeneconomizer-dsh](https://github.com/ZJ929-max/tokeneconomizer-dsh) | DeepSeek Harness 移植版：TokenEconomizer 的省钱机制（micro-skills / loop guard / tool pruning）。AI 生成，MPL-2.0。 | JavaScript | 2 | MPL-2.0 | 2026-11-24 |
 | [zjh02249/dsh-desktop-operator](https://github.com/zjh02249/dsh-desktop-operator) | DSH Desktop Operator: safe Windows Computer Use, desktop automation, UI Automation, and MCP tools for DeepSeek Harness | PowerShell | 2 | MIT | 2026-09-20 |
+| [zjsthmjialin/inspiration-deck-workshop](https://github.com/zjsthmjialin/inspiration-deck-workshop) | Inspiration Deck Workshop: local HTML presentation skill and template toolkit | HTML | 2 | MIT | 2026-08-25 |
 | [zuoyuan333/dsh-hybrid-workspace-v2](https://github.com/zuoyuan333/dsh-hybrid-workspace-v2) | Single-chat multi-workspace context routing plugin for DeepSeek Harness: IDF routing, structured memory, budgeted context. | JavaScript | 2 | MIT | 2026-11-26 |
 | [zveryga5/dsh-compaction-slider](https://github.com/zveryga5/dsh-compaction-slider) | Auto-compaction threshold slider plugin for DeepSeek Harness (dsh): a Plugins-page control that sets the token level at which agent sessions are compacted automatically. | JavaScript | 2 | MIT | 2026-12-02 |
 | [zy-xyz/dsh-lcm](https://github.com/zy-xyz/dsh-lcm) | Lossless Context Management compaction engine for DeepSeek Harness — LLM leaf summaries over an append-only log, with lcm_expand/lcm_search recovery | JavaScript | 2 | MIT | 2026-12-01 |

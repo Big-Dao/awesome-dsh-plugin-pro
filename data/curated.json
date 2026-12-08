@@ -22302,14 +22302,6 @@
     "SnowfallC/dsh-mobile-web-remote": "integrations-sharing",
     "songwwwwwwwww/dsh-memory-workbench": "utilities",
     "sredevopsorg/dsh-plugins": "multi-agents",
-    "ssheleg/agent-stack": "developer-tools",
-    "ssheleg/agent-sync": "multi-agents",
-    "ssheleg/make-skill": "developer-tools",
-    "ssheleg/seo-aeo-audit": "knowledge-research",
-    "ssheleg/sheleg-design-skill": "ui-experience",
-    "ssheleg/super-ux": "ui-experience",
-    "ssheleg/task-pipeline": "agents-workflows",
-    "ssheleg/telegram-dev": "integrations-sharing",
     "stayw1thme999/dsh-workflow-kit": "multi-agents",
     "Stephen-pc/publish-size-check": "utilities",
     "sudoun/memo_harness": "utilities",
@@ -54158,87 +54150,6 @@
         "代码编辑器",
         "技能包",
         "GitHub工单"
-      ]
-    },
-    "ssheleg/agent-stack": {
-      "s": "Agent 编排/评测/互操作工程技能包（dsh 原生可加载）",
-      "k": [
-        "编排",
-        "评测",
-        "技能包",
-        "协议边界",
-        "dsh"
-      ]
-    },
-    "ssheleg/agent-sync": {
-      "s": "并发编码代理的协调平面：租约、免冲突 ID 与运行日志看板",
-      "k": [
-        "多代理",
-        "租约",
-        "协调",
-        "运行日志",
-        "看板"
-      ]
-    },
-    "ssheleg/make-skill": {
-      "s": "按统一仓库标准创建、审计并发布 Agent Skills 的元技能",
-      "k": [
-        "技能打包",
-        "审计",
-        "发布",
-        "标准",
-        "Claude插件"
-      ]
-    },
-    "ssheleg/seo-aeo-audit": {
-      "s": "SEO/AEO 可见性审计技能：证据定位问题并产出优先级整改清单",
-      "k": [
-        "SEO",
-        "AEO",
-        "搜索可见性",
-        "审计",
-        "agent skill",
-        "证据"
-      ]
-    },
-    "ssheleg/sheleg-design-skill": {
-      "s": "设计品味技能包：40 组风格 pack、tokens 与动效方法论",
-      "k": [
-        "设计系统",
-        "style packs",
-        "design tokens",
-        "动效",
-        "SKILL.md"
-      ]
-    },
-    "ssheleg/super-ux": {
-      "s": "UX 场景驱动设计链技能：先建用户行为模型再写界面",
-      "k": [
-        "UX",
-        "场景设计",
-        "设计链",
-        "ux-audit",
-        "skills"
-      ]
-    },
-    "ssheleg/task-pipeline": {
-      "s": "十道门禁交付流水线技能：从任务简报到验收全程留证可复现",
-      "k": [
-        "交付流水线",
-        "门禁",
-        "任务拆解",
-        "验收",
-        "pipeline"
-      ]
-    },
-    "ssheleg/telegram-dev": {
-      "s": "Telegram 三面开发知识技能：Bot API/MTProto 用户机器人/MiniApp",
-      "k": [
-        "Telegram",
-        "Bot API",
-        "MTProto",
-        "Mini App",
-        "知识技能"
       ]
     },
     "stayw1thme999/dsh-workflow-kit": {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:04:45.443Z",
+  "generated_at": "2026-12-08T00:52:55.584Z",
   "snapshot_date": "2026-12-06",
   "pending": [],
   "missing": [
@@ -11,14 +11,6 @@
     "QiuXu-Tech/memex",
     "Sakayorilove/dsh-laurel",
     "sluminositys/dsh-artifactloop",
-    "ssheleg/agent-stack",
-    "ssheleg/agent-sync",
-    "ssheleg/make-skill",
-    "ssheleg/seo-aeo-audit",
-    "ssheleg/sheleg-design-skill",
-    "ssheleg/super-ux",
-    "ssheleg/task-pipeline",
-    "ssheleg/telegram-dev",
     "wednesday-solutions/chime-scheduler",
     "zrk222/code-factory"
   ],

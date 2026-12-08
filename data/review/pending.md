@@ -4,10 +4,10 @@
 >
 > Repositories newly added to the `dsh-plugin` topic that the maintainer has not verified yet. Refreshed daily by `scripts/update.mjs`; review-only, not a user-facing page.
 
-- 生成时间 / Generated: **2026-12-07**
+- 生成时间 / Generated: **2026-12-08**
 - 快照日期 / Snapshot date: **2026-12-06 (UTC)**
 - 待审核 / Pending: **0**
-- 从快照消失的已核准仓库 / Approved repositories missing from the snapshot: **18**
+- 从快照消失的已核准仓库 / Approved repositories missing from the snapshot: **10**
 - Star 异常增长 / Star-growth alerts: **4** — 先看下方告警节 / see the alert section first
 - 改名/身份待复核 / Renames pending review: **9**
 
@@ -101,13 +101,5 @@ Approved but no longer present in the current snapshot. Same-owner renames were 
 - QiuXu-Tech/memex
 - Sakayorilove/dsh-laurel
 - sluminositys/dsh-artifactloop
-- ssheleg/agent-stack
-- ssheleg/agent-sync
-- ssheleg/make-skill
-- ssheleg/seo-aeo-audit
-- ssheleg/sheleg-design-skill
-- ssheleg/super-ux
-- ssheleg/task-pipeline
-- ssheleg/telegram-dev
 - wednesday-solutions/chime-scheduler
 - zrk222/code-factory

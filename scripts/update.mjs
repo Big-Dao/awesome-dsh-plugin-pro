@@ -11,6 +11,7 @@ import { appendFile, readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchWithRetry, githubHeaders } from './github.mjs';
+import { formatHealSummary, healCuratedOverrides } from './curated-heal.mjs';
 import { applyRenames, detectIdentityChanges } from './rename-sync.mjs';
 import { loadState, writePending } from './render.mjs';
 import { formatStarAnomalySummary } from './star-anomaly.mjs';
@@ -258,6 +259,7 @@ async function reconcileSnapshot(items, previousRepositories) {
     .map(([name, id]) => [name.toLowerCase(), id]));
   const recovered = [];
   const renames = [];
+  const overrideProbes = [];
   const failures = [];
   for (const name of candidates.values()) {
     const result = await fetchRepo(name);
@@ -266,22 +268,30 @@ async function reconcileSnapshot(items, previousRepositories) {
       continue;
     }
     const repo = result.repo;
-    if (!repo || repo.private) continue;
+    if (!repo || repo.private) {
+      overrideProbes.push({ name, status: 'missing' });
+      continue;
+    }
     const slug = name.toLowerCase();
     const retained = approvedNames.has(slug) && retainedIds.get(slug) === repo.id;
-    if (!repo.topics?.includes('dsh-plugin') && !retained) continue;
+    if (!repo.topics?.includes('dsh-plugin') && !retained) {
+      overrideProbes.push({ name, status: 'missing-topic', currentName: repo.full_name });
+      continue;
+    }
     // A redirect to an already-crawled repository is still a rename — the
     // references stored under the old slug must move even though the snapshot
     // already holds the new name.
-    if (repo.full_name.toLowerCase() !== name.toLowerCase())
+    if (repo.full_name.toLowerCase() !== name.toLowerCase()) {
       renames.push({ from: name, to: repo.full_name });
+      overrideProbes.push({ name, status: 'renamed', to: repo.full_name });
+    }
     if (!seenIds.has(repo.id)) {
       recovered.push(repo);
       seenIds.add(repo.id);
     }
     seenNames.add(repo.full_name.toLowerCase());
   }
-  return { recovered, renames, failures, checked: candidates.size };
+  return { recovered, renames, overrideProbes, failures, checked: candidates.size };
 }
 
 async function refreshSnapshot() {
@@ -299,7 +309,7 @@ async function refreshSnapshot() {
     fetchedAt,
     makeSplitter(previousRepositories),
   );
-  const { recovered, renames, failures, checked } = await reconcileSnapshot(items, previousRepositories);
+  const { recovered, renames, overrideProbes, failures, checked } = await reconcileSnapshot(items, previousRepositories);
   // Aggregated into one line: a rate-limited run can fail hundreds of probes,
   // and hundreds of warnings would bury the renames above.
   if (failures.length) {
@@ -353,6 +363,7 @@ async function refreshSnapshot() {
     previousRepositories,
     previousDate: typeof previousSnapshot.fetched_at === 'string' ? previousSnapshot.fetched_at.slice(0, 10) : null,
     renames,
+    overrideProbes,
   };
 }
 
@@ -422,6 +433,7 @@ let snapshot;
 let previousRepositories = null;
 let previousDate = null;
 let detectedRenames = [];
+let detectedOverrideProbes = [];
 let renameReviews = [];
 if (fromSnapshot) {
   snapshot = JSON.parse(await readFile(resolve(root, 'data/repositories.json'), 'utf8'));
@@ -432,6 +444,7 @@ if (fromSnapshot) {
     previousRepositories = refreshed.previousRepositories;
     previousDate = refreshed.previousDate;
     detectedRenames = refreshed.renames ?? [];
+    detectedOverrideProbes = refreshed.overrideProbes ?? [];
   } catch (error) {
     if (!(error instanceof SnapshotCollapse)) throw error;
     // Nothing is written: neither the snapshot nor the review queue, so the
@@ -449,6 +462,15 @@ if (fromSnapshot) {
   }
   await writeFile(resolve(root, 'data/repositories.json'), `${JSON.stringify(snapshot, null, 2)}\n`);
   const sync = await syncRenames(detectedRenames, snapshot.repositories, previousRepositories);
+  if (detectedOverrideProbes.length) {
+    const curatedPath = resolve(root, 'data/curated.json');
+    const curated = JSON.parse(await readFile(curatedPath, 'utf8'));
+    const healed = healCuratedOverrides(curated, detectedOverrideProbes);
+    if (healed.changes.length) {
+      await writeFile(curatedPath, `${JSON.stringify(healed.curated, null, 2)}\n`);
+      partitionWarnings.push(formatHealSummary(healed.changes));
+    }
+  }
   renameReviews = [...sync.review, ...sync.identityChanges];
   for (const rename of sync.applied) {
     partitionWarnings.push(

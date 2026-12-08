@@ -59,6 +59,7 @@ jobs:
           scripts/test-safe-market-catalog.mjs
           scripts/test-await-npm-mirror-sync.mjs
           scripts/test-catalog-mappings.mjs
+          scripts/test-curated-heal.mjs
           scripts/test-mapping-gate.mjs
           scripts/test-publish-npm-feed.mjs
           scripts/test-readme-install.mjs
@@ -71,10 +72,19 @@ jobs:
         run: |
           npm ci --ignore-scripts --prefix scripts/host-market
           npm test --prefix scripts/host-market
+      # Code-only pushes (scripts/** / workflows) validate against the stored snapshot
+      # so an upstream deletion or rename cannot break unrelated code CI; PRs and
+      # manual runs keep live GitHub API checks so bad curation keys never land.
       - name: Validate data/curated.json
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/validate-curated.mjs
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" = "push" ]; then
+            node scripts/validate-curated.mjs --from-snapshot
+          else
+            node scripts/validate-curated.mjs
+          fi
       # Does the published catalog still agree with this PR's curation data —
       # or did someone edit approved.json / curated.json without re-running
       # scripts/merge.mjs? This compares which repository sits in which volume

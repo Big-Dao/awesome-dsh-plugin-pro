@@ -60,6 +60,18 @@ export function applyDiscovery(plugins, ranks, options = {}) {
   const featured = new Set(
     [...(options.featured ?? [])].map((name) => String(name).toLowerCase()),
   )
+  const featuredDescriptions = new Map(
+    Object.entries(options.featuredDescriptions ?? {})
+      .filter(([key, value]) => key && typeof value === 'string' && value.trim())
+      .map(([key, value]) => [key.toLowerCase(), value.trim()]),
+  )
+  const hasChineseText = (value) => {
+    if (typeof value === 'string') return /\p{Script=Han}/u.test(value)
+    if (value && typeof value === 'object') {
+      return Object.values(value).some((text) => typeof text === 'string' && /\p{Script=Han}/u.test(text))
+    }
+    return false
+  }
   const now = options.now ?? Date.now()
   const categories = {}
   const labels = {
@@ -92,11 +104,29 @@ export function applyDiscovery(plugins, ranks, options = {}) {
   }
   const featuredRepo = (plugin) =>
     (ranks.get(plugin.name)?.repo || ranks.get(plugin.name)?.row?.full_name || '').toLowerCase()
+  const repoPluginCounts = new Map()
+  for (const plugin of plugins) {
+    const slug = featuredRepo(plugin)
+    if (slug) repoPluginCounts.set(slug, (repoPluginCounts.get(slug) ?? 0) + 1)
+  }
   if (plugins.some((plugin) => featured.has(featuredRepo(plugin))))
     labels[FEATURED_LABEL] = { title: FEATURED_TITLE }
   for (const plugin of plugins) {
     const rank = ranks.get(plugin.name), row = rank.row ?? {}
-    const picked = featured.has(featuredRepo(plugin))
+    const repoSlug = featuredRepo(plugin)
+    const picked = featured.has(repoSlug)
+    if (picked && repoPluginCounts.get(repoSlug) === 1 && !hasChineseText(plugin.description)) {
+      const fallbackZh = featuredDescriptions.get(repoSlug)
+      if (fallbackZh && /\p{Script=Han}/u.test(fallbackZh)) {
+        if (typeof plugin.description === 'string' && plugin.description.trim()) {
+          plugin.description = { en: plugin.description, zh: fallbackZh }
+        } else if (plugin.description && typeof plugin.description === 'object' && typeof plugin.description.en === 'string' && plugin.description.en.trim()) {
+          plugin.description = { ...plugin.description, zh: fallbackZh }
+        } else if (!plugin.description) {
+          plugin.description = fallbackZh
+        }
+      }
+    }
     const category = row.category
     if (row.category) categories[row.category] = {
       title: { zh: categoryNames[row.category] || row.category_zh || row.category, en: row.category_en || row.category },

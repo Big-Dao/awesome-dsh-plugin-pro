@@ -172,3 +172,37 @@ test('reviewed task aliases improve discovery and pinned Git sources supply miss
   applyDiscovery([plugin], new Map([['reviewer', { stars: 80, row: {} }]]))
   assert.equal(plugin.repository.url, 'https://github.com/owner/declared')
 })
+
+test('single-package featured picks fall back to curated Chinese descriptions without affecting monorepos or existing Chinese copy', () => {
+  const version = [{ version: '1.0.0', publishTimestamp: 1, source: { type: 'npm' } }]
+  const plugins = [
+    { name: 'en-pick', description: 'English summary', versions: version },
+    { name: 'zh-pick', description: { en: 'English', zh: '已有中文' }, versions: version },
+    { name: 'mono-a', description: 'Package A', versions: version },
+    { name: 'mono-b', description: 'Package B', versions: version },
+    { name: 'regular', description: 'Regular English', versions: version },
+  ]
+  const ranks = new Map([
+    ['en-pick', { stars: 100, repo: 'owner/en-pick', row: {} }],
+    ['zh-pick', { stars: 90, repo: 'owner/zh-pick', row: {} }],
+    ['mono-a', { stars: 80, repo: 'owner/mono', row: {} }],
+    ['mono-b', { stars: 80, repo: 'owner/mono', row: {} }],
+    ['regular', { stars: 70, repo: 'owner/regular', row: {} }],
+  ])
+  const metadata = applyDiscovery(plugins, ranks, {
+    featured: ['owner/en-pick', 'owner/zh-pick', 'owner/mono'],
+    featuredDescriptions: {
+      'owner/en-pick': '编辑整理的中文简介。',
+      'owner/zh-pick': '不应覆盖已有中文。',
+      'owner/mono': '多包仓库不应套用整仓简介。',
+      'owner/regular': '非编辑推荐不应套用。',
+    },
+    now,
+  })
+  const index = parseMarketIndex({ format: 1, title: 'Test', metadata, plugins }, 'https://example.com/index.json')
+  assert.deepEqual(index.plugins[0].description, { en: 'English summary', zh: '编辑整理的中文简介。' })
+  assert.deepEqual(index.plugins[1].description, { en: 'English', zh: '已有中文' })
+  assert.equal(index.plugins[2].description, 'Package A')
+  assert.equal(index.plugins[3].description, 'Package B')
+  assert.equal(index.plugins[4].description, 'Regular English')
+})

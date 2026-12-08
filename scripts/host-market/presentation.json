@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "reviewedAt": "2026-11-15",
+  "reviewedAt": "2026-12-08",
   "policy": "Reviewed translations, concise summaries and user-value labels supported by pinned display metadata. Retain package install identity; skip on upstream display changes. At most three value labels per plugin; no category or package-name inference.",
   "plugins": {
     "@dsh-external/dsh-super-injector": {
@@ -156,10 +156,10 @@
       ]
     },
     "dsh-context": {
-      "reviewedVersion": "0.84.1",
-      "displaySha256": "4849859f958182787a19915ce25dccb2afb42637fb17e2fdc493321e64c2a248",
+      "reviewedVersion": "0.90.1",
+      "displaySha256": "9ae18238c18a9fb671b65e7dcdd3380c0a55bd335db6768c4e043fdb00a4e9b4",
       "evidence": [
-        "https://registry.npmjs.org/dsh-context/-/dsh-context-0.84.1.tgz"
+        "https://registry.npmjs.org/dsh-context/-/dsh-context-0.90.1.tgz"
       ],
       "labels": [
         "context"
@@ -178,8 +178,8 @@
         "zh": "上下文洞察与管理"
       },
       "description": {
-        "en": "Inspect context composition and changes through dashboards, a context browser and commands.",
-        "zh": "通过仪表盘、上下文浏览器和命令，查看上下文的组成、统计与变化。"
+        "en": "Inspect context composition, token trends, multi-agent views, cross-session stats, and tool/command activity in DSH.",
+        "zh": "通过上下文浏览器、趋势与多 Agent 协作视图，掌握上下文构成、跨会话统计与 Token 演变。"
       }
     },
     "@nanmicoder/dsh-agent-teams": {
@@ -262,35 +262,36 @@
       }
     },
     "dsh-pet": {
-      "reviewedVersion": "0.3.7",
-      "displaySha256": "0bd01aa92501de4a2b66f5538e9c90d0d6e952aaf567bb5a5c22ffd04aeb25de",
+      "reviewedVersion": "0.4.9-read.1",
+      "displaySha256": "fc2661c2b616fa1318be6cd19231ecafbb2823dd968f1a6d41df54369da22595",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/5281f14113b8c3b7c90223f0d973e35305961ddd/data/dsh-market-index.json",
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/ea118a5e7d5358f893f43e662a78b0ef5b4482f9/data/dsh-market-index.json"
+        "https://github.com/yhm0619/dsh-pet-read/blob/5c93bec093d38489bbcfce00de214a31a1687ddb/package.json"
       ],
       "labels": [
         "pets"
       ],
       "keywords": [
         "桌宠",
+        "识屏",
+        "吐槽",
         "宠物",
         "陪伴",
         "pet"
       ],
       "title": {
-        "en": "DSH Pet",
-        "zh": "DSH Pet 蓝色鱼宠物"
+        "en": "DSH Pet (Screen Reader)",
+        "zh": "DSH Pet 识屏桌宠"
       },
       "description": {
-        "en": "A blue fish companion in DSH with desktop interaction, chat and a balance wallet.",
-        "zh": "在 DSH 中养一只蓝色鱼宠物，支持桌面互动、聊天和余额钱包。"
+        "en": "Screen-reading commentary edition of dsh-pet: periodically reads your screen via a vision model for pet quips, keeping all pet features.",
+        "zh": "基于 dsh-pet 的识屏碎碎念版：定时识屏并用视觉模型在宠物头顶吐槽，保留全部桌宠能力。"
       }
     },
     "dsh-plugin-wallpaper-engine": {
-      "reviewedVersion": "1.4.2",
-      "displaySha256": "1e086b5391f4f27bff2761412a1134cb9c7ce2b3dddac0d7a98415f564c149ee",
+      "reviewedVersion": "1.5.1",
+      "displaySha256": "fab212fdc1fcf91b49ed161fe4ae5c0a36093d3ebaff573d3e96b881744aa273",
       "evidence": [
-        "https://registry.npmjs.org/dsh-plugin-wallpaper-engine/-/dsh-plugin-wallpaper-engine-1.4.2.tgz"
+        "https://registry.npmjs.org/dsh-plugin-wallpaper-engine/-/dsh-plugin-wallpaper-engine-1.5.1.tgz"
       ],
       "labels": [
         "theme"
@@ -299,6 +300,7 @@
         "动态壁纸",
         "液态玻璃",
         "桌面美化",
+        "创意工坊",
         "wallpaper"
       ],
       "title": {
@@ -306,15 +308,15 @@
         "zh": "Wallpaper Engine 动态壁纸"
       },
       "description": {
-        "en": "Use local Wallpaper Engine scene, web or video wallpapers in DSH with adjustable liquid-glass styling.",
-        "zh": "在 DSH 中显示本地 Wallpaper Engine 场景、网页或视频壁纸，并调整液态玻璃外观。"
+        "en": "Use local or Steam Workshop Wallpaper Engine scenes, web and video wallpapers in DSH with liquid-glass styling and presets.",
+        "zh": "在 DSH 中使用本地或创意工坊 Wallpaper Engine 动态壁纸，支持液态玻璃、字体、吉祥物与外观预设。"
       }
     },
     "dsh-workbuddy-connect": {
-      "reviewedVersion": "0.7.8",
-      "displaySha256": "479a3abccb824387b1428e498258ab4da47ff9cd225946c06687c1931218429d",
+      "reviewedVersion": "0.6.0",
+      "displaySha256": "cd141cc9584863c453b618ec30da2b209bcdaab0b1e0e9c5df119782eed8fd25",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/5281f14113b8c3b7c90223f0d973e35305961ddd/data/dsh-market-index.json"
+        "https://github.com/yembors64632/dsh-workbuddy-connect/blob/68d0a6ad8a35e271282413aabd9a28c81dee27d3/package.json"
       ],
       "labels": [
         "provider"
@@ -330,8 +332,8 @@
         "zh": "WorkBuddy 模型接入"
       },
       "description": {
-        "en": "Connect models available in the WorkBuddy desktop app to DSH.",
-        "zh": "将 WorkBuddy 桌面应用提供的模型接入 DSH。"
+        "en": "Connect models available in the WorkBuddy desktop app to DSH with zero configuration.",
+        "zh": "免配置将 WorkBuddy 桌面应用提供的模型自动接入 DSH。"
       }
     },
     "dsh-vision-router": {
@@ -437,10 +439,10 @@
       }
     },
     "@nagi-ovo/dsh-ads": {
-      "reviewedVersion": "0.1.5",
-      "displaySha256": "cd81862f039b5c84d1342d4f61b5e6fc56dff632e42c3e748b8d8ed27869ed93",
+      "reviewedVersion": "0.1.6",
+      "displaySha256": "9fe3fc9950053748a8363768740802b796a950bce6a33ee5cc17a10f734e475a",
       "evidence": [
-        "https://registry.npmjs.org/@nagi-ovo/dsh-ads/-/dsh-ads-0.1.5.tgz"
+        "https://registry.npmjs.org/@nagi-ovo/dsh-ads/-/dsh-ads-0.1.6.tgz"
       ],
       "labels": [],
       "keywords": [
@@ -451,12 +453,12 @@
         "ads"
       ],
       "title": {
-        "en": "DSH Ads",
-        "zh": "DSH Ads 广告恶搞"
+        "en": "Parody Ads",
+        "zh": "DSH Ads 恶搞广告"
       },
       "description": {
-        "en": "DSH ad-infestation plugin: localized Chinese portal ads and English scam-ad parody, with fake pop-ups, a jackpot wheel, rewarded inference ads, and fake-game animation.",
-        "zh": "在 DSH 中展示恶搞弹窗、抽奖转盘、激励式推理广告与假游戏动画。"
+        "en": "Dresses DSH up as a 2005 web portal with fake pop-ups, antivirus warnings, and prize wheels.",
+        "zh": "用虚构弹窗、页游和抽奖转盘把 DSH 装扮成 2005 年门户网站。"
       }
     },
     "@changfenhuang/dsh-genui": {
@@ -510,10 +512,10 @@
       }
     },
     "dsh-mnemon": {
-      "reviewedVersion": "0.5.46",
-      "displaySha256": "563b2ad1faafa3b511b6bf5c12994af02560684c3ce94ca37f8bdad89845a8cf",
+      "reviewedVersion": "0.5.60",
+      "displaySha256": "faf930554f2bd6217020660c474de150e9f9975d13c8edcaa226258751a48516",
       "evidence": [
-        "https://registry.npmjs.org/dsh-mnemon/-/dsh-mnemon-0.5.46.tgz"
+        "https://registry.npmjs.org/dsh-mnemon/-/dsh-mnemon-0.5.60.tgz"
       ],
       "labels": [
         "memory",
@@ -532,8 +534,8 @@
         "zh": "Mnemon 可组合记忆"
       },
       "description": {
-        "en": "Compose context from pluggable sources and strategies, with layered memory and self-evolving skills.",
-        "zh": "用可插拔来源和策略组织上下文，提供分层记忆与自进化技能。"
+        "en": "Compose view-based context from pluggable sources and strategies, with layered memory and self-evolving skills.",
+        "zh": "可插拔视图上下文管理，开箱即用提供分层记忆与自进化技能。"
       }
     },
     "dsh-mimir": {
@@ -643,10 +645,10 @@
       }
     },
     "@beiyege-01/dsh-voice-ai-girlfriend": {
-      "reviewedVersion": "0.4.0",
-      "displaySha256": "2f7194b9f9e5a2deb643627bc1e825002b81ec4d36b2ca5443c3ac3cd2718c8c",
+      "reviewedVersion": "0.5.0",
+      "displaySha256": "04aaa42091027e02981847b779ef849c6a537f50c09f27384ffa86ad456aaae1",
       "evidence": [
-        "https://github.com/beiyege-01/dsh-voice-ai-girlfriend-plugin/blob/f367998b05f03ea3a5babf2ef57e6631065707ab/package.json"
+        "https://github.com/beiyege-01/dsh-voice-ai-girlfriend-plugin/blob/7666e7b4cdd5097a66655f9db6510a06b86f5e90/package.json"
       ],
       "labels": [
         "voice-input",
@@ -669,7 +671,7 @@
         "zh": "DSH 语音陪伴"
       },
       "description": {
-        "en": "Use FunASR microphone input, OmniVoice replies, an animated companion window and QQ chat; requires the voice bridge and NapCat.",
+        "en": "FunASR mic input, OmniVoice TTS replies, animated companion window, and QQ chat; requires the voice bridge and NapCat.",
         "zh": "提供 FunASR 麦克风输入、OmniVoice 语音回复、动画陪伴和 QQ 聊天；需配置语音桥及 NapCat。"
       }
     },
@@ -750,10 +752,10 @@
       }
     },
     "dsh-cost-meter": {
-      "reviewedVersion": "1.9.66",
-      "displaySha256": "4aefbbd968c4951cb8e5dd03b6ae8eddfe152812dc5826a6743db6c1683599cb",
+      "reviewedVersion": "1.9.106",
+      "displaySha256": "ab87c87aa7fc3a6764dce1b2f282d7eca12f223bec214685aad96acef26f3752",
       "evidence": [
-        "https://registry.npmjs.org/dsh-cost-meter/-/dsh-cost-meter-1.9.66.tgz"
+        "https://registry.npmjs.org/dsh-cost-meter/-/dsh-cost-meter-1.9.106.tgz"
       ],
       "labels": [
         "cost-tracking",
@@ -775,8 +777,8 @@
         "zh": "费用计量"
       },
       "description": {
-        "en": "Track conversation token costs, provider balances and subscription quotas, with peak/off-peak pricing reminders.",
-        "zh": "统计会话 Token 与费用，查询服务商余额和订阅额度，并提供峰谷计价提醒。"
+        "en": "Track conversation token costs, 18 Coding Plan quotas, and custom provider balances with peak/off-peak pricing alerts.",
+        "zh": "统计会话 Token 与多厂商费用，查询 18 家订阅额度与自定义余额，支持峰谷计价提醒。"
       }
     },
     "dsh-openstory": {
@@ -873,10 +875,10 @@
       }
     },
     "open-sea-skin": {
-      "reviewedVersion": "1.2.3",
-      "displaySha256": "fdd9ec0696f6bd4c0d2fca37c1e5c575fb5162337dbe7a7aa89e22247c61e8ea",
+      "reviewedVersion": "1.2.7",
+      "displaySha256": "6cfa2a6ffcae026430ef98ad230b603124dbb07c4605845fa786e355b24c0327",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/5281f14113b8c3b7c90223f0d973e35305961ddd/data/dsh-market-index.json"
+        "https://registry.npmjs.org/open-sea-skin/-/open-sea-skin-1.2.7.tgz"
       ],
       "labels": [
         "theme"
@@ -892,24 +894,26 @@
         "zh": "Open Sea 海洋主题"
       },
       "description": {
-        "en": "Realtime WebGPU ocean skin for DeepSeek Harness on Chrome and Edge",
-        "zh": "在 Chrome 和 Edge 中为 DSH 显示实时 WebGPU 海洋主题。"
+        "en": "Realtime ocean skin and visual theme for DeepSeek Harness Desktop and Web.",
+        "zh": "面向 DSH 桌面端与网页端的实时海洋主题皮肤。"
       }
     },
     "ds-harness-remote": {
-      "reviewedVersion": "0.4.23",
-      "displaySha256": "be7a815ef1354c6b51dc04e7309096538e67833301631cb5fc6747b5259b6795",
+      "reviewedVersion": "0.6.9",
+      "displaySha256": "1558ea761fbd7287cd245fa08e9d75858fc3060c2bfb8a76bf7b38141bff5ce9",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/5281f14113b8c3b7c90223f0d973e35305961ddd/data/dsh-market-index.json"
+        "https://registry.npmjs.org/ds-harness-remote/-/ds-harness-remote-0.6.9.tgz"
       ],
       "labels": [
-        "remote"
+        "remote",
+        "mobile"
       ],
       "keywords": [
         "远程连接",
         "远程工作区",
-        "Android",
         "端到端加密",
+        "P2P",
+        "移动端",
         "remote access"
       ]
     },
@@ -962,10 +966,10 @@
       }
     },
     "@nagi-ovo/dsh-visualize": {
-      "reviewedVersion": "0.1.9",
-      "displaySha256": "e303e94a0521186c4eb07247a64d76a98c71d47ef0085fc646dc5bd995be682a",
+      "reviewedVersion": "0.1.10",
+      "displaySha256": "55614783e8bf74c67bcad2fc9e0bb202595a154927fba8709141c96d9d2abbcc",
       "evidence": [
-        "https://registry.npmjs.org/@nagi-ovo/dsh-visualize/-/dsh-visualize-0.1.9.tgz"
+        "https://registry.npmjs.org/@nagi-ovo/dsh-visualize/-/dsh-visualize-0.1.10.tgz"
       ],
       "labels": [
         "interactive-cards"
@@ -974,15 +978,16 @@
         "可视化",
         "交互卡片",
         "HTML",
+        "图表",
         "visualize"
       ],
       "title": {
-        "en": "DSH Visualize",
-        "zh": "DSH 交互可视化"
+        "en": "Inline Visualization",
+        "zh": "DSH 对话可视化"
       },
       "description": {
-        "en": "DSH inline visualization plugin: a visualize tool + bundled skill let the model render interactive HTML fragments as sandboxed cards in the conversation (Codex /visualize semantics).",
-        "zh": "通过 visualize 工具与配套技能，在对话中渲染沙箱化的交互 HTML 卡片。"
+        "en": "Lets the AI draw interactive charts, simulators, and UI mockups directly inside the conversation.",
+        "zh": "让 AI 在对话中直接渲染可交互图表、模拟器和界面原型。"
       }
     },
     "dsh-agent-team-gui": {
@@ -1171,10 +1176,10 @@
       }
     },
     "dsh-auto-review": {
-      "reviewedVersion": "0.15.2",
-      "displaySha256": "230cc69b1da38056b0e7783007dbeaca5c2856cc9e370da0085d20c73e11bb14",
+      "reviewedVersion": "0.15.5",
+      "displaySha256": "1ad3d7d1829abd8597c6c4306bbf26e0a9f8dfe712c03facb760d654be9bd088",
       "evidence": [
-        "https://registry.npmjs.org/dsh-auto-review/-/dsh-auto-review-0.15.2.tgz"
+        "https://registry.npmjs.org/dsh-auto-review/-/dsh-auto-review-0.15.5.tgz"
       ],
       "labels": [
         "approvals"
@@ -1189,11 +1194,11 @@
       ],
       "title": {
         "en": "Auto Review",
-        "zh": "审批自动审阅"
+        "zh": "自动复核审批"
       },
       "description": {
-        "en": "Review approval requests with a read-only subagent or local decision model, with fail-closed fallback and session logs.",
-        "zh": "用只读子代理或本地决策模型审阅审批请求；失败时拒绝放行，并记录会话日志。"
+        "en": "Second-model read-only subagent reviews out-of-sandbox approvals with reasoned verdicts and fail-closed defaults.",
+        "zh": "第二模型只读子代理自动审阅越界审批请求并给出理由，默认失败关闭。"
       }
     },
     "dsh-reasoning-effort": {
@@ -1278,11 +1283,10 @@
       }
     },
     "dsh-industry-research": {
-      "reviewedVersion": "0.3.23",
-      "displaySha256": "7f7719add0a262d17d035ee57c85bcf16e4b23f6f9cdcdb479c44eeb3007d315",
+      "reviewedVersion": "0.3.29",
+      "displaySha256": "bf3e7e69a07a923a8cdf38dadd9831358be583d90da48a7e0d50ef860fc6e16a",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/5281f14113b8c3b7c90223f0d973e35305961ddd/data/dsh-market-index.json",
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/ea118a5e7d5358f893f43e662a78b0ef5b4482f9/data/dsh-market-index.json"
+        "https://registry.npmjs.org/dsh-industry-research/-/dsh-industry-research-0.3.29.tgz"
       ],
       "labels": [
         "industry-research"
@@ -1294,24 +1298,19 @@
         "研究报告"
       ],
       "title": {
-        "en": "DSH Industry Research",
+        "en": "Industry Research",
         "zh": "DSH 行业研究"
       },
       "description": {
-        "en": "Industry-chain research, public-source policy/news tracking, company scans and auditable reports. Research only; not investment advice.",
-        "zh": "提供产业链、政策新闻跟踪、公司扫描与可追溯研究报告；仅用于研究，不构成投资建议。"
+        "en": "Industry and company research pack with workspace tools and skills over public sources, building sourced evidence chains.",
+        "zh": "面向行业与公司研究的工具和技能包，基于公开源构建可溯源证据链。"
       }
     },
     "@dhicoc/dsh-chinese-traditional-wisdom-skill": {
       "reviewedVersion": "1.3.0",
-      "displaySha256": "9c03b11e36bfef0abffc5bf554ca2277dff4d39d61c1767de53db7d005abee25",
+      "displaySha256": "72ddf317848f04aebc3ee240ead91ae06ed74ca1bebb84cf9860ed566d69d149",
       "evidence": [
-        {
-          "repository": "dhicoc/dsh-chinese-traditional-wisdom-skill",
-          "description": "中华传统智慧（玄枢）AI Agent 技能包的 DeepSeek Harness（dsh）Cordis 插件：八字/紫微/六爻/梅花/奇门/风水/五运六气/体质全融合，本地确定性引擎 + 可视化 Dashboard，一行 dsh plugin add 安装。",
-          "snapshot": "data/repositories.json",
-          "snapshotSha256": "dcb71ef6d78a1afaddf63cccf3233027597bee32a83d17e9e03d3e56774c4447"
-        }
+        "https://github.com/dhicoc/dsh-chinese-traditional-wisdom-skill/blob/0e0804ff96f0b3021147b5d52f45f77c2d8eb33b/package.json"
       ],
       "labels": [
         "skills"
@@ -1368,14 +1367,28 @@
       ]
     },
     "dsh-ego-browser": {
-      "reviewedVersion": "0.8.7",
-      "displaySha256": "a7f11f609092c1feb51a39f2c46a2c45f93434f45a4b82c548a2ab6653469e34",
+      "reviewedVersion": "0.15.3",
+      "displaySha256": "336f912be412be3c9dd2fac33be5bd8b7c1b31152bf49d1797a7a738d1babf5d",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/ea118a5e7d5358f893f43e662a78b0ef5b4482f9/data/dsh-market-index.json"
+        "https://registry.npmjs.org/dsh-ego-browser/-/dsh-ego-browser-0.15.3.tgz"
       ],
       "labels": [
         "browser-automation"
-      ]
+      ],
+      "keywords": [
+        "浏览器自动化",
+        "实时观察窗",
+        "Chrome 登录态",
+        "ego browser"
+      ],
+      "title": {
+        "en": "Ego Browser",
+        "zh": "Ego Agent 浏览器"
+      },
+      "description": {
+        "en": "Agent browser with 34 ego_* tools, built-in ego-lite runtime, sidebar live view, and Chrome session import.",
+        "zh": "封装 34 个 ego_* 浏览器工具，内置实时观察窗、下载捕获与 Chrome 登录态导入。"
+      }
     },
     "dsh-skill-mcp-panel": {
       "reviewedVersion": "2.3.5",
@@ -1413,14 +1426,28 @@
       }
     },
     "dsh-builtin-browser": {
-      "reviewedVersion": "0.4.14",
-      "displaySha256": "1641642b414aa1ea1d1678b3192fd3616ecfab6779a43781620ae7bf8385436e",
+      "reviewedVersion": "1.2.1",
+      "displaySha256": "e8b85dd5182412495283ee032099bc3aefa0df19b1b3702d087774ab8f356f5a",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/ea118a5e7d5358f893f43e662a78b0ef5b4482f9/data/dsh-market-index.json"
+        "https://registry.npmjs.org/dsh-builtin-browser/-/dsh-builtin-browser-1.2.1.tgz"
       ],
       "labels": [
         "browser-automation"
-      ]
+      ],
+      "keywords": [
+        "内置浏览器",
+        "侧栏浏览器",
+        "浏览器工具",
+        "builtin browser"
+      ],
+      "title": {
+        "en": "Builtin Browser",
+        "zh": "内置侧栏浏览器"
+      },
+      "description": {
+        "en": "Sidebar browser with navigation, structured refs, and dsh_browser_* tools; external Chrome/Edge requires opt-in.",
+        "zh": "侧边栏内置浏览器，提供导航、结构化引用与 dsh_browser_* 工具；外接 Chrome/Edge 需手动开启。"
+      }
     },
     "dsh-usage": {
       "reviewedVersion": "0.3.1",
@@ -1433,13 +1460,19 @@
       ]
     },
     "dsh-mcp-panel": {
-      "reviewedVersion": "0.6.29",
-      "displaySha256": "5fb1f0fe197274e17f96c24f43e2e185e0ecdb5821a3a718b27e0515435e7044",
+      "reviewedVersion": "0.6.36",
+      "displaySha256": "17eb0947102180cd05b6268a3a9e44fe6c17938ed1843e736b7402a99226f974",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/ea118a5e7d5358f893f43e662a78b0ef5b4482f9/data/dsh-market-index.json"
+        "https://registry.npmjs.org/dsh-mcp-panel/-/dsh-mcp-panel-0.6.36.tgz"
       ],
       "labels": [
         "mcp"
+      ],
+      "keywords": [
+        "MCP 控制台",
+        "健康诊断",
+        "工具试用",
+        "mcp panel"
       ]
     },
     "dsh-omi-voice": {
@@ -1454,14 +1487,28 @@
       ]
     },
     "@anweat/dsh-browser": {
-      "reviewedVersion": "0.2.1",
-      "displaySha256": "e5b3309d7f384df1be60f4e279d5679f11408e6e0c925a05d395dd91efdea1b8",
+      "reviewedVersion": "0.2.3",
+      "displaySha256": "6ac05c8e215e19587f9aa4b7b405a8fde3d4e81e1418964c959acd41614e239e",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/ea118a5e7d5358f893f43e662a78b0ef5b4482f9/data/dsh-market-index.json"
+        "https://registry.npmjs.org/@anweat/dsh-browser/-/dsh-browser-0.2.3.tgz"
       ],
       "labels": [
         "browser-automation"
-      ]
+      ],
+      "keywords": [
+        "Playwright",
+        "Patchright",
+        "OpenCLI",
+        "浏览器运行时"
+      ],
+      "title": {
+        "en": "Browser Runtime",
+        "zh": "浏览器自动化运行时"
+      },
+      "description": {
+        "en": "Browser runtime shipping Playwright & Patchright over Chrome/Edge or Chromium, with optional OpenCLI adapters.",
+        "zh": "内置 Playwright 与 Patchright，调用本机 Chrome/Edge 或 Chromium，可选驱动 OpenCLI 站点适配器。"
+      }
     },
     "dsh-taskboard": {
       "reviewedVersion": "0.9.1",
@@ -1582,15 +1629,29 @@
       ]
     },
     "dsh-mcp": {
-      "reviewedVersion": "1.14.0",
-      "displaySha256": "c57e8e72ce9159e703455922ac06ac8618bc9b508b7c2ff56675d9467aa5241a",
+      "reviewedVersion": "1.16.0",
+      "displaySha256": "9e0e10887775a66a7eb470a76e22970720a2585db3d080436e68d7f343a3bd3f",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/ea118a5e7d5358f893f43e662a78b0ef5b4482f9/data/dsh-market-index.json"
+        "https://registry.npmjs.org/dsh-mcp/-/dsh-mcp-1.16.0.tgz"
       ],
       "labels": [
         "mcp",
         "context"
-      ]
+      ],
+      "keywords": [
+        "MCP 管理",
+        "tool search",
+        "按需检索",
+        "工具勾选"
+      ],
+      "title": {
+        "en": "DSH MCP Manager",
+        "zh": "DSH MCP 管理器"
+      },
+      "description": {
+        "en": "Visual MCP management UI (sidebar/Settings) with on-demand tool search injection to keep context compact and cache-friendly.",
+        "zh": "可视化配置与启停 MCP 服务器及工具勾选，支持按需 tool search 热注入，避免撑爆上下文。"
+      }
     },
     "dsh-ccpg-document-preview": {
       "reviewedVersion": "0.12.0",
@@ -1623,14 +1684,21 @@
       ]
     },
     "dsh-voice-mode": {
-      "reviewedVersion": "0.7.27",
-      "displaySha256": "6194c0c47bd45cba4f770d8e98691996c694920e0eaf6bc627b0b15f30f655a9",
+      "reviewedVersion": "0.7.52",
+      "displaySha256": "3d973919ce09059537b8dac3b9ba37738dbfc16363e048af0e6d662c0fe94d9c",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/ea118a5e7d5358f893f43e662a78b0ef5b4482f9/data/dsh-market-index.json"
+        "https://registry.npmjs.org/dsh-voice-mode/-/dsh-voice-mode-0.7.52.tgz"
       ],
       "labels": [
         "voice-input",
         "read-aloud"
+      ],
+      "keywords": [
+        "全双工语音",
+        "语音对话",
+        "实时字幕",
+        "按住说话",
+        "voice mode"
       ]
     },
     "dsh-deepseek-usage-panel": {
@@ -1665,14 +1733,20 @@
       ]
     },
     "@laoyuehanni/dsh-token-usage": {
-      "reviewedVersion": "0.4.8",
-      "displaySha256": "650c338d924d6c511c05973c675c1e5413461c1ae184710a103941045775bd6c",
+      "reviewedVersion": "0.4.23",
+      "displaySha256": "92747de8fb96906c31b0d6afeee2a408ca35066db19c3427a6b0e8d1cb18ded3",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/ea118a5e7d5358f893f43e662a78b0ef5b4482f9/data/dsh-market-index.json"
+        "https://registry.npmjs.org/@laoyuehanni/dsh-token-usage/-/dsh-token-usage-0.4.23.tgz"
       ],
       "labels": [
         "cost-tracking",
         "usage-tracking"
+      ],
+      "keywords": [
+        "Token 用量",
+        "费用统计",
+        "定价表",
+        "token usage"
       ]
     },
     "dsh-file-mentions": {
@@ -1697,13 +1771,27 @@
     },
     "dsh-change-review": {
       "reviewedVersion": "0.3.0",
-      "displaySha256": "c9f0209447953daf57893cbeecf2079d138b8b87aec4b32e326ce5c626f18379",
+      "displaySha256": "a10194c183f4fc76d71ef4978cd194752d7fb6ce30d08f412259f2cbea0dcfb7",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/ea118a5e7d5358f893f43e662a78b0ef5b4482f9/data/dsh-market-index.json"
+        "https://github.com/cirelir/dsh-change-review/blob/1f2de55b3f95dd1c513e713fe56664648ca2e447/package.json"
       ],
       "labels": [
         "diff-review"
-      ]
+      ],
+      "keywords": [
+        "修改审查",
+        "代码差异",
+        "diff 对比",
+        "change review"
+      ],
+      "title": {
+        "en": "Change Review",
+        "zh": "会话修改审查"
+      },
+      "description": {
+        "en": "Track in-session write/edit calls with customizable colored diffs, session isolation, subagent aggregation, and SSE updates.",
+        "zh": "追踪会话内 write/edit 修改并实时推送彩色 diff 对比，支持会话隔离与子代理聚合。"
+      }
     },
     "@nono-neko/dsh-browser": {
       "reviewedVersion": "0.4.0",
@@ -1760,14 +1848,28 @@
     },
     "dsh-opencode-go-usage": {
       "reviewedVersion": "1.7.1",
-      "displaySha256": "7820b8830784936db233dbd7d266811fcbc920c9f25389f68bcbbeceb9f6b5a5",
+      "displaySha256": "685df52a88e38efb3ff930b28f54cbabb6f405de512eda2fab4dbf1b795b6550",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/ea118a5e7d5358f893f43e662a78b0ef5b4482f9/data/dsh-market-index.json"
+        "https://github.com/Xenia0922/dsh-opencode-go-usage/blob/c25bf52019b38bd983c5dd484e06a5a1565c246c/package.json"
       ],
       "labels": [
         "cost-tracking",
         "usage-tracking"
-      ]
+      ],
+      "keywords": [
+        "OpenCode Go",
+        "用量面板",
+        "配额查询",
+        "花费统计"
+      ],
+      "title": {
+        "en": "OpenCode Go Usage",
+        "zh": "OpenCode Go 用量面板"
+      },
+      "description": {
+        "en": "Draggable floating dashboard showing live OpenCode Go quota, per-request token usage, and cost.",
+        "zh": "可拖拽缩放悬浮仪表盘，实时展示 OpenCode Go 配额、逐请求用量与花费。"
+      }
     },
     "@goodandready/dsh-voice": {
       "reviewedVersion": "0.9.57",
@@ -1794,13 +1896,30 @@
     },
     "dsh-search-mcp": {
       "reviewedVersion": "0.2.0",
-      "displaySha256": "9b6ee65bd47664ff12e2bd954cec5d978f43226be61a34a05c8c3d1f96ba874c",
+      "displaySha256": "1015312d5c1f3b90165cf6f082c10815009ac947b3732aa19bc706d3af938a75",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/ea118a5e7d5358f893f43e662a78b0ef5b4482f9/data/dsh-market-index.json"
+        "https://github.com/gxpppp/dsh-search-mcp/blob/ae3a247aa104c952f720736cb4dfa3f024f01551/package.json"
       ],
       "labels": [
-        "search"
-      ]
+        "search",
+        "mcp"
+      ],
+      "keywords": [
+        "搜索替换",
+        "Tavily",
+        "Brave",
+        "Exa",
+        "Perplexity",
+        "search mcp"
+      ],
+      "title": {
+        "en": "Search MCP",
+        "zh": "Search MCP 搜索替换"
+      },
+      "description": {
+        "en": "Replace DSH built-in web search with Tavily, Brave, Exa, Perplexity, or custom search MCP servers from Settings.",
+        "zh": "在设置页用 Tavily、Brave、Exa、Perplexity 等搜索 MCP 替换内置联网搜索。"
+      }
     },
     "dsh-mcp-lens": {
       "reviewedVersion": "0.1.0-rc.9",
@@ -1824,14 +1943,21 @@
       ]
     },
     "@zzerx/dsh-plugin-usage-billing": {
-      "reviewedVersion": "1.3.0",
-      "displaySha256": "b7ca7abaa59e2ef2c0fa89e228a0d0aec42b52d5fca45d8d04d9c6fbb601645d",
+      "reviewedVersion": "1.3.3",
+      "displaySha256": "534d25d18cf3da3d7bc51de511959ebcd4bae4e14b8be759d369c3238a675243",
       "evidence": [
-        "https://raw.githubusercontent.com/bruc3van/awesome-dsh-plugin/ea118a5e7d5358f893f43e662a78b0ef5b4482f9/data/dsh-market-index.json"
+        "https://registry.npmjs.org/@zzerx/dsh-plugin-usage-billing/-/dsh-plugin-usage-billing-1.3.3.tgz"
       ],
       "labels": [
         "cost-tracking",
         "usage-tracking"
+      ],
+      "keywords": [
+        "计费",
+        "会话费用",
+        "预算",
+        "峰谷分时",
+        "usage billing"
       ]
     },
     "dsh-usage-panel": {
@@ -2015,15 +2141,11 @@
       }
     },
     "dsh-remote": {
-      "reviewedVersion": "1.1.2",
-      "displaySha256": "66fee3f1c9ac8313b6ed42bfce83ff4c84267586e7e6e11e7e72340d2ca176a9",
+      "reviewedVersion": "1.6.7",
+      "displaySha256": "669a360ec9f96aeab397b8b591633c3ee0b40ed196ba6f14e634a977e60bb154",
       "evidence": [
-        "https://registry.npmjs.org/dsh-remote/-/dsh-remote-1.1.2.tgz"
+        "https://registry.npmjs.org/dsh-remote/-/dsh-remote-1.6.7.tgz"
       ],
-      "title": {
-        "en": "Remote SSH",
-        "zh": "SSH 远程开发"
-      },
       "labels": [
         "remote",
         "file-management",
@@ -2035,9 +2157,13 @@
         "SFTP",
         "远程开发"
       ],
+      "title": {
+        "en": "Remote SSH",
+        "zh": "SSH 远程开发"
+      },
       "description": {
-        "en": "Develop over SSH with remote file search, editor and terminal tabs, Git diffs and compiler diagnostics.",
-        "zh": "通过 SSH 使用远程文件搜索、编辑器与终端页签、Git 差异和编译诊断。"
+        "en": "SSH remote workspaces across hosts with file editing, search, terminals, Git diffs, and remote Agent tools.",
+        "zh": "多主机 SSH 远程工作区，提供远程文件编辑、搜索、终端、Git 差异与远程 Agent 工具。"
       }
     },
     "dsh-guizang-design": {
@@ -2182,15 +2308,11 @@
       }
     },
     "dsh-client-auto-continue": {
-      "reviewedVersion": "0.19.0",
-      "displaySha256": "cd20ebae96f9eacd02a31492eb74f3b909c6df3ee850321a15858fd70773a446",
+      "reviewedVersion": "0.22.0",
+      "displaySha256": "1c0b16b1c97579177b27d6cc1c909e3c23f518c7744862aa4b0ce0dc95f9aadd",
       "evidence": [
-        "https://github.com/HsiangNianian/dsh-auto-continue/blob/8e41e012cd2d4ed9f8892fc774b3c494bd8b7094/package.json"
+        "https://github.com/HsiangNianian/dsh-auto-continue/blob/5244f8f801bda86a8d94aa674e871e0bd312546a/package.json"
       ],
-      "title": {
-        "en": "Auto Continue",
-        "zh": "会话自动续接"
-      },
       "labels": [
         "auto-continue"
       ],
@@ -2199,9 +2321,13 @@
         "长任务续接",
         "中断恢复"
       ],
+      "title": {
+        "en": "Auto Continue",
+        "zh": "会话自动续接"
+      },
       "description": {
-        "en": "Resume interrupted conversations automatically at your chosen pace.",
-        "zh": "按设定节奏自动恢复中断的会话。"
+        "en": "Resumes interrupted conversations automatically, at your pace.",
+        "zh": "按设定节奏自动恢复意外中断的会话。"
       }
     },
     "@anionex/dsh-turn-rewind": {
@@ -2273,6 +2399,266 @@
       "description": {
         "en": "Preview, inspect and edit real OpenPencil documents in DSH conversations with rendering and a managed editor.",
         "zh": "在 DSH 对话中预览、检查和编辑 OpenPencil 文档，提供渲染与托管编辑器。"
+      }
+    },
+    "dsh-plugin-reactive-resume": {
+      "reviewedVersion": "0.1.1",
+      "displaySha256": "4ce92da5768ac09b40d6de3f922ca50a0e35c42a166acc75b3cf669da3d7b77c",
+      "evidence": [
+        "https://github.com/reactive-resume/reactive-resume/blob/649d04bc5e832822f12f6603e1c0ca8187254ea3/packages/dsh-plugin/package.json"
+      ],
+      "labels": [
+        "mcp",
+        "document-export"
+      ],
+      "keywords": [
+        "简历",
+        "求职",
+        "Reactive Resume",
+        "resume",
+        "MCP"
+      ],
+      "title": {
+        "en": "Reactive Resume",
+        "zh": "Reactive Resume 简历管理"
+      },
+      "description": {
+        "en": "Connect Reactive Resume to DeepSeek Harness over MCP to manage resumes and job applications.",
+        "zh": "通过 MCP 将 Reactive Resume 接入 DSH，在对话中管理简历与求职投递记录。"
+      }
+    },
+    "@wxg-prc-cpg/browser-skill-dsh-plugin": {
+      "reviewedVersion": "0.6.0",
+      "displaySha256": "02be2fef5c6304abfb6b3d0b7ce925b89dfc4d070dea45dfa01fab0281b65f39",
+      "evidence": [
+        "https://registry.npmjs.org/@wxg-prc-cpg/browser-skill-dsh-plugin/-/browser-skill-dsh-plugin-0.6.0.tgz"
+      ],
+      "labels": [
+        "browser-automation",
+        "skills"
+      ],
+      "keywords": [
+        "BrowserSkill",
+        "bsk",
+        "浏览器技能",
+        "腾讯",
+        "browser automation"
+      ],
+      "title": {
+        "en": "BrowserSkill",
+        "zh": "BrowserSkill 浏览器技能"
+      },
+      "description": {
+        "en": "Bundles Tencent BrowserSkill and on-demand bsk CLI setup for browser automation in DSH.",
+        "zh": "内置腾讯 BrowserSkill 技能与按需 bsk CLI 配置，让 DSH 具备浏览器操作能力。"
+      }
+    },
+    "ds-bot": {
+      "reviewedVersion": "0.4.6",
+      "displaySha256": "bd860903912a3e0dde60e20a83efb5ba18ab1bdd3b56e5552861287066428dd1",
+      "evidence": [
+        "https://registry.npmjs.org/ds-bot/-/ds-bot-0.4.6.tgz"
+      ],
+      "labels": [
+        "teams",
+        "workflows"
+      ],
+      "keywords": [
+        "机器人团队",
+        "群聊协作",
+        "多 Bot",
+        "DS Bot",
+        "multi-agent"
+      ],
+      "title": {
+        "en": "DS Bot",
+        "zh": "DS Bot 多机器人协作"
+      },
+      "description": {
+        "en": "Run a team of long-lived bots in DSH with main bots, bot-to-bot messaging, and group chats.",
+        "zh": "在 DSH 中运行常驻机器人团队，支持主 Bot、Bot 间消息与群聊协作。"
+      }
+    },
+    "@struktoai/mirage-dsh": {
+      "reviewedVersion": "0.1.0",
+      "displaySha256": "dbe41d1b6f4c28be4b9678013eee545bed36739c15cf1b96bc8f1bb98ba22515",
+      "evidence": [
+        "https://github.com/strukto-ai/mirage/blob/ace5ff9269e818533476dd1b6ad53f29b8f4e3d9/typescript/packages/dsh/package.json"
+      ],
+      "labels": [
+        "file-management",
+        "workflows"
+      ],
+      "keywords": [
+        "统一文件系统",
+        "S3",
+        "Slack",
+        "Gmail",
+        "数据库挂载",
+        "Mirage"
+      ],
+      "title": {
+        "en": "Mirage Workspace",
+        "zh": "Mirage 统一工作区"
+      },
+      "description": {
+        "en": "Run DSH file tools and bash on a Mirage workspace mounting S3, Slack, Gmail, databases, and disk as one filesystem.",
+        "zh": "将 S3、Slack、Gmail、数据库与磁盘挂载为统一文件系统，供 DSH 文件和命令工具操作。"
+      }
+    },
+    "@agentscope-ai/reme-dsh-plugin": {
+      "reviewedVersion": "0.1.3",
+      "displaySha256": "57e0e6b21d017b16e8a7e873150b23ad633cfd9c5091af2a74d93726eea82dbf",
+      "evidence": [
+        "https://registry.npmjs.org/@agentscope-ai/reme-dsh-plugin/-/reme-dsh-plugin-0.1.3.tgz"
+      ],
+      "labels": [
+        "memory",
+        "context"
+      ],
+      "keywords": [
+        "ReMe",
+        "AgentScope",
+        "记忆管理",
+        "长期记忆",
+        "上下文"
+      ],
+      "title": {
+        "en": "ReMe Memory",
+        "zh": "ReMe 长期记忆"
+      },
+      "description": {
+        "en": "AgentScope ReMe memory and context integration for DeepSeek Harness.",
+        "zh": "为 DSH 接入 AgentScope ReMe 长期记忆与上下文管理能力。"
+      }
+    },
+    "dsh-windows-mcp": {
+      "reviewedVersion": "0.2.15",
+      "displaySha256": "1e50fef2e3e3a5b8a3911bbf6bd940d90c46dc4b3bceb5a7fe23c45bf0eb8546",
+      "evidence": [
+        "https://registry.npmjs.org/dsh-windows-mcp/-/dsh-windows-mcp-0.2.15.tgz"
+      ],
+      "labels": [
+        "mcp",
+        "workflows"
+      ],
+      "keywords": [
+        "Windows 自动化",
+        "桌面控制",
+        "键鼠操作",
+        "Windows MCP",
+        "UI automation"
+      ],
+      "title": {
+        "en": "Windows MCP",
+        "zh": "Windows 桌面自动化 (MCP)"
+      },
+      "description": {
+        "en": "Windows desktop automation for DSH via CursorTouch/Windows-MCP: screenshots, UI automation, input, clipboard, processes, and registry.",
+        "zh": "通过官方 MCP 桥接 Windows-MCP，支持 Windows 截屏、界面操作、键鼠输入、剪贴板与进程管理。"
+      }
+    },
+    "@zilliz/memsearch-dsh": {
+      "reviewedVersion": "0.1.12",
+      "displaySha256": "580f8308ad29a6c19d726578859aea0565a1bd98f59a03224d571bf3018f3cde",
+      "evidence": [
+        "https://registry.npmjs.org/@zilliz/memsearch-dsh/-/memsearch-dsh-0.1.12.tgz"
+      ],
+      "labels": [
+        "memory",
+        "skills"
+      ],
+      "keywords": [
+        "MemSearch",
+        "Zilliz",
+        "共享记忆",
+        "记忆召回",
+        "Markdown 记忆"
+      ],
+      "title": {
+        "en": "MemSearch",
+        "zh": "MemSearch 共享记忆检索"
+      },
+      "description": {
+        "en": "Shared Markdown memory across DSH agents with capture, on-demand recall, memory-recall skill, and candidate review.",
+        "zh": "跨 Agent 共享 Markdown 记忆库，支持自动记录、按需召回、记忆技能与候选审阅面板。"
+      }
+    },
+    "cc-safety-net": {
+      "reviewedVersion": "2.9.1",
+      "displaySha256": "1fd632ca4f9cc36bfa46a185566d8e210b866f8d5580a926af4b21cf187a62a3",
+      "evidence": [
+        "https://registry.npmjs.org/cc-safety-net/-/cc-safety-net-2.9.1.tgz"
+      ],
+      "labels": [
+        "approvals"
+      ],
+      "keywords": [
+        "命令拦截",
+        "安全防护",
+        "危险命令",
+        "凭据保护",
+        "safety net"
+      ],
+      "title": {
+        "en": "Safety Net",
+        "zh": "Safety Net 危险命令拦截"
+      },
+      "description": {
+        "en": "Coding agent CLI hook that blocks destructive shell commands and secret file access.",
+        "zh": "面向编程 Agent 的命令安全钩子，拦截破坏性终端命令与敏感凭据文件访问。"
+      }
+    },
+    "@ljwei-stak/dsh-model-router": {
+      "reviewedVersion": "0.84.0",
+      "displaySha256": "ec519a84051a1da5bc54d99ed933b14354ad1a7ae41d3de4e83fbd58b2d80d95",
+      "evidence": [
+        "https://registry.npmjs.org/@ljwei-stak/dsh-model-router/-/dsh-model-router-0.84.0.tgz"
+      ],
+      "labels": [
+        "provider"
+      ],
+      "keywords": [
+        "模型路由",
+        "多模型切换",
+        "路由工作台",
+        "model router"
+      ],
+      "title": {
+        "en": "Model Router",
+        "zh": "Model Router 模型路由"
+      },
+      "description": {
+        "en": "Model routing workbench for DeepSeek Harness to configure and switch model providers; does not include DS Bot.",
+        "zh": "DSH 模型路由工作台，按场景配置与切换不同模型提供方（不含 DS Bot）。"
+      }
+    },
+    "dsh-computer-use-win": {
+      "reviewedVersion": "0.6.7",
+      "displaySha256": "75fb17a3887808fbda1c1ce963884b8b27ba5434d9c8b44adf872737903e40b2",
+      "evidence": [
+        "https://registry.npmjs.org/dsh-computer-use-win/-/dsh-computer-use-win-0.6.7.tgz"
+      ],
+      "labels": [
+        "mcp",
+        "ocr",
+        "workflows"
+      ],
+      "keywords": [
+        "桌面操控",
+        "Windows 自动化",
+        "UIA",
+        "截屏",
+        "computer use",
+        "OCR"
+      ],
+      "title": {
+        "en": "Windows Computer Use",
+        "zh": "Windows 桌面操控 (UIA)"
+      },
+      "description": {
+        "en": "Windows desktop control for DSH via MCP and PowerShell UIA: inspect UI trees, take screenshots, type, run OCR, and manage windows.",
+        "zh": "基于 MCP 与 PowerShell UIA 操控真实 Windows 桌面应用，支持界面树、截屏、输入、OCR 与窗口管理。"
       }
     }
   }

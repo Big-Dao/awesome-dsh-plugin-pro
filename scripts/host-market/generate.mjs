@@ -15,7 +15,7 @@ import { retryOnce } from './retry.mjs'
 import { classifyTarget, readGitTarget } from './git.mjs'
 import { blockedPluginRepository, rankedRepository, repositorySlug } from './repository-policy.mjs'
 import { isBundle, isPrivate, dshRange } from './vendor/packages.ts'
-import { assertPublishable, MAX_PLUGINS, SELECTION_POLICY, PINNED_SELECTION_POLICY, SUBSCRIPTION_PICK, INDEX_TARGET_BYTES } from './policy.mjs'
+import { assertPublishable, MAX_PLUGINS, SELECTION_POLICY, PINNED_SELECTION_POLICY, SUBSCRIPTION_PICK, SUBSCRIPTION_PICK_PRESENTATION, INDEX_TARGET_BYTES } from './policy.mjs'
 import { parseMarketIndex } from '@deepseek-ai/dsh-plugin-market-index'
 
 const REGISTRY = 'https://registry.npmjs.org/'
@@ -599,6 +599,25 @@ export async function generateIndex(
     if (position > 0) selectedPlugins.unshift(...selectedPlugins.splice(position, 1))
   }
   diagnostics.push(...applyPresentation(selectedPlugins))
+  if (hasPinnedPick) {
+    const pinned = selectedPlugins[0]
+    if (pinned?.name === SUBSCRIPTION_PICK.name &&
+        ranks.get(pinned.name)?.repo.toLowerCase() === SUBSCRIPTION_PICK.full_name) {
+      pinned.description = {
+        ...(typeof pinned.description === 'object' ? pinned.description : {}),
+        ...SUBSCRIPTION_PICK_PRESENTATION.description,
+      }
+      pinned.metadata ??= {}
+      pinned.metadata.keywords = [...new Set([
+        ...(pinned.metadata.keywords ?? []),
+        ...SUBSCRIPTION_PICK_PRESENTATION.keywords,
+      ])]
+      pinned.metadata.labels = [...new Set([
+        ...(pinned.metadata.labels ?? []),
+        ...SUBSCRIPTION_PICK_PRESENTATION.labels,
+      ])]
+    }
+  }
   const index = {
     format: 1,
     title: { en: 'dsh-market-pro.com', zh: 'DSH Market Pro' },
@@ -606,7 +625,10 @@ export async function generateIndex(
       en: "DSH community plugin picks by Bruce, sourced from awesome-dsh-plugin-pro. npm metadata and Git commits are verified; inclusion is not a security review.",
       zh: 'Bruce 整理的 DSH 社区插件精选，数据来自 awesome-dsh-plugin-pro。核实 npm 元数据与 Git 提交；收录不代表安全审查。',
     },
-    metadata: applyDiscovery(selectedPlugins, ranks, { featured }),
+    metadata: applyDiscovery(selectedPlugins, ranks, {
+      featured,
+      featuredDescriptions: feed.featuredDescriptions,
+    }),
     plugins: selectedPlugins,
   }
   parseMarketIndex(index, INDEX_URL)

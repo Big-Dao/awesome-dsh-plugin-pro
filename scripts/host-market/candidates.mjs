@@ -59,6 +59,11 @@ export function buildCandidates({ market, snapshot, curated, approved, packages 
     entries: [...unique.values(), ...extra].sort(compare),
     featured: { ...market.featured, entries: [] },
     featuredRepositories: [...new Set((market.featured?.entries ?? []).map(row => row.full_name).filter(Boolean))],
+    featuredDescriptions: Object.fromEntries(
+      (market.featured?.entries ?? [])
+        .filter((row) => row?.full_name && typeof row.description === 'string' && row.description.trim())
+        .map((row) => [String(row.full_name).toLowerCase(), row.description.trim()]),
+    ),
     subscriptionCandidates: {
       policy: 'approved-mapped-pool-v1',
       selectionPolicy: market.featured?.entries.some(row => row.full_name === SUBSCRIPTION_PICK.full_name)

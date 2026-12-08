@@ -75,7 +75,10 @@
             "commit": "1f2de55b3f95dd1c513e713fe56664648ca2e447"
           }
         }
-      ]
+      ],
+      "repository": {
+        "url": "https://github.com/cirelir/dsh-change-review"
+      }
     },
     {
       "name": "dsh-browser-firefox",

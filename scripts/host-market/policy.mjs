@@ -7,6 +7,20 @@ export const SUBSCRIPTION_PICK = {
   description: '配套插件市场，支持浏览完整目录、安装和更新插件，以及对已安装插件发起 AI 代码审查。',
 }
 
+export const SUBSCRIPTION_PICK_PRESENTATION = {
+  description: {
+    zh: '本订阅仅含 2,800+ 插件；安装后解锁 30,000+ 全量检索、200 精选/托管 MCP 与 100 技能管理，内置 /market-pro AI 选型、批量更新与安全审查。',
+    en: 'This feed only lists ~2,800 plugins. Install for the full 30,000+ plugin catalog, 200 curated & managed MCP servers, 100 Agent Skills, /market-pro AI discovery, batch updates, and security audit.',
+  },
+  labels: ['full-catalog', 'mcp', 'skills'],
+  keywords: [
+    '全量插件', '全量目录', '3万插件', '30000', '完整市场', '插件市场',
+    'MCP管理', 'MCP服务器', '技能商店', '批量更新', '安全审查', 'AI选型', '订阅源',
+    'full catalog', '30000 plugins', 'mcp manager', 'mcp servers', 'skills manager',
+    'batch update', 'security audit', 'ai discovery',
+  ],
+}
+
 /** The subscription JSON is downloaded in whole by the host (50 per batch is
  * display-only), so the published index must stay under the gateway's 5 MiB
  * snapshot limit — the same bound the publish workflow enforces on artifacts.

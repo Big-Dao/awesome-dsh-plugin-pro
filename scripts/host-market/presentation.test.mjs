@@ -16,8 +16,8 @@ test('large package artwork stays visible as a valid inline icon with a recorded
   const bytes = Buffer.from(display.icon.split(',')[1], 'base64')
   assert.ok(bytes.length <= 32768)
   const image = await sharp(bytes).metadata()
-  assert.equal(image.width, 96)
-  assert.equal(image.height, 96)
+  assert.equal(image.width, 72)
+  assert.equal(image.height, 72)
   assert.equal(diagnostics[0].inputBytes, input.length)
   assert.match(diagnostics[0].inputSha256, /^[a-f0-9]{64}$/)
   parseMarketIndex({ format: 1, title: 'Test', plugins: [{ name: 'demo', icon: display.icon,
@@ -27,7 +27,7 @@ test('large package artwork stays visible as a valid inline icon with a recorded
   assert.equal(diagnostics.at(-1).code, 'metadata_warning')
 })
 
-test('small raster data-url icons are re-encoded while svg and webp pass through', async () => {
+test('small raster data-url icons and oversized webp/svg icons are compacted to 72px while already-compact icons pass through', async () => {
   const png = await sharp({ create: { width: 256, height: 256, channels: 3, background: '#357aff' } }).png().toBuffer()
   const display = { icon: `data:image/png;base64,${png.toString('base64')}` }
   const diagnostics = []
@@ -36,12 +36,33 @@ test('small raster data-url icons are re-encoded while svg and webp pass through
   const bytes = Buffer.from(display.icon.split(',')[1], 'base64')
   assert.ok(bytes.length < png.length, `${bytes.length} should beat ${png.length}`)
   const image = await sharp(bytes).metadata()
-  assert.equal(image.width, 96)
+  assert.equal(image.width, 72)
   assert.equal(diagnostics[0].code, 'icon_optimized')
 
-  const svg = { icon: 'data:image/svg+xml;base64,' + Buffer.from('<svg xmlns="http://www.w3.org/2000/svg"/>').toString('base64') }
-  await inlineIcon(svg, undefined, detail => diagnostics.push(detail))
-  assert.ok(svg.icon.startsWith('data:image/svg+xml'))
+  const rawPixels = Buffer.alloc(256 * 256 * 3)
+  for (let i = 0; i < rawPixels.length; i += 3) {
+    rawPixels[i] = (i * 17) & 255
+    rawPixels[i + 1] = (i * 31) & 255
+    rawPixels[i + 2] = (i * 47) & 255
+  }
+  const largeWebp = await sharp(rawPixels, { raw: { width: 256, height: 256, channels: 3 } }).webp({ quality: 95 }).toBuffer()
+  const webpShrink = { icon: `data:image/webp;base64,${largeWebp.toString('base64')}` }
+  await inlineIcon(webpShrink, undefined, detail => diagnostics.push(detail))
+  assert.match(webpShrink.icon, /^data:image\/webp;base64,/)
+  const shrunkMeta = await sharp(Buffer.from(webpShrink.icon.split(',')[1], 'base64')).metadata()
+  assert.equal(shrunkMeta.width, 72)
+  assert.ok(webpShrink.icon.length < `data:image/webp;base64,${largeWebp.toString('base64')}`.length)
+
+  const compactSvg = { icon: 'data:image/svg+xml;base64,' + Buffer.from('<svg xmlns="http://www.w3.org/2000/svg"><!-- comment -->  <rect width="36" height="36"/>  </svg>').toString('base64') }
+  const beforeSvgLen = compactSvg.icon.length
+  await inlineIcon(compactSvg, undefined, detail => diagnostics.push(detail))
+  assert.ok(compactSvg.icon.startsWith('data:image/svg+xml'))
+  assert.ok(compactSvg.icon.length < beforeSvgLen)
+
+  const bloatedSvg = { icon: 'data:image/svg+xml;base64,' + Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256">${'<rect width="10" height="10" fill="#357aff"/>'.repeat(120)}</svg>`).toString('base64') }
+  await inlineIcon(bloatedSvg, undefined, detail => diagnostics.push(detail))
+  assert.match(bloatedSvg.icon, /^data:image\/webp;base64,/)
+
   const webp = { icon: display.icon }
   const before = diagnostics.length
   await inlineIcon(webp, undefined, detail => diagnostics.push(detail))

@@ -18,12 +18,12 @@ test('optional npm download reads retain zero, omit failed counts and skip Git a
   })
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve))
   try {
-    const plugin = (name, source = { type: 'npm', registry: 'https://registry.npmjs.org/' }) => ({
+    const plugin = (name, source = { type: 'npm' }) => ({
       name, metadata: { sortKeys: { npm_weekly_downloads: 999 } },
       versions: [{ version: '1.0.0', publishTimestamp: 1, source }],
     })
     const index = { format: 1, title: 'Test', metadata: { sortKeys: { npm_weekly_downloads: { title: 'Old metric', order: 'desc' } } }, plugins: [
-      plugin('zero'), plugin('@owner/scoped'), plugin('@owner/unavailable'), plugin('invalid'),
+      plugin('zero'), plugin('@owner/scoped', { type: 'npm', registry: 'https://registry.npmjs.org/' }), plugin('@owner/unavailable'), plugin('invalid'),
       { ...plugin('git-only', { type: 'git', url: 'https://github.com/owner/plugin', commit: 'a'.repeat(40) }), metadata: { sortKeys: {} } },
       { ...plugin('custom', { type: 'npm', registry: 'https://registry.example.com/' }), metadata: { sortKeys: {} } },
     ] }

@@ -1,7 +1,10 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { parseMarketIndex } from '@deepseek-ai/dsh-plugin-market-index'
-import { applyDiscovery, discoveryLabels, starLabelId, starLabelTitle, FEATURED_LABEL } from './discovery.mjs'
+import {
+  applyDiscovery, compactKeywords, compactText, discoveryLabels, starLabelId, starLabelTitle,
+  FEATURED_LABEL, MAX_DESCRIPTION_CHARS, MAX_KEYWORDS,
+} from './discovery.mjs'
 const now = Date.parse('2026-10-22T00:00:00Z')
 test('official schema preserves localized categories, keywords, labels and sortable facts', () => {
   const plugins = [{ name: 'demo', metadata: { keywords: ['search'] }, versions: [{ version: '1.0.0', publishTimestamp: 1, source: { type: 'npm' } }] }]
@@ -205,4 +208,31 @@ test('single-package featured picks fall back to curated Chinese descriptions wi
   assert.equal(index.plugins[2].description, 'Package A')
   assert.equal(index.plugins[3].description, 'Package B')
   assert.equal(index.plugins[4].description, 'Regular English')
+})
+
+test('applyDiscovery compacts overly long descriptions and bounds keywords while dropping boilerplate tags', () => {
+  const longText = `${'word '.repeat(80)}tail`
+  const plugin = {
+    name: 'verbose',
+    description: { en: longText, zh: '简介\n\n  多空白' },
+    metadata: {
+      keywords: [
+        'dsh', 'dsh-plugin', 'DSH', 'deepseek-harness', 'MCP', 'mcp',
+        'this keyword is way too long to be a real search keyword tag in index json',
+        ...Array.from({ length: 25 }, (_, i) => `kw-${i}`),
+      ],
+    },
+    versions: [{ version: '1.0.0', publishTimestamp: 1, source: { type: 'npm' } }],
+  }
+  const ranks = new Map([['verbose', { stars: 10, repo: 'owner/verbose', row: {} }]])
+  const metadata = applyDiscovery([plugin], ranks, { now })
+  const index = parseMarketIndex({ format: 1, title: 'Test', metadata, plugins: [plugin] }, 'https://example.com/index.json')
+  assert.ok([...index.plugins[0].description.en].length <= MAX_DESCRIPTION_CHARS)
+  assert.ok(index.plugins[0].description.en.endsWith('…'))
+  assert.equal(index.plugins[0].description.zh, '简介 多空白')
+  assert.equal(index.plugins[0].metadata.keywords.length, MAX_KEYWORDS)
+  assert.ok(!index.plugins[0].metadata.keywords.some(k => k.toLowerCase() === 'dsh-plugin'))
+  assert.equal(index.plugins[0].metadata.keywords.filter(k => k.toLowerCase() === 'mcp').length, 1)
+  assert.equal(compactText('  short  text  '), 'short text')
+  assert.deepEqual(compactKeywords(['DSH', 'Alpha', 'alpha', 'Beta']), ['Alpha', 'Beta'])
 })

@@ -176,7 +176,7 @@ function projectNpmVersion(name, version, packument) {
   return { entry: {
     version,
     publishTimestamp: Math.floor(Date.parse(packument.time[version]) / 1000),
-    source: { type: 'npm', registry: REGISTRY },
+    source: { type: 'npm' },
     ...(typeof range === 'string' ? { engines: { dsh: range } } : {}),
   } }
 }
@@ -609,8 +609,8 @@ export async function generateIndex(
       }
       pinned.metadata ??= {}
       pinned.metadata.keywords = [...new Set([
-        ...(pinned.metadata.keywords ?? []),
         ...SUBSCRIPTION_PICK_PRESENTATION.keywords,
+        ...(pinned.metadata.keywords ?? []),
       ])]
       pinned.metadata.labels = [...new Set([
         ...(pinned.metadata.labels ?? []),

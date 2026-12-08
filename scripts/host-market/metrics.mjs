@@ -19,7 +19,8 @@ export async function applyDownloadMetrics(
   { intervalMs = 800, maxRateLimitRetries = 2 } = {},
 ) {
   const plugins = index.plugins.filter(plugin => plugin.versions.some(version =>
-    version.source.type === 'npm' && version.source.registry === 'https://registry.npmjs.org/'))
+    version.source.type === 'npm' &&
+    (version.source.registry === undefined || version.source.registry === 'https://registry.npmjs.org/')))
   const unscoped = plugins.filter(plugin => !plugin.name.startsWith('@'))
   const batches = []
   // npm's bulk endpoint accepts at most 128 unscoped names; scoped packages require separate requests.

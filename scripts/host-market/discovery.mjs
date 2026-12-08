@@ -3,6 +3,46 @@ import { MAX_VALUE_LABELS, VALUE_LABELS } from './value-labels.mjs'
 /** Market-owned discovery fields; package identity and install evidence stay untouched. */
 export const FEATURED_LABEL = 'featured'
 export const FEATURED_TITLE = { zh: '编辑推荐', en: "Editor's Picks" }
+export const MAX_DESCRIPTION_CHARS = 280
+export const MAX_KEYWORDS = 18
+const MAX_KEYWORD_CHARS = 40
+const BOILERPLATE_KEYWORDS = new Set([
+  'dsh', 'dsh-plugin', 'deepseek', 'deepseek-harness', 'deepseek-harness-plugin', 'plugin', 'cordis',
+])
+
+export function compactText(text, maxChars = MAX_DESCRIPTION_CHARS) {
+  const clean = String(text).replace(/\s+/gu, ' ').trim()
+  const chars = [...clean]
+  if (chars.length <= maxChars) return clean
+  return `${chars.slice(0, maxChars - 1).join('').trimEnd()}…`
+}
+
+function compactDescription(description) {
+  if (typeof description === 'string') return compactText(description)
+  if (!description || typeof description !== 'object') return description
+  const compacted = {}
+  for (const [lang, value] of Object.entries(description)) {
+    compacted[lang] = typeof value === 'string' ? compactText(value) : value
+  }
+  return compacted
+}
+
+export function compactKeywords(keywords, maxCount = MAX_KEYWORDS) {
+  const seen = new Set()
+  const kept = []
+  for (const raw of keywords ?? []) {
+    if (typeof raw !== 'string') continue
+    const clean = raw.replace(/\s+/gu, ' ').trim()
+    const lower = clean.toLowerCase()
+    if (!clean || [...clean].length > MAX_KEYWORD_CHARS || BOILERPLATE_KEYWORDS.has(lower) || seen.has(lower)) {
+      continue
+    }
+    seen.add(lower)
+    kept.push(clean)
+    if (kept.length >= maxCount) break
+  }
+  return kept
+}
 const DAY = 24 * 60 * 60 * 1000
 const recency = [
   { id: 'updated-week', days: 7, title: { zh: '近7天更新', en: 'Updated in the last 7 days' } },
@@ -142,15 +182,18 @@ export function applyDiscovery(plugins, ranks, options = {}) {
       url: source.url.replace(/\.git$/, ''),
       ...(source.path ? { directory: source.path } : {}),
     }
+    if (plugin.description !== undefined) {
+      plugin.description = compactDescription(plugin.description)
+    }
     plugin.metadata = {
       ...(category ? { category } : {}),
-      keywords: [...new Set([
+      keywords: compactKeywords([
         ...(plugin.metadata?.keywords ?? []),
         ...(row.packages?.tasks ?? []),
         ...tags.flatMap(id => VALUE_LABELS[id].keywords ?? []),
         ...(categoryKeywords[row.category] ?? []),
         ...(picked ? categoryKeywords[FEATURED_LABEL] : []),
-      ])],
+      ]),
       labels: [...new Set([
         ...plugin.versions.map(version => version.source.type),
         ...computed,

@@ -49,7 +49,6 @@ test('official index pins registry tags to manifest versions and preserves host 
   assert.equal(version.engines.dsh, '>=0.2.1-alpha.5 <0.3.0')
   assert.deepEqual(marketInstallTarget('demo', version), {
     spec: 'demo@1.2.3',
-    registry: 'https://registry.npmjs.org/',
   })
 })
 
@@ -344,8 +343,8 @@ test('the subscription pick is first while other verified plugins keep their Sta
   assert.ok(result.index.plugins[0].metadata.labels.includes('mcp'))
   assert.ok(result.index.plugins[0].metadata.labels.includes('skills'))
   assert.deepEqual(result.index.metadata.labels['full-catalog'].title, { zh: '3万+全量库', en: '30k+ Full Catalog' })
-  assert.match(result.index.plugins[0].description.zh, /2,800\+.*30,000\+.*MCP/)
-  assert.match(result.index.plugins[0].description.en, /~2,800.*30,000\+.*MCP/)
+  assert.match(result.index.plugins[0].description.zh, /高星插件.*30,000\+.*MCP/)
+  assert.match(result.index.plugins[0].description.en, /top-star subset.*30,000\+.*MCP/)
   assert.ok(result.index.plugins[0].metadata.keywords.includes('全量目录'))
   assert.ok(result.index.plugins[0].metadata.keywords.includes('mcp manager'))
 

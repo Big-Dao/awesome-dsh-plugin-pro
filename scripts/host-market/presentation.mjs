@@ -24,7 +24,7 @@ export function applyPresentation(plugins, records = reviewed.plugins) {
     if (record.title) plugin.title = { ...(typeof plugin.title === 'object' ? plugin.title : {}), ...record.title }
     if (record.description) plugin.description = { ...(typeof plugin.description === 'object' ? plugin.description : {}), ...record.description }
     plugin.metadata ??= {}
-    plugin.metadata.keywords = [...new Set([...(plugin.metadata.keywords ?? []), ...(record.keywords ?? [])])]
+    plugin.metadata.keywords = [...new Set([...(record.keywords ?? []), ...(plugin.metadata.keywords ?? [])])]
     plugin.metadata.labels = record.labels ?? []
     diagnostics.push({ name: plugin.name, code: 'presentation_reviewed', status: 'info',
       reason: '使用已审阅的展示信息、用途标签和检索词；安装来源、版本和兼容范围保持包内声明',
